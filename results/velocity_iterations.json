@@ -1,0 +1,77 @@
+[
+  {
+    "lookback": 3,
+    "recency": false,
+    "drop_outliers": false,
+    "XD": {
+      "mape": 45.98,
+      "median_ape": 29.13,
+      "within_15pct": 0.2
+    },
+    "APIKIT": {
+      "mape": 17.21,
+      "median_ape": 13.33,
+      "within_15pct": 0.545
+    }
+  },
+  {
+    "lookback": 5,
+    "recency": false,
+    "drop_outliers": false,
+    "XD": {
+      "mape": 47.79,
+      "median_ape": 36.81,
+      "within_15pct": 0.267
+    },
+    "APIKIT": {
+      "mape": 18.02,
+      "median_ape": 16.67,
+      "within_15pct": 0.444
+    }
+  },
+  {
+    "lookback": 5,
+    "recency": true,
+    "drop_outliers": false,
+    "XD": {
+      "mape": 46.55,
+      "median_ape": 28.29,
+      "within_15pct": 0.2
+    },
+    "APIKIT": {
+      "mape": 16.65,
+      "median_ape": 10.22,
+      "within_15pct": 0.556
+    }
+  },
+  {
+    "lookback": 5,
+    "recency": true,
+    "drop_outliers": true,
+    "XD": {
+      "mape": 46.55,
+      "median_ape": 28.29,
+      "within_15pct": 0.2
+    },
+    "APIKIT": {
+      "mape": 16.65,
+      "median_ape": 10.22,
+      "within_15pct": 0.556
+    }
+  },
+  {
+    "lookback": 8,
+    "recency": true,
+    "drop_outliers": true,
+    "XD": {
+      "mape": 44.16,
+      "median_ape": 28.81,
+      "within_15pct": 0.267
+    },
+    "APIKIT": {
+      "mape": 16.72,
+      "median_ape": 11.71,
+      "within_15pct": 0.5
+    }
+  }
+]

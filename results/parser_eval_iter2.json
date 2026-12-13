@@ -1,0 +1,1141 @@
+{
+  "n": 39,
+  "intent_accuracy": 1.0,
+  "entity_exact_match": 1.0,
+  "entity_precision": 1.0,
+  "entity_recall": 1.0,
+  "entity_f1": 1.0,
+  "avg_latency_ms": 915.4,
+  "by_intent": {
+    "search": {
+      "count": 11,
+      "intent_accuracy": 1.0,
+      "entity_f1": 1.0,
+      "entity_exact": 1.0
+    },
+    "suggest": {
+      "count": 8,
+      "intent_accuracy": 1.0,
+      "entity_f1": 1.0,
+      "entity_exact": 1.0
+    },
+    "plan": {
+      "count": 6,
+      "intent_accuracy": 1.0,
+      "entity_f1": 1.0,
+      "entity_exact": 1.0
+    },
+    "write": {
+      "count": 7,
+      "intent_accuracy": 1.0,
+      "entity_f1": 1.0,
+      "entity_exact": 1.0
+    },
+    "analyze": {
+      "count": 7,
+      "intent_accuracy": 1.0,
+      "entity_f1": 1.0,
+      "entity_exact": 1.0
+    }
+  },
+  "rows": [
+    {
+      "query": "Show me open bugs in the REST component",
+      "gold_intent": "search",
+      "pred_intent": "search",
+      "intent_ok": true,
+      "entities_ok": true,
+      "f1": 1.0,
+      "gold": {
+        "statuses": [
+          "Open"
+        ],
+        "issue_types": [
+          "Bug"
+        ],
+        "components": [
+          "REST"
+        ]
+      },
+      "pred": {
+        "statuses": [
+          "Open"
+        ],
+        "issue_types": [
+          "Bug"
+        ],
+        "components": [
+          "REST"
+        ]
+      },
+      "filters": {
+        "issue_type": "Bug",
+        "components": [
+          "REST"
+        ],
+        "status_not_in": [
+          "Done",
+          "Closed",
+          "Resolved",
+          "Complete",
+          "Completed"
+        ]
+      },
+      "method": "llm"
+    },
+    {
+      "query": "find issues about kafka message bus throughput",
+      "gold_intent": "search",
+      "pred_intent": "search",
+      "intent_ok": true,
+      "entities_ok": true,
+      "f1": 1.0,
+      "gold": {},
+      "pred": {},
+      "filters": {},
+      "method": "llm"
+    },
+    {
+      "query": "XD-1500",
+      "gold_intent": "search",
+      "pred_intent": "search",
+      "intent_ok": true,
+      "entities_ok": true,
+      "f1": 1.0,
+      "gold": {
+        "issue_keys": [
+          "XD-1500"
+        ],
+        "projects": [
+          "XD"
+        ]
+      },
+      "pred": {
+        "issue_keys": [
+          "XD-1500"
+        ],
+        "projects": [
+          "XD"
+        ]
+      },
+      "filters": {
+        "project": "XD"
+      },
+      "method": "llm"
+    },
+    {
+      "query": "list critical bugs in Spring XD that are still in progress",
+      "gold_intent": "search",
+      "pred_intent": "search",
+      "intent_ok": true,
+      "entities_ok": true,
+      "f1": 1.0,
+      "gold": {
+        "projects": [
+          "XD"
+        ],
+        "statuses": [
+          "In Progress"
+        ],
+        "priorities": [
+          "Critical"
+        ],
+        "issue_types": [
+          "Bug"
+        ]
+      },
+      "pred": {
+        "projects": [
+          "XD"
+        ],
+        "statuses": [
+          "In Progress"
+        ],
+        "priorities": [
+          "Critical"
+        ],
+        "issue_types": [
+          "Bug"
+        ]
+      },
+      "filters": {
+        "project": "XD",
+        "issue_type": "Bug",
+        "priority": "Critical",
+        "status": "In Progress"
+      },
+      "method": "llm"
+    },
+    {
+      "query": "any stories about the YARN Runtime marked as blocker?",
+      "gold_intent": "search",
+      "pred_intent": "search",
+      "intent_ok": true,
+      "entities_ok": true,
+      "f1": 1.0,
+      "gold": {
+        "priorities": [
+          "Blocker"
+        ],
+        "issue_types": [
+          "Story"
+        ],
+        "components": [
+          "YARN Runtime"
+        ]
+      },
+      "pred": {
+        "priorities": [
+          "Blocker"
+        ],
+        "issue_types": [
+          "Story"
+        ],
+        "components": [
+          "YARN Runtime"
+        ]
+      },
+      "filters": {
+        "issue_type": "Story",
+        "priority": "Blocker",
+        "components": [
+          "YARN Runtime"
+        ]
+      },
+      "method": "llm"
+    },
+    {
+      "query": "search APIkit for SOAP Scaffolder issues",
+      "gold_intent": "search",
+      "pred_intent": "search",
+      "intent_ok": true,
+      "entities_ok": true,
+      "f1": 1.0,
+      "gold": {
+        "projects": [
+          "APIKIT"
+        ],
+        "components": [
+          "SOAP Scaffolder"
+        ]
+      },
+      "pred": {
+        "projects": [
+          "APIKIT"
+        ],
+        "components": [
+          "SOAP Scaffolder"
+        ]
+      },
+      "filters": {
+        "project": "APIKIT",
+        "components": [
+          "SOAP Scaffolder"
+        ]
+      },
+      "method": "llm"
+    },
+    {
+      "query": "which issues mention JdbcHdfsJob failing on large tables",
+      "gold_intent": "search",
+      "pred_intent": "search",
+      "intent_ok": true,
+      "entities_ok": true,
+      "f1": 1.0,
+      "gold": {},
+      "pred": {},
+      "filters": {},
+      "method": "llm"
+    },
+    {
+      "query": "show me the to do epics for the Batch component",
+      "gold_intent": "search",
+      "pred_intent": "search",
+      "intent_ok": true,
+      "entities_ok": true,
+      "f1": 1.0,
+      "gold": {
+        "statuses": [
+          "To Do"
+        ],
+        "issue_types": [
+          "Epic"
+        ],
+        "components": [
+          "Batch"
+        ]
+      },
+      "pred": {
+        "statuses": [
+          "To Do"
+        ],
+        "issue_types": [
+          "Epic"
+        ],
+        "components": [
+          "Batch"
+        ]
+      },
+      "filters": {
+        "issue_type": "Epic",
+        "components": [
+          "Batch"
+        ],
+        "status": "To Do"
+      },
+      "method": "llm"
+    },
+    {
+      "query": "issues related to XD-2950",
+      "gold_intent": "search",
+      "pred_intent": "search",
+      "intent_ok": true,
+      "entities_ok": true,
+      "f1": 1.0,
+      "gold": {
+        "issue_keys": [
+          "XD-2950"
+        ],
+        "projects": [
+          "XD"
+        ]
+      },
+      "pred": {
+        "issue_keys": [
+          "XD-2950"
+        ],
+        "projects": [
+          "XD"
+        ]
+      },
+      "filters": {
+        "project": "XD"
+      },
+      "method": "llm"
+    },
+    {
+      "query": "closed improvements for the shell CLI",
+      "gold_intent": "search",
+      "pred_intent": "search",
+      "intent_ok": true,
+      "entities_ok": true,
+      "f1": 1.0,
+      "gold": {
+        "statuses": [
+          "Closed"
+        ],
+        "issue_types": [
+          "Improvement"
+        ],
+        "components": [
+          "CLI"
+        ]
+      },
+      "pred": {
+        "statuses": [
+          "Closed"
+        ],
+        "issue_types": [
+          "Improvement"
+        ],
+        "components": [
+          "CLI"
+        ]
+      },
+      "filters": {
+        "issue_type": "Improvement",
+        "components": [
+          "CLI"
+        ],
+        "status": "Closed"
+      },
+      "method": "llm"
+    },
+    {
+      "query": "find minor tasks about documentation in Mule APIkit",
+      "gold_intent": "search",
+      "pred_intent": "search",
+      "intent_ok": true,
+      "entities_ok": true,
+      "f1": 1.0,
+      "gold": {
+        "projects": [
+          "APIKIT"
+        ],
+        "priorities": [
+          "Minor"
+        ],
+        "issue_types": [
+          "Task"
+        ],
+        "components": [
+          "Documentation"
+        ]
+      },
+      "pred": {
+        "projects": [
+          "APIKIT"
+        ],
+        "priorities": [
+          "Minor"
+        ],
+        "issue_types": [
+          "Task"
+        ],
+        "components": [
+          "Documentation"
+        ]
+      },
+      "filters": {
+        "project": "APIKIT",
+        "issue_type": "Task",
+        "priority": "Minor",
+        "components": [
+          "Documentation"
+        ]
+      },
+      "method": "llm"
+    },
+    {
+      "query": "Can you suggest better components for XD-2001?",
+      "gold_intent": "suggest",
+      "pred_intent": "suggest",
+      "intent_ok": true,
+      "entities_ok": true,
+      "f1": 1.0,
+      "gold": {
+        "issue_keys": [
+          "XD-2001"
+        ],
+        "projects": [
+          "XD"
+        ]
+      },
+      "pred": {
+        "issue_keys": [
+          "XD-2001"
+        ],
+        "projects": [
+          "XD"
+        ]
+      },
+      "filters": {
+        "project": "XD"
+      },
+      "method": "llm"
+    },
+    {
+      "query": "How many story points should XD-3100 be?",
+      "gold_intent": "suggest",
+      "pred_intent": "suggest",
+      "intent_ok": true,
+      "entities_ok": true,
+      "f1": 1.0,
+      "gold": {
+        "issue_keys": [
+          "XD-3100"
+        ],
+        "projects": [
+          "XD"
+        ]
+      },
+      "pred": {
+        "issue_keys": [
+          "XD-3100"
+        ],
+        "projects": [
+          "XD"
+        ]
+      },
+      "filters": {
+        "project": "XD"
+      },
+      "method": "llm"
+    },
+    {
+      "query": "who should work on XD-2950?",
+      "gold_intent": "suggest",
+      "pred_intent": "suggest",
+      "intent_ok": true,
+      "entities_ok": true,
+      "f1": 1.0,
+      "gold": {
+        "issue_keys": [
+          "XD-2950"
+        ],
+        "projects": [
+          "XD"
+        ]
+      },
+      "pred": {
+        "issue_keys": [
+          "XD-2950"
+        ],
+        "projects": [
+          "XD"
+        ]
+      },
+      "filters": {
+        "project": "XD"
+      },
+      "method": "llm"
+    },
+    {
+      "query": "improve the title of APIKIT-300",
+      "gold_intent": "suggest",
+      "pred_intent": "suggest",
+      "intent_ok": true,
+      "entities_ok": true,
+      "f1": 1.0,
+      "gold": {
+        "issue_keys": [
+          "APIKIT-300"
+        ],
+        "projects": [
+          "APIKIT"
+        ]
+      },
+      "pred": {
+        "issue_keys": [
+          "APIKIT-300"
+        ],
+        "projects": [
+          "APIKIT"
+        ]
+      },
+      "filters": {
+        "project": "APIKIT"
+      },
+      "method": "llm"
+    },
+    {
+      "query": "what priority would you recommend for XD-3500?",
+      "gold_intent": "suggest",
+      "pred_intent": "suggest",
+      "intent_ok": true,
+      "entities_ok": true,
+      "f1": 1.0,
+      "gold": {
+        "issue_keys": [
+          "XD-3500"
+        ],
+        "projects": [
+          "XD"
+        ]
+      },
+      "pred": {
+        "issue_keys": [
+          "XD-3500"
+        ],
+        "projects": [
+          "XD"
+        ]
+      },
+      "filters": {
+        "project": "XD"
+      },
+      "method": "llm"
+    },
+    {
+      "query": "estimate XD-2500 for me",
+      "gold_intent": "suggest",
+      "pred_intent": "suggest",
+      "intent_ok": true,
+      "entities_ok": true,
+      "f1": 1.0,
+      "gold": {
+        "issue_keys": [
+          "XD-2500"
+        ],
+        "projects": [
+          "XD"
+        ]
+      },
+      "pred": {
+        "issue_keys": [
+          "XD-2500"
+        ],
+        "projects": [
+          "XD"
+        ]
+      },
+      "filters": {
+        "project": "XD"
+      },
+      "method": "llm"
+    },
+    {
+      "query": "recommend an assignee and components for XD-1111",
+      "gold_intent": "suggest",
+      "pred_intent": "suggest",
+      "intent_ok": true,
+      "entities_ok": true,
+      "f1": 1.0,
+      "gold": {
+        "issue_keys": [
+          "XD-1111"
+        ],
+        "projects": [
+          "XD"
+        ]
+      },
+      "pred": {
+        "issue_keys": [
+          "XD-1111"
+        ],
+        "projects": [
+          "XD"
+        ]
+      },
+      "filters": {
+        "project": "XD"
+      },
+      "method": "llm"
+    },
+    {
+      "query": "is the summary of XD-777 clear enough or should it be rewritten?",
+      "gold_intent": "suggest",
+      "pred_intent": "suggest",
+      "intent_ok": true,
+      "entities_ok": true,
+      "f1": 1.0,
+      "gold": {
+        "issue_keys": [
+          "XD-777"
+        ],
+        "projects": [
+          "XD"
+        ]
+      },
+      "pred": {
+        "issue_keys": [
+          "XD-777"
+        ],
+        "projects": [
+          "XD"
+        ]
+      },
+      "filters": {
+        "project": "XD"
+      },
+      "method": "llm"
+    },
+    {
+      "query": "Plan the next sprint for XD with 4 developers",
+      "gold_intent": "plan",
+      "pred_intent": "plan",
+      "intent_ok": true,
+      "entities_ok": true,
+      "f1": 1.0,
+      "gold": {
+        "projects": [
+          "XD"
+        ]
+      },
+      "pred": {
+        "projects": [
+          "XD"
+        ]
+      },
+      "filters": {
+        "project": "XD"
+      },
+      "method": "llm"
+    },
+    {
+      "query": "what can we fit into the next sprint if two people are on vacation?",
+      "gold_intent": "plan",
+      "pred_intent": "plan",
+      "intent_ok": true,
+      "entities_ok": true,
+      "f1": 1.0,
+      "gold": {},
+      "pred": {},
+      "filters": {},
+      "method": "llm"
+    },
+    {
+      "query": "build a sprint plan for Mule APIkit at 80 percent capacity",
+      "gold_intent": "plan",
+      "pred_intent": "plan",
+      "intent_ok": true,
+      "entities_ok": true,
+      "f1": 1.0,
+      "gold": {
+        "projects": [
+          "APIKIT"
+        ]
+      },
+      "pred": {
+        "projects": [
+          "APIKIT"
+        ]
+      },
+      "filters": {
+        "project": "APIKIT"
+      },
+      "method": "llm"
+    },
+    {
+      "query": "how much capacity does the team have next sprint with user 12 at half time?",
+      "gold_intent": "plan",
+      "pred_intent": "plan",
+      "intent_ok": true,
+      "entities_ok": true,
+      "f1": 1.0,
+      "gold": {},
+      "pred": {},
+      "filters": {
+        "assignee": 12
+      },
+      "method": "llm"
+    },
+    {
+      "query": "propose the composition of sprint 69 from the highest priority bugs",
+      "gold_intent": "plan",
+      "pred_intent": "plan",
+      "intent_ok": true,
+      "entities_ok": true,
+      "f1": 1.0,
+      "gold": {
+        "issue_types": [
+          "Bug"
+        ],
+        "sprints": [
+          "69"
+        ]
+      },
+      "pred": {
+        "issue_types": [
+          "Bug"
+        ],
+        "sprints": [
+          "69"
+        ]
+      },
+      "filters": {
+        "issue_type": "Bug"
+      },
+      "method": "llm"
+    },
+    {
+      "query": "which backlog items should go into the upcoming sprint for Spring XD?",
+      "gold_intent": "plan",
+      "pred_intent": "plan",
+      "intent_ok": true,
+      "entities_ok": true,
+      "f1": 1.0,
+      "gold": {
+        "projects": [
+          "XD"
+        ]
+      },
+      "pred": {
+        "projects": [
+          "XD"
+        ]
+      },
+      "filters": {
+        "project": "XD"
+      },
+      "method": "llm"
+    },
+    {
+      "query": "set the priority of XD-1111 to Critical",
+      "gold_intent": "write",
+      "pred_intent": "write",
+      "intent_ok": true,
+      "entities_ok": true,
+      "f1": 1.0,
+      "gold": {
+        "issue_keys": [
+          "XD-1111"
+        ],
+        "projects": [
+          "XD"
+        ],
+        "priorities": [
+          "Critical"
+        ]
+      },
+      "pred": {
+        "issue_keys": [
+          "XD-1111"
+        ],
+        "projects": [
+          "XD"
+        ],
+        "priorities": [
+          "Critical"
+        ]
+      },
+      "filters": {
+        "project": "XD",
+        "priority": "Critical"
+      },
+      "method": "llm"
+    },
+    {
+      "query": "move XD-1500 into sprint 40",
+      "gold_intent": "write",
+      "pred_intent": "write",
+      "intent_ok": true,
+      "entities_ok": true,
+      "f1": 1.0,
+      "gold": {
+        "issue_keys": [
+          "XD-1500"
+        ],
+        "projects": [
+          "XD"
+        ],
+        "sprints": [
+          "40"
+        ]
+      },
+      "pred": {
+        "issue_keys": [
+          "XD-1500"
+        ],
+        "projects": [
+          "XD"
+        ],
+        "sprints": [
+          "40"
+        ]
+      },
+      "filters": {
+        "project": "XD"
+      },
+      "method": "llm"
+    },
+    {
+      "query": "close XD-777 as won't fix",
+      "gold_intent": "write",
+      "pred_intent": "write",
+      "intent_ok": true,
+      "entities_ok": true,
+      "f1": 1.0,
+      "gold": {
+        "issue_keys": [
+          "XD-777"
+        ],
+        "projects": [
+          "XD"
+        ]
+      },
+      "pred": {
+        "issue_keys": [
+          "XD-777"
+        ],
+        "projects": [
+          "XD"
+        ]
+      },
+      "filters": {
+        "project": "XD"
+      },
+      "method": "llm"
+    },
+    {
+      "query": "assign XD-2950 to user 15",
+      "gold_intent": "write",
+      "pred_intent": "write",
+      "intent_ok": true,
+      "entities_ok": true,
+      "f1": 1.0,
+      "gold": {
+        "issue_keys": [
+          "XD-2950"
+        ],
+        "projects": [
+          "XD"
+        ]
+      },
+      "pred": {
+        "issue_keys": [
+          "XD-2950"
+        ],
+        "projects": [
+          "XD"
+        ]
+      },
+      "filters": {
+        "project": "XD",
+        "assignee": 15
+      },
+      "method": "llm"
+    },
+    {
+      "query": "add the Batch component to XD-2001 and XD-2500",
+      "gold_intent": "write",
+      "pred_intent": "write",
+      "intent_ok": true,
+      "entities_ok": true,
+      "f1": 1.0,
+      "gold": {
+        "issue_keys": [
+          "XD-2001",
+          "XD-2500"
+        ],
+        "projects": [
+          "XD"
+        ],
+        "components": [
+          "Batch"
+        ]
+      },
+      "pred": {
+        "issue_keys": [
+          "XD-2001",
+          "XD-2500"
+        ],
+        "projects": [
+          "XD"
+        ],
+        "components": [
+          "Batch"
+        ]
+      },
+      "filters": {
+        "project": "XD",
+        "components": [
+          "Batch"
+        ]
+      },
+      "method": "llm"
+    },
+    {
+      "query": "transition APIKIT-300 to In Progress",
+      "gold_intent": "write",
+      "pred_intent": "write",
+      "intent_ok": true,
+      "entities_ok": true,
+      "f1": 1.0,
+      "gold": {
+        "issue_keys": [
+          "APIKIT-300"
+        ],
+        "projects": [
+          "APIKIT"
+        ],
+        "statuses": [
+          "In Progress"
+        ]
+      },
+      "pred": {
+        "issue_keys": [
+          "APIKIT-300"
+        ],
+        "projects": [
+          "APIKIT"
+        ],
+        "statuses": [
+          "In Progress"
+        ]
+      },
+      "filters": {
+        "project": "APIKIT",
+        "status": "In Progress"
+      },
+      "method": "llm"
+    },
+    {
+      "query": "rename XD-3100 to 'Taps duplicate messages when module count > 1'",
+      "gold_intent": "write",
+      "pred_intent": "write",
+      "intent_ok": true,
+      "entities_ok": true,
+      "f1": 1.0,
+      "gold": {
+        "issue_keys": [
+          "XD-3100"
+        ],
+        "projects": [
+          "XD"
+        ]
+      },
+      "pred": {
+        "issue_keys": [
+          "XD-3100"
+        ],
+        "projects": [
+          "XD"
+        ]
+      },
+      "filters": {
+        "project": "XD"
+      },
+      "method": "llm"
+    },
+    {
+      "query": "What's blocking release 1.0 GA?",
+      "gold_intent": "analyze",
+      "pred_intent": "analyze",
+      "intent_ok": true,
+      "entities_ok": true,
+      "f1": 1.0,
+      "gold": {
+        "versions": [
+          "1.0 GA"
+        ]
+      },
+      "pred": {
+        "versions": [
+          "1.0 GA"
+        ]
+      },
+      "filters": {},
+      "method": "llm"
+    },
+    {
+      "query": "what is our velocity over the last 5 sprints?",
+      "gold_intent": "analyze",
+      "pred_intent": "analyze",
+      "intent_ok": true,
+      "entities_ok": true,
+      "f1": 1.0,
+      "gold": {},
+      "pred": {},
+      "filters": {},
+      "method": "llm"
+    },
+    {
+      "query": "generate release notes for version 1.2 GA of Spring XD",
+      "gold_intent": "analyze",
+      "pred_intent": "analyze",
+      "intent_ok": true,
+      "entities_ok": true,
+      "f1": 1.0,
+      "gold": {
+        "projects": [
+          "XD"
+        ],
+        "versions": [
+          "1.2 GA"
+        ]
+      },
+      "pred": {
+        "projects": [
+          "XD"
+        ],
+        "versions": [
+          "1.2 GA"
+        ]
+      },
+      "filters": {
+        "project": "XD"
+      },
+      "method": "llm"
+    },
+    {
+      "query": "is sprint 52 at risk?",
+      "gold_intent": "analyze",
+      "pred_intent": "analyze",
+      "intent_ok": true,
+      "entities_ok": true,
+      "f1": 1.0,
+      "gold": {
+        "sprints": [
+          "52"
+        ]
+      },
+      "pred": {
+        "sprints": [
+          "52"
+        ]
+      },
+      "filters": {},
+      "method": "llm"
+    },
+    {
+      "query": "how many blocker bugs are still open in APIKIT?",
+      "gold_intent": "analyze",
+      "pred_intent": "analyze",
+      "intent_ok": true,
+      "entities_ok": true,
+      "f1": 1.0,
+      "gold": {
+        "projects": [
+          "APIKIT"
+        ],
+        "statuses": [
+          "Open"
+        ],
+        "priorities": [
+          "Blocker"
+        ],
+        "issue_types": [
+          "Bug"
+        ]
+      },
+      "pred": {
+        "projects": [
+          "APIKIT"
+        ],
+        "statuses": [
+          "Open"
+        ],
+        "priorities": [
+          "Blocker"
+        ],
+        "issue_types": [
+          "Bug"
+        ]
+      },
+      "filters": {
+        "project": "APIKIT",
+        "issue_type": "Bug",
+        "priority": "Blocker",
+        "status_not_in": [
+          "Done",
+          "Closed",
+          "Resolved",
+          "Complete",
+          "Completed"
+        ]
+      },
+      "method": "llm"
+    },
+    {
+      "query": "show the acceptance rate of story point suggestions",
+      "gold_intent": "analyze",
+      "pred_intent": "analyze",
+      "intent_ok": true,
+      "entities_ok": true,
+      "f1": 1.0,
+      "gold": {},
+      "pred": {},
+      "filters": {},
+      "method": "llm"
+    },
+    {
+      "query": "how healthy was sprint 60 for XD?",
+      "gold_intent": "analyze",
+      "pred_intent": "analyze",
+      "intent_ok": true,
+      "entities_ok": true,
+      "f1": 1.0,
+      "gold": {
+        "projects": [
+          "XD"
+        ],
+        "sprints": [
+          "60"
+        ]
+      },
+      "pred": {
+        "projects": [
+          "XD"
+        ],
+        "sprints": [
+          "60"
+        ]
+      },
+      "filters": {
+        "project": "XD"
+      },
+      "method": "llm"
+    }
+  ]
+}

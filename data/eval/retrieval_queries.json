@@ -1,0 +1,360 @@
+[
+  {
+    "family": "paraphrase",
+    "query": "error thrown in processor on secondary stream halts main stream output to sink",
+    "relevant": [
+      "XD-2201"
+    ],
+    "source": "XD-2201",
+    "exclude": [],
+    "id": "R01"
+  },
+  {
+    "family": "paraphrase",
+    "query": "slow endpoint returning full module info with metadata, needs caching to speed up",
+    "relevant": [
+      "XD-3004"
+    ],
+    "source": "XD-3004",
+    "exclude": [],
+    "id": "R02"
+  },
+  {
+    "family": "paraphrase",
+    "query": "add test for database sink skipping table setup, rows doubled on second job run",
+    "relevant": [
+      "XD-1879"
+    ],
+    "source": "XD-1879",
+    "exclude": [],
+    "id": "R03"
+  },
+  {
+    "family": "paraphrase",
+    "query": "include web frontend files in release zip so admin server serves dashboard after extracting",
+    "relevant": [
+      "XD-729"
+    ],
+    "source": "XD-729",
+    "exclude": [],
+    "id": "R04"
+  },
+  {
+    "family": "paraphrase",
+    "query": "composed module ignores content type between source and processor, handler fails on emitted object",
+    "relevant": [
+      "XD-3474"
+    ],
+    "source": "XD-3474",
+    "exclude": [],
+    "id": "R05"
+  },
+  {
+    "family": "paraphrase",
+    "query": "module settings passed to CloudFoundry app as environment variables need correct naming check",
+    "relevant": [
+      "XD-3326"
+    ],
+    "source": "XD-3326",
+    "exclude": [],
+    "id": "R06"
+  },
+  {
+    "family": "paraphrase",
+    "query": "hundreds of unit tests fail on Windows but pass on Linux",
+    "relevant": [
+      "APIKIT-676"
+    ],
+    "source": "APIKIT-676",
+    "exclude": [],
+    "id": "R07"
+  },
+  {
+    "family": "paraphrase",
+    "query": "automatic detection of module kind still wrong in edge cases, needs whole stream context",
+    "relevant": [
+      "XD-1297"
+    ],
+    "source": "XD-1297",
+    "exclude": [],
+    "id": "R08"
+  },
+  {
+    "family": "paraphrase",
+    "query": "annotation-based approach so modules get input and output channels created automatically instead of manual beans",
+    "relevant": [
+      "XD-3233"
+    ],
+    "source": "XD-3233",
+    "exclude": [],
+    "id": "R09"
+  },
+  {
+    "family": "paraphrase",
+    "query": "fetch extra driver jar from web URL onto cloud instances during deployment so CI can start",
+    "relevant": [
+      "XD-2003"
+    ],
+    "source": "XD-2003",
+    "exclude": [],
+    "id": "R10"
+  },
+  {
+    "family": "paraphrase",
+    "query": "module configuration parameters handling incomplete: plugin-supplied values, readable default descriptions, bean validation missing",
+    "relevant": [
+      "XD-1050"
+    ],
+    "source": "XD-1050",
+    "exclude": [],
+    "id": "R11"
+  },
+  {
+    "family": "paraphrase",
+    "query": "duplicate Redis connection factory beans in cloud deployment, centralize cloud connector dependencies in one module",
+    "relevant": [
+      "XD-3424"
+    ],
+    "source": "XD-3424",
+    "exclude": [],
+    "id": "R12"
+  },
+  {
+    "family": "duplicate",
+    "query": "Refactor the tests so that contexts are destroyed properly",
+    "relevant": [
+      "XD-1226"
+    ],
+    "source": "XD-883",
+    "exclude": [
+      "XD-883"
+    ],
+    "id": "R13"
+  },
+  {
+    "family": "duplicate",
+    "query": "Allow easy integration with other types of message transports - remove enums for transport layers",
+    "relevant": [
+      "XD-1350"
+    ],
+    "source": "XD-1336",
+    "exclude": [
+      "XD-1336"
+    ],
+    "id": "R14"
+  },
+  {
+    "family": "duplicate",
+    "query": "3.- Metadata Keys in Windows do not work, the Service and Port combo boxes are never populated with the values - In OSX works",
+    "relevant": [
+      "APIKIT-2178"
+    ],
+    "source": "APIKIT-2218",
+    "exclude": [
+      "APIKIT-2218"
+    ],
+    "id": "R15"
+  },
+  {
+    "family": "duplicate",
+    "query": "Move the CXF runtime to the SOAP Engine",
+    "relevant": [
+      "APIKIT-2339"
+    ],
+    "source": "APIKIT-2453",
+    "exclude": [
+      "APIKIT-2453"
+    ],
+    "id": "R16"
+  },
+  {
+    "family": "duplicate",
+    "query": "Do not initialize spring batch schema on each test run",
+    "relevant": [
+      "XD-1223"
+    ],
+    "source": "XD-884",
+    "exclude": [
+      "XD-884"
+    ],
+    "id": "R17"
+  },
+  {
+    "family": "duplicate",
+    "query": "Duplicate messages on tap",
+    "relevant": [
+      "XD-1168"
+    ],
+    "source": "XD-1173",
+    "exclude": [
+      "XD-1173"
+    ],
+    "id": "R18"
+  },
+  {
+    "family": "duplicate",
+    "query": "Tests Fail because HSQL not started",
+    "relevant": [
+      "XD-1246"
+    ],
+    "source": "XD-932",
+    "exclude": [
+      "XD-932"
+    ],
+    "id": "R19"
+  },
+  {
+    "family": "duplicate",
+    "query": "When having chained uriParameters with validations, only the last one is analysed",
+    "relevant": [
+      "APIKIT-449"
+    ],
+    "source": "APIKIT-455",
+    "exclude": [
+      "APIKIT-455"
+    ],
+    "id": "R20"
+  },
+  {
+    "family": "duplicate",
+    "query": "SOAP Kit modifies soap:address location and it's not possible to use URI + \"\"?wsdl\"\" to download it",
+    "relevant": [
+      "APIKIT-2238"
+    ],
+    "source": "APIKIT-2219",
+    "exclude": [
+      "APIKIT-2219"
+    ],
+    "id": "R21"
+  },
+  {
+    "family": "identifier",
+    "query": "org.springframework.messaging.converter message conversion exception not retried RabbitMQ binder",
+    "relevant": [
+      "XD-3144"
+    ],
+    "source": "XD-3144",
+    "identifier": "org.springframework.messaging.converter",
+    "exclude": [],
+    "id": "R22"
+  },
+  {
+    "family": "identifier",
+    "query": "how to configure ConnectionPoolSettings in server yaml file",
+    "relevant": [
+      "XD-2033"
+    ],
+    "source": "XD-2033",
+    "identifier": "ConnectionPoolSettings",
+    "exclude": [],
+    "id": "R23"
+  },
+  {
+    "family": "identifier",
+    "query": "TaskSetManager logging dependency conflict logback slf4j binding streaming",
+    "relevant": [
+      "XD-3135"
+    ],
+    "source": "XD-3135",
+    "identifier": "TaskSetManager",
+    "exclude": [],
+    "id": "R24"
+  },
+  {
+    "family": "identifier",
+    "query": "GetChildrenBuil exception when container joins after deployment request",
+    "relevant": [
+      "XD-1944"
+    ],
+    "source": "XD-1944",
+    "identifier": "GetChildrenBuil",
+    "exclude": [],
+    "id": "R25"
+  },
+  {
+    "family": "identifier",
+    "query": "NoSuchBatchJobException thrown when listing job configurations over REST API",
+    "relevant": [
+      "XD-2316",
+      "XD-2331"
+    ],
+    "source": "XD-2316",
+    "identifier": "NoSuchBatchJobException",
+    "exclude": [],
+    "id": "R26"
+  },
+  {
+    "family": "identifier",
+    "query": "how to register JsonPropertyAccessor in SpEL evaluation context for integration modules",
+    "relevant": [
+      "XD-900"
+    ],
+    "source": "XD-900",
+    "identifier": "JsonPropertyAccessor",
+    "exclude": [],
+    "id": "R27"
+  },
+  {
+    "family": "identifier",
+    "query": "RandomAccessDataFile failure when running Spring Boot jar on YARN cluster",
+    "relevant": [
+      "XD-3171"
+    ],
+    "source": "XD-3171",
+    "identifier": "RandomAccessDataFile",
+    "exclude": [],
+    "id": "R28"
+  },
+  {
+    "family": "identifier",
+    "query": "AbstractChannelRegistry message conversion design approach for payload type handling",
+    "relevant": [
+      "XD-162"
+    ],
+    "source": "XD-162",
+    "identifier": "AbstractChannelRegistry",
+    "exclude": [],
+    "id": "R29"
+  },
+  {
+    "family": "identifier",
+    "query": "DefaultContentTypeAwareConverterRegistry JSON deserialization into custom objects converter not registered",
+    "relevant": [
+      "XD-934"
+    ],
+    "source": "XD-934",
+    "identifier": "DefaultContentTypeAwareConverterRegistry",
+    "exclude": [],
+    "id": "R30"
+  },
+  {
+    "family": "key",
+    "query": "what is the status of XD-1838",
+    "relevant": [
+      "XD-1838"
+    ],
+    "source": "XD-1838",
+    "exclude": [],
+    "id": "R31"
+  },
+  {
+    "family": "key",
+    "query": "what is the status of XD-2785",
+    "relevant": [
+      "XD-2785"
+    ],
+    "source": "XD-2785",
+    "exclude": [],
+    "id": "R32"
+  },
+  {
+    "family": "key",
+    "query": "what is the status of XD-3354",
+    "relevant": [
+      "XD-3354"
+    ],
+    "source": "XD-3354",
+    "exclude": [],
+    "id": "R33"
+  }
+]

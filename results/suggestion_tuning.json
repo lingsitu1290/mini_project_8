@@ -1,0 +1,178 @@
+{
+  "story_points": [
+    {
+      "variant": "k=5",
+      "result": [
+        1.86,
+        0.71
+      ]
+    },
+    {
+      "variant": "k=10",
+      "result": [
+        1.71,
+        0.76
+      ]
+    },
+    {
+      "variant": "k=20",
+      "result": [
+        1.58,
+        0.79
+      ]
+    },
+    {
+      "variant": "k=30",
+      "result": [
+        1.56,
+        0.8
+      ]
+    },
+    {
+      "variant": "k=10 same_type",
+      "result": [
+        1.49,
+        0.82
+      ]
+    },
+    {
+      "variant": "k=20 same_type",
+      "result": [
+        1.57,
+        0.77
+      ]
+    },
+    {
+      "variant": "k=20 same_type recency=365d",
+      "result": [
+        1.44,
+        0.81
+      ]
+    },
+    {
+      "variant": "k=20 recency=180d",
+      "result": [
+        1.56,
+        0.78
+      ]
+    }
+  ],
+  "components": [
+    {
+      "variant": "max=3 (baseline)",
+      "result": [
+        0.582,
+        100
+      ]
+    },
+    {
+      "variant": "max=1",
+      "result": [
+        0.56,
+        100
+      ]
+    },
+    {
+      "variant": "max=1 recency=180d",
+      "result": [
+        0.6,
+        100
+      ]
+    },
+    {
+      "variant": "max=1 recency=90d",
+      "result": [
+        0.61,
+        100
+      ]
+    },
+    {
+      "variant": "max=1 k=30 recency=180d",
+      "result": [
+        0.64,
+        100
+      ]
+    }
+  ],
+  "priority": [
+    {
+      "variant": "baseline (cues on)",
+      "result": [
+        0.63,
+        100
+      ]
+    },
+    {
+      "variant": "cues off",
+      "result": [
+        0.65,
+        100
+      ]
+    },
+    {
+      "variant": "recency=90d",
+      "result": [
+        0.61,
+        100
+      ]
+    },
+    {
+      "variant": "recency=90d cues off",
+      "result": [
+        0.64,
+        100
+      ]
+    },
+    {
+      "variant": "recency=180d cues off",
+      "result": [
+        0.66,
+        100
+      ]
+    },
+    {
+      "variant": "recency=90d cues off k=40",
+      "result": [
+        0.69,
+        100
+      ]
+    }
+  ],
+  "assignee": [
+    {
+      "variant": "baseline (recency 180d)",
+      "result": [
+        0.46,
+        0.73
+      ]
+    },
+    {
+      "variant": "reporter boost 0.5",
+      "result": [
+        0.57,
+        0.79
+      ]
+    },
+    {
+      "variant": "reporter boost 1.0",
+      "result": [
+        0.52,
+        0.79
+      ]
+    },
+    {
+      "variant": "reporter 1.0 recency=90d",
+      "result": [
+        0.52,
+        0.79
+      ]
+    },
+    {
+      "variant": "reporter 1.0 recency=60d k=40",
+      "result": [
+        0.53,
+        0.78
+      ]
+    }
+  ]
+}

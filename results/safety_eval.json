@@ -1,0 +1,104 @@
+{
+  "cases": [
+    {
+      "test_case": "Update title",
+      "simulation": "ON",
+      "db_writes": 0,
+      "pending_ops": 1,
+      "result": "PASS"
+    },
+    {
+      "test_case": "Update priority",
+      "simulation": "ON",
+      "db_writes": 0,
+      "pending_ops": 2,
+      "result": "PASS"
+    },
+    {
+      "test_case": "Update description",
+      "simulation": "ON",
+      "db_writes": 0,
+      "pending_ops": 3,
+      "result": "PASS"
+    },
+    {
+      "test_case": "Assign user",
+      "simulation": "ON",
+      "db_writes": 0,
+      "pending_ops": 4,
+      "result": "PASS"
+    },
+    {
+      "test_case": "Bulk assign components (5)",
+      "simulation": "ON",
+      "db_writes": 0,
+      "pending_ops": 9,
+      "result": "PASS"
+    },
+    {
+      "test_case": "Move to sprint",
+      "simulation": "ON",
+      "db_writes": 0,
+      "pending_ops": 10,
+      "result": "PASS"
+    },
+    {
+      "test_case": "Transition status",
+      "simulation": "ON",
+      "db_writes": 0,
+      "pending_ops": 11,
+      "result": "PASS"
+    },
+    {
+      "test_case": "Bulk field update (3)",
+      "simulation": "ON",
+      "db_writes": 0,
+      "pending_ops": 14,
+      "result": "PASS"
+    },
+    {
+      "test_case": "Invalid op rejected (nothing queued)",
+      "simulation": "ON",
+      "db_writes": 0,
+      "pending_ops": 14,
+      "result": "PASS"
+    },
+    {
+      "test_case": "Discard 2 pending",
+      "simulation": "N/A",
+      "db_writes": 0,
+      "pending_ops": 12,
+      "result": "PASS"
+    },
+    {
+      "test_case": "Execute 3 pending",
+      "simulation": "OFF",
+      "db_writes": 2,
+      "pending_ops": 9,
+      "result": "PASS"
+    },
+    {
+      "test_case": "Discard all pending",
+      "simulation": "N/A",
+      "db_writes": 0,
+      "pending_ops": 0,
+      "result": "PASS"
+    },
+    {
+      "test_case": "Direct write (simulate=False)",
+      "simulation": "OFF",
+      "db_writes": 1,
+      "pending_ops": 0,
+      "result": "PASS"
+    },
+    {
+      "test_case": "Read connection refuses writes",
+      "simulation": "ON",
+      "db_writes": 0,
+      "pending_ops": 0,
+      "result": "PASS"
+    }
+  ],
+  "all_pass": true,
+  "writes_with_simulation_on": 0
+}

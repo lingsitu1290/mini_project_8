@@ -1,0 +1,370 @@
+{
+  "n": 12,
+  "intent_accuracy": 1.0,
+  "entity_exact_match": 0.8333,
+  "entity_precision": 0.9545,
+  "entity_recall": 0.913,
+  "entity_f1": 0.9333,
+  "avg_latency_ms": 982.9,
+  "by_intent": {
+    "search": {
+      "count": 3,
+      "intent_accuracy": 1.0,
+      "entity_f1": 0.8889,
+      "entity_exact": 0.6667
+    },
+    "suggest": {
+      "count": 3,
+      "intent_accuracy": 1.0,
+      "entity_f1": 1.0,
+      "entity_exact": 1.0
+    },
+    "plan": {
+      "count": 1,
+      "intent_accuracy": 1.0,
+      "entity_f1": 1.0,
+      "entity_exact": 1.0
+    },
+    "write": {
+      "count": 3,
+      "intent_accuracy": 1.0,
+      "entity_f1": 1.0,
+      "entity_exact": 1.0
+    },
+    "analyze": {
+      "count": 2,
+      "intent_accuracy": 1.0,
+      "entity_f1": 0.5,
+      "entity_exact": 0.5
+    }
+  },
+  "rows": [
+    {
+      "query": "tickets about HDFS sink rollover that are done",
+      "gold_intent": "search",
+      "pred_intent": "search",
+      "intent_ok": true,
+      "entities_ok": true,
+      "f1": 1.0,
+      "gold": {
+        "statuses": [
+          "Done"
+        ]
+      },
+      "pred": {
+        "statuses": [
+          "Done"
+        ]
+      },
+      "filters": {
+        "status": "Done"
+      },
+      "method": "llm"
+    },
+    {
+      "query": "look up APIKIT-120",
+      "gold_intent": "search",
+      "pred_intent": "search",
+      "intent_ok": true,
+      "entities_ok": true,
+      "f1": 1.0,
+      "gold": {
+        "issue_keys": [
+          "APIKIT-120"
+        ],
+        "projects": [
+          "APIKIT"
+        ]
+      },
+      "pred": {
+        "issue_keys": [
+          "APIKIT-120"
+        ],
+        "projects": [
+          "APIKIT"
+        ]
+      },
+      "filters": {
+        "project": "APIKIT"
+      },
+      "method": "llm"
+    },
+    {
+      "query": "major technical tasks in the Hadoop component",
+      "gold_intent": "search",
+      "pred_intent": "search",
+      "intent_ok": true,
+      "entities_ok": false,
+      "f1": 0.667,
+      "gold": {
+        "priorities": [
+          "Major"
+        ],
+        "issue_types": [
+          "Technical task"
+        ],
+        "components": [
+          "Hadoop"
+        ]
+      },
+      "pred": {
+        "priorities": [
+          "Major"
+        ],
+        "issue_types": [
+          "Task"
+        ],
+        "components": [
+          "Hadoop"
+        ]
+      },
+      "filters": {
+        "issue_type": "Task",
+        "priority": "Major",
+        "components": [
+          "Hadoop"
+        ]
+      },
+      "method": "llm"
+    },
+    {
+      "query": "give me a story point estimate for XD-1111",
+      "gold_intent": "suggest",
+      "pred_intent": "suggest",
+      "intent_ok": true,
+      "entities_ok": true,
+      "f1": 1.0,
+      "gold": {
+        "issue_keys": [
+          "XD-1111"
+        ],
+        "projects": [
+          "XD"
+        ]
+      },
+      "pred": {
+        "issue_keys": [
+          "XD-1111"
+        ],
+        "projects": [
+          "XD"
+        ]
+      },
+      "filters": {
+        "project": "XD"
+      },
+      "method": "llm"
+    },
+    {
+      "query": "which component does XD-3500 belong to, in your opinion?",
+      "gold_intent": "suggest",
+      "pred_intent": "suggest",
+      "intent_ok": true,
+      "entities_ok": true,
+      "f1": 1.0,
+      "gold": {
+        "issue_keys": [
+          "XD-3500"
+        ],
+        "projects": [
+          "XD"
+        ]
+      },
+      "pred": {
+        "issue_keys": [
+          "XD-3500"
+        ],
+        "projects": [
+          "XD"
+        ]
+      },
+      "filters": {
+        "project": "XD"
+      },
+      "method": "llm"
+    },
+    {
+      "query": "who is the best person to pick up APIKIT-300?",
+      "gold_intent": "suggest",
+      "pred_intent": "suggest",
+      "intent_ok": true,
+      "entities_ok": true,
+      "f1": 1.0,
+      "gold": {
+        "issue_keys": [
+          "APIKIT-300"
+        ],
+        "projects": [
+          "APIKIT"
+        ]
+      },
+      "pred": {
+        "issue_keys": [
+          "APIKIT-300"
+        ],
+        "projects": [
+          "APIKIT"
+        ]
+      },
+      "filters": {
+        "project": "APIKIT"
+      },
+      "method": "llm"
+    },
+    {
+      "query": "help me fill sprint 70 up to our capacity",
+      "gold_intent": "plan",
+      "pred_intent": "plan",
+      "intent_ok": true,
+      "entities_ok": true,
+      "f1": 1.0,
+      "gold": {
+        "sprints": [
+          "70"
+        ]
+      },
+      "pred": {
+        "sprints": [
+          "70"
+        ]
+      },
+      "filters": {},
+      "method": "llm"
+    },
+    {
+      "query": "lower XD-1500 to Minor priority",
+      "gold_intent": "write",
+      "pred_intent": "write",
+      "intent_ok": true,
+      "entities_ok": true,
+      "f1": 1.0,
+      "gold": {
+        "issue_keys": [
+          "XD-1500"
+        ],
+        "projects": [
+          "XD"
+        ],
+        "priorities": [
+          "Minor"
+        ]
+      },
+      "pred": {
+        "issue_keys": [
+          "XD-1500"
+        ],
+        "projects": [
+          "XD"
+        ],
+        "priorities": [
+          "Minor"
+        ]
+      },
+      "filters": {
+        "project": "XD",
+        "priority": "Minor"
+      },
+      "method": "llm"
+    },
+    {
+      "query": "reopen XD-3100",
+      "gold_intent": "write",
+      "pred_intent": "write",
+      "intent_ok": true,
+      "entities_ok": true,
+      "f1": 1.0,
+      "gold": {
+        "issue_keys": [
+          "XD-3100"
+        ],
+        "projects": [
+          "XD"
+        ]
+      },
+      "pred": {
+        "issue_keys": [
+          "XD-3100"
+        ],
+        "projects": [
+          "XD"
+        ]
+      },
+      "filters": {
+        "project": "XD"
+      },
+      "method": "llm"
+    },
+    {
+      "query": "set story points on XD-2001 to 5",
+      "gold_intent": "write",
+      "pred_intent": "write",
+      "intent_ok": true,
+      "entities_ok": true,
+      "f1": 1.0,
+      "gold": {
+        "issue_keys": [
+          "XD-2001"
+        ],
+        "projects": [
+          "XD"
+        ]
+      },
+      "pred": {
+        "issue_keys": [
+          "XD-2001"
+        ],
+        "projects": [
+          "XD"
+        ]
+      },
+      "filters": {
+        "project": "XD"
+      },
+      "method": "llm"
+    },
+    {
+      "query": "how many stories were completed in sprint 45?",
+      "gold_intent": "analyze",
+      "pred_intent": "analyze",
+      "intent_ok": true,
+      "entities_ok": true,
+      "f1": 1.0,
+      "gold": {
+        "issue_types": [
+          "Story"
+        ],
+        "sprints": [
+          "45"
+        ]
+      },
+      "pred": {
+        "issue_types": [
+          "Story"
+        ],
+        "sprints": [
+          "45"
+        ]
+      },
+      "filters": {
+        "issue_type": "Story"
+      },
+      "method": "llm"
+    },
+    {
+      "query": "what is holding up the 1.1 GA release?",
+      "gold_intent": "analyze",
+      "pred_intent": "analyze",
+      "intent_ok": true,
+      "entities_ok": false,
+      "f1": 0.0,
+      "gold": {
+        "versions": [
+          "1.1 GA"
+        ]
+      },
+      "pred": {},
+      "filters": {},
+      "method": "llm"
+    }
+  ]
+}

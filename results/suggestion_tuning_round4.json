@@ -1,0 +1,115 @@
+{
+  "story_points": [
+    {
+      "variant": "k=10 baseline",
+      "result": [
+        1.74,
+        0.735
+      ]
+    },
+    {
+      "variant": "k=15 same_type rec=365",
+      "result": [
+        1.51,
+        0.75
+      ]
+    },
+    {
+      "variant": "k=20 same_type rec=365",
+      "result": [
+        1.565,
+        0.765
+      ]
+    }
+  ],
+  "components": [
+    {
+      "variant": "baseline max=3 k=15",
+      "result": [
+        0.595,
+        200
+      ]
+    },
+    {
+      "variant": "max=1 k=30 rec=180",
+      "result": [
+        0.67,
+        200
+      ]
+    },
+    {
+      "variant": "+LLM pick (always)",
+      "result": [
+        0.74,
+        200
+      ]
+    },
+    {
+      "variant": "+LLM pick when share<0.6",
+      "result": [
+        0.745,
+        200
+      ]
+    },
+    {
+      "variant": "+LLM pick when share<0.8",
+      "result": [
+        0.74,
+        200
+      ]
+    }
+  ],
+  "priority": [
+    {
+      "variant": "baseline k=20 cues",
+      "result": [
+        0.705,
+        200
+      ]
+    },
+    {
+      "variant": "k=40 rec=90 nocues",
+      "result": [
+        0.74,
+        200
+      ]
+    },
+    {
+      "variant": "+reporter habit 4.0",
+      "result": [
+        0.78,
+        200
+      ]
+    },
+    {
+      "variant": "+reporter habit 8.0",
+      "result": [
+        0.775,
+        200
+      ]
+    }
+  ],
+  "assignee": [
+    {
+      "variant": "baseline",
+      "result": [
+        0.45,
+        0.735
+      ]
+    },
+    {
+      "variant": "self-assign>=0.6 + reporter 0.3",
+      "result": [
+        0.63,
+        0.795
+      ]
+    },
+    {
+      "variant": "self-assign>=0.5 + reporter 0.3",
+      "result": [
+        0.61,
+        0.795
+      ]
+    }
+  ]
+}

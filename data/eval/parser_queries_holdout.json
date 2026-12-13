@@ -1,0 +1,15 @@
+[
+  {"query": "tickets about HDFS sink rollover that are done", "intent": "search", "entities": {"statuses": ["Done"]}},
+  {"query": "look up APIKIT-120", "intent": "search", "entities": {"issue_keys": ["APIKIT-120"], "projects": ["APIKIT"]}},
+  {"query": "major technical tasks in the Hadoop component", "intent": "search",
+   "entities": {"priorities": ["Major"], "issue_types": ["Technical task"], "components": ["Hadoop"]}},
+  {"query": "give me a story point estimate for XD-1111", "intent": "suggest", "entities": {"issue_keys": ["XD-1111"], "projects": ["XD"]}},
+  {"query": "which component does XD-3500 belong to, in your opinion?", "intent": "suggest", "entities": {"issue_keys": ["XD-3500"], "projects": ["XD"]}},
+  {"query": "who is the best person to pick up APIKIT-300?", "intent": "suggest", "entities": {"issue_keys": ["APIKIT-300"], "projects": ["APIKIT"]}},
+  {"query": "help me fill sprint 70 up to our capacity", "intent": "plan", "entities": {"sprints": ["70"]}},
+  {"query": "lower XD-1500 to Minor priority", "intent": "write", "entities": {"issue_keys": ["XD-1500"], "projects": ["XD"], "priorities": ["Minor"]}},
+  {"query": "reopen XD-3100", "intent": "write", "entities": {"issue_keys": ["XD-3100"], "projects": ["XD"]}},
+  {"query": "set story points on XD-2001 to 5", "intent": "write", "entities": {"issue_keys": ["XD-2001"], "projects": ["XD"]}},
+  {"query": "how many stories were completed in sprint 45?", "intent": "analyze", "entities": {"issue_types": ["Story"], "sprints": ["45"]}},
+  {"query": "what is holding up the 1.1 GA release?", "intent": "analyze", "entities": {"versions": ["1.1 GA"]}}
+]

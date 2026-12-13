@@ -1,0 +1,609 @@
+[
+ {
+  "query": "Show me open bugs in the REST component",
+  "intent": "search",
+  "entities": {
+   "statuses": [
+    "Open"
+   ],
+   "issue_types": [
+    "Bug"
+   ],
+   "components": [
+    "REST"
+   ]
+  }
+ },
+ {
+  "query": "find issues about kafka message bus throughput",
+  "intent": "search",
+  "entities": {}
+ },
+ {
+  "query": "XD-1500",
+  "intent": "search",
+  "entities": {
+   "issue_keys": [
+    "XD-1500"
+   ],
+   "projects": [
+    "XD"
+   ]
+  }
+ },
+ {
+  "query": "list critical bugs in Spring XD that are still in progress",
+  "intent": "search",
+  "entities": {
+   "priorities": [
+    "Critical"
+   ],
+   "issue_types": [
+    "Bug"
+   ],
+   "projects": [
+    "XD"
+   ],
+   "statuses": [
+    "In Progress"
+   ]
+  }
+ },
+ {
+  "query": "any stories about the YARN Runtime marked as blocker?",
+  "intent": "search",
+  "entities": {
+   "issue_types": [
+    "Story"
+   ],
+   "components": [
+    "YARN Runtime"
+   ],
+   "priorities": [
+    "Blocker"
+   ]
+  }
+ },
+ {
+  "query": "search APIkit for SOAP Scaffolder issues",
+  "intent": "search",
+  "entities": {
+   "projects": [
+    "APIKIT"
+   ],
+   "components": [
+    "SOAP Scaffolder"
+   ]
+  }
+ },
+ {
+  "query": "which issues mention JdbcHdfsJob failing on large tables",
+  "intent": "search",
+  "entities": {}
+ },
+ {
+  "query": "show me the to do epics for the Batch component",
+  "intent": "search",
+  "entities": {
+   "statuses": [
+    "To Do"
+   ],
+   "issue_types": [
+    "Epic"
+   ],
+   "components": [
+    "Batch"
+   ]
+  }
+ },
+ {
+  "query": "issues related to XD-2950",
+  "intent": "search",
+  "entities": {
+   "issue_keys": [
+    "XD-2950"
+   ],
+   "projects": [
+    "XD"
+   ]
+  }
+ },
+ {
+  "query": "closed improvements for the shell CLI",
+  "intent": "search",
+  "entities": {
+   "statuses": [
+    "Closed"
+   ],
+   "issue_types": [
+    "Improvement"
+   ],
+   "components": [
+    "CLI"
+   ]
+  }
+ },
+ {
+  "query": "find minor tasks about documentation in Mule APIkit",
+  "intent": "search",
+  "entities": {
+   "priorities": [
+    "Minor"
+   ],
+   "issue_types": [
+    "Task"
+   ],
+   "components": [
+    "Documentation"
+   ],
+   "projects": [
+    "APIKIT"
+   ]
+  }
+ },
+ {
+  "query": "Can you suggest better components for XD-2001?",
+  "intent": "suggest",
+  "entities": {
+   "issue_keys": [
+    "XD-2001"
+   ],
+   "projects": [
+    "XD"
+   ]
+  }
+ },
+ {
+  "query": "How many story points should XD-3100 be?",
+  "intent": "suggest",
+  "entities": {
+   "issue_keys": [
+    "XD-3100"
+   ],
+   "projects": [
+    "XD"
+   ]
+  }
+ },
+ {
+  "query": "who should work on XD-2950?",
+  "intent": "suggest",
+  "entities": {
+   "issue_keys": [
+    "XD-2950"
+   ],
+   "projects": [
+    "XD"
+   ]
+  }
+ },
+ {
+  "query": "improve the title of APIKIT-300",
+  "intent": "suggest",
+  "entities": {
+   "issue_keys": [
+    "APIKIT-300"
+   ],
+   "projects": [
+    "APIKIT"
+   ]
+  }
+ },
+ {
+  "query": "what priority would you recommend for XD-3500?",
+  "intent": "suggest",
+  "entities": {
+   "issue_keys": [
+    "XD-3500"
+   ],
+   "projects": [
+    "XD"
+   ]
+  }
+ },
+ {
+  "query": "estimate XD-2500 for me",
+  "intent": "suggest",
+  "entities": {
+   "issue_keys": [
+    "XD-2500"
+   ],
+   "projects": [
+    "XD"
+   ]
+  }
+ },
+ {
+  "query": "recommend an assignee and components for XD-1111",
+  "intent": "suggest",
+  "entities": {
+   "issue_keys": [
+    "XD-1111"
+   ],
+   "projects": [
+    "XD"
+   ]
+  }
+ },
+ {
+  "query": "is the summary of XD-777 clear enough or should it be rewritten?",
+  "intent": "suggest",
+  "entities": {
+   "issue_keys": [
+    "XD-777"
+   ],
+   "projects": [
+    "XD"
+   ]
+  }
+ },
+ {
+  "query": "Plan the next sprint for XD with 4 developers",
+  "intent": "plan",
+  "entities": {
+   "projects": [
+    "XD"
+   ]
+  }
+ },
+ {
+  "query": "what can we fit into the next sprint if two people are on vacation?",
+  "intent": "plan",
+  "entities": {}
+ },
+ {
+  "query": "build a sprint plan for Mule APIkit at 80 percent capacity",
+  "intent": "plan",
+  "entities": {
+   "projects": [
+    "APIKIT"
+   ]
+  }
+ },
+ {
+  "query": "how much capacity does the team have next sprint with user 12 at half time?",
+  "intent": "plan",
+  "entities": {}
+ },
+ {
+  "query": "propose the composition of sprint 69 from the highest priority bugs",
+  "intent": "plan",
+  "entities": {
+   "sprints": [
+    "69"
+   ],
+   "issue_types": [
+    "Bug"
+   ]
+  }
+ },
+ {
+  "query": "which backlog items should go into the upcoming sprint for Spring XD?",
+  "intent": "plan",
+  "entities": {
+   "projects": [
+    "XD"
+   ]
+  }
+ },
+ {
+  "query": "set the priority of XD-1111 to Critical",
+  "intent": "write",
+  "entities": {
+   "issue_keys": [
+    "XD-1111"
+   ],
+   "projects": [
+    "XD"
+   ],
+   "priorities": [
+    "Critical"
+   ]
+  }
+ },
+ {
+  "query": "move XD-1500 into sprint 40",
+  "intent": "write",
+  "entities": {
+   "issue_keys": [
+    "XD-1500"
+   ],
+   "projects": [
+    "XD"
+   ],
+   "sprints": [
+    "40"
+   ]
+  }
+ },
+ {
+  "query": "close XD-777 as won't fix",
+  "intent": "write",
+  "entities": {
+   "issue_keys": [
+    "XD-777"
+   ],
+   "projects": [
+    "XD"
+   ]
+  }
+ },
+ {
+  "query": "assign XD-2950 to user 15",
+  "intent": "write",
+  "entities": {
+   "issue_keys": [
+    "XD-2950"
+   ],
+   "projects": [
+    "XD"
+   ]
+  }
+ },
+ {
+  "query": "add the Batch component to XD-2001 and XD-2500",
+  "intent": "write",
+  "entities": {
+   "issue_keys": [
+    "XD-2001",
+    "XD-2500"
+   ],
+   "projects": [
+    "XD"
+   ],
+   "components": [
+    "Batch"
+   ]
+  }
+ },
+ {
+  "query": "transition APIKIT-300 to In Progress",
+  "intent": "write",
+  "entities": {
+   "issue_keys": [
+    "APIKIT-300"
+   ],
+   "projects": [
+    "APIKIT"
+   ],
+   "statuses": [
+    "In Progress"
+   ]
+  }
+ },
+ {
+  "query": "rename XD-3100 to 'Taps duplicate messages when module count > 1'",
+  "intent": "write",
+  "entities": {
+   "issue_keys": [
+    "XD-3100"
+   ],
+   "projects": [
+    "XD"
+   ]
+  }
+ },
+ {
+  "query": "What's blocking release 1.0 GA?",
+  "intent": "analyze",
+  "entities": {
+   "versions": [
+    "1.0 GA"
+   ]
+  }
+ },
+ {
+  "query": "what is our velocity over the last 5 sprints?",
+  "intent": "analyze",
+  "entities": {}
+ },
+ {
+  "query": "generate release notes for version 1.2 GA of Spring XD",
+  "intent": "analyze",
+  "entities": {
+   "versions": [
+    "1.2 GA"
+   ],
+   "projects": [
+    "XD"
+   ]
+  }
+ },
+ {
+  "query": "is sprint 52 at risk?",
+  "intent": "analyze",
+  "entities": {
+   "sprints": [
+    "52"
+   ]
+  }
+ },
+ {
+  "query": "how many blocker bugs are still open in APIKIT?",
+  "intent": "analyze",
+  "entities": {
+   "priorities": [
+    "Blocker"
+   ],
+   "issue_types": [
+    "Bug"
+   ],
+   "statuses": [
+    "Open"
+   ],
+   "projects": [
+    "APIKIT"
+   ]
+  }
+ },
+ {
+  "query": "show the acceptance rate of story point suggestions",
+  "intent": "analyze",
+  "entities": {}
+ },
+ {
+  "query": "how healthy was sprint 60 for XD?",
+  "intent": "analyze",
+  "entities": {
+   "sprints": [
+    "60"
+   ],
+   "projects": [
+    "XD"
+   ]
+  }
+ },
+ {
+  "query": "tickets about HDFS sink rollover that are done",
+  "intent": "search",
+  "entities": {
+   "statuses": [
+    "Done"
+   ]
+  },
+  "holdout": true
+ },
+ {
+  "query": "look up APIKIT-120",
+  "intent": "search",
+  "entities": {
+   "issue_keys": [
+    "APIKIT-120"
+   ],
+   "projects": [
+    "APIKIT"
+   ]
+  },
+  "holdout": true
+ },
+ {
+  "query": "major technical tasks in the Hadoop component",
+  "intent": "search",
+  "entities": {
+   "priorities": [
+    "Major"
+   ],
+   "issue_types": [
+    "Technical task"
+   ],
+   "components": [
+    "Hadoop"
+   ]
+  },
+  "holdout": true
+ },
+ {
+  "query": "give me a story point estimate for XD-1111",
+  "intent": "suggest",
+  "entities": {
+   "issue_keys": [
+    "XD-1111"
+   ],
+   "projects": [
+    "XD"
+   ]
+  },
+  "holdout": true
+ },
+ {
+  "query": "which component does XD-3500 belong to, in your opinion?",
+  "intent": "suggest",
+  "entities": {
+   "issue_keys": [
+    "XD-3500"
+   ],
+   "projects": [
+    "XD"
+   ]
+  },
+  "holdout": true
+ },
+ {
+  "query": "who is the best person to pick up APIKIT-300?",
+  "intent": "suggest",
+  "entities": {
+   "issue_keys": [
+    "APIKIT-300"
+   ],
+   "projects": [
+    "APIKIT"
+   ]
+  },
+  "holdout": true
+ },
+ {
+  "query": "help me fill sprint 70 up to our capacity",
+  "intent": "plan",
+  "entities": {
+   "sprints": [
+    "70"
+   ]
+  },
+  "holdout": true
+ },
+ {
+  "query": "lower XD-1500 to Minor priority",
+  "intent": "write",
+  "entities": {
+   "issue_keys": [
+    "XD-1500"
+   ],
+   "projects": [
+    "XD"
+   ],
+   "priorities": [
+    "Minor"
+   ]
+  },
+  "holdout": true
+ },
+ {
+  "query": "reopen XD-3100",
+  "intent": "write",
+  "entities": {
+   "issue_keys": [
+    "XD-3100"
+   ],
+   "projects": [
+    "XD"
+   ]
+  },
+  "holdout": true
+ },
+ {
+  "query": "set story points on XD-2001 to 5",
+  "intent": "write",
+  "entities": {
+   "issue_keys": [
+    "XD-2001"
+   ],
+   "projects": [
+    "XD"
+   ]
+  },
+  "holdout": true
+ },
+ {
+  "query": "how many stories were completed in sprint 45?",
+  "intent": "analyze",
+  "entities": {
+   "issue_types": [
+    "Story"
+   ],
+   "sprints": [
+    "45"
+   ]
+  },
+  "holdout": true
+ },
+ {
+  "query": "what is holding up the 1.1 GA release?",
+  "intent": "analyze",
+  "entities": {
+   "versions": [
+    "1.1 GA"
+   ]
+  },
+  "holdout": true
+ }
+]

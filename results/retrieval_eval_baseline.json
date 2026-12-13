@@ -1,0 +1,1580 @@
+{
+  "alpha": 0.7,
+  "n_queries": 33,
+  "tag": "baseline",
+  "modes": {
+    "semantic": {
+      "recall@5": 0.7424,
+      "precision@5": 0.4121,
+      "mrr": 0.6279,
+      "avg_latency_ms": 3.0,
+      "p95_latency_ms": 5.9,
+      "latencies_ms": [
+        7.003749953582883,
+        6.6274160053581,
+        4.675625008530915,
+        4.321624990552664,
+        5.477749975398183,
+        5.147709045559168,
+        4.215792054310441,
+        3.660541959106922,
+        3.999417065642774,
+        3.560959012247622,
+        3.1664579873904586,
+        3.2510419841855764,
+        2.9548329766839743,
+        3.0173331033438444,
+        3.043958102352917,
+        2.769207931123674,
+        2.568167052231729,
+        2.1154589485377073,
+        2.156583941541612,
+        1.768832909874618,
+        1.4586669858545065,
+        1.9905420485883951,
+        2.0011250162497163,
+        2.0246250787749887,
+        1.6010419931262732,
+        1.6002919292077422,
+        1.9130000146105886,
+        1.7052090261131525,
+        1.7538749380037189,
+        1.7301250481978059,
+        2.0625829929485917,
+        2.0158340921625495,
+        2.023666980676353
+      ],
+      "recall_by_family": {
+        "paraphrase": 1.0,
+        "duplicate": 0.556,
+        "identifier": 0.833,
+        "key": 0.0
+      }
+    },
+    "keyword": {
+      "recall@5": 0.7879,
+      "precision@5": 0.3333,
+      "mrr": 0.7462,
+      "avg_latency_ms": 2.1,
+      "p95_latency_ms": 2.8,
+      "latencies_ms": [
+        2.8429999947547913,
+        2.6353750145062804,
+        2.66400002874434,
+        2.633166965097189,
+        2.6167499599978328,
+        2.691208035685122,
+        1.5290000010281801,
+        2.571999910287559,
+        2.7133330004289746,
+        2.6089169550687075,
+        2.8907499508932233,
+        2.671124995686114,
+        1.1131670325994492,
+        2.3307499941438437,
+        2.842083922587335,
+        1.135749975219369,
+        1.5344579005613923,
+        0.7142910035327077,
+        1.129999989643693,
+        2.1065829787403345,
+        2.5041670305654407,
+        2.447791979648173,
+        1.8004999728873372,
+        2.3186668986454606,
+        2.087416942231357,
+        2.5037500308826566,
+        2.100624958984554,
+        2.5520409690216184,
+        2.3087499430403113,
+        2.6227920316159725,
+        0.49841601867228746,
+        0.49629202112555504,
+        0.4909579874947667
+      ],
+      "recall_by_family": {
+        "paraphrase": 0.833,
+        "duplicate": 0.444,
+        "identifier": 1.0,
+        "key": 1.0
+      }
+    },
+    "hybrid": {
+      "recall@5": 0.7879,
+      "precision@5": 0.4242,
+      "mrr": 0.7045,
+      "avg_latency_ms": 5.9,
+      "p95_latency_ms": 7.5,
+      "latencies_ms": [
+        5.917042028158903,
+        6.638625054620206,
+        6.868249969556928,
+        6.889375043101609,
+        6.830667029134929,
+        7.348750019446015,
+        4.705165978521109,
+        7.089708000421524,
+        7.248957990668714,
+        6.973042036406696,
+        7.6268749544397,
+        7.315417053177953,
+        4.090707981958985,
+        6.32466608658433,
+        7.968666963279247,
+        4.247042001225054,
+        5.019042058847845,
+        3.1772080110386014,
+        4.156250040978193,
+        5.877792020328343,
+        6.127665983512998,
+        6.568124983459711,
+        5.475208046846092,
+        6.642707972787321,
+        5.942374933511019,
+        6.460750009864569,
+        6.12341589294374,
+        6.684334017336369,
+        6.455665919929743,
+        7.150333025492728,
+        3.167124930769205,
+        3.0228750547394156,
+        3.1525830272585154
+      ],
+      "recall_by_family": {
+        "paraphrase": 1.0,
+        "duplicate": 0.556,
+        "identifier": 1.0,
+        "key": 0.0
+      }
+    }
+  },
+  "per_query": [
+    {
+      "id": "R01",
+      "family": "paraphrase",
+      "query": "error thrown in processor on secondary stream halts main stream output to sink",
+      "relevant": [
+        "XD-2201"
+      ],
+      "semantic": {
+        "recall@5": 1.0,
+        "top5": [
+          "XD-2201",
+          "XD-3119",
+          "XD-3081",
+          "XD-2118",
+          "XD-3652"
+        ]
+      },
+      "keyword": {
+        "recall@5": 1.0,
+        "top5": [
+          "XD-2201",
+          "XD-2924",
+          "XD-2683",
+          "XD-851",
+          "XD-2779"
+        ]
+      },
+      "hybrid": {
+        "recall@5": 1.0,
+        "top5": [
+          "XD-2201",
+          "XD-2118",
+          "XD-2175",
+          "XD-3119",
+          "XD-3081"
+        ]
+      }
+    },
+    {
+      "id": "R02",
+      "family": "paraphrase",
+      "query": "slow endpoint returning full module info with metadata, needs caching to speed up",
+      "relevant": [
+        "XD-3004"
+      ],
+      "semantic": {
+        "recall@5": 1.0,
+        "top5": [
+          "XD-3004",
+          "XD-2887",
+          "XD-1282",
+          "XD-3328",
+          "XD-3329"
+        ]
+      },
+      "keyword": {
+        "recall@5": 0.0,
+        "top5": [
+          "XD-3453",
+          "XD-2887",
+          "XD-1282",
+          "XD-3329",
+          "XD-3328"
+        ]
+      },
+      "hybrid": {
+        "recall@5": 1.0,
+        "top5": [
+          "XD-2887",
+          "XD-3004",
+          "XD-1282",
+          "XD-3453",
+          "XD-3328"
+        ]
+      }
+    },
+    {
+      "id": "R03",
+      "family": "paraphrase",
+      "query": "add test for database sink skipping table setup, rows doubled on second job run",
+      "relevant": [
+        "XD-1879"
+      ],
+      "semantic": {
+        "recall@5": 1.0,
+        "top5": [
+          "XD-1879",
+          "XD-1191",
+          "XD-2211",
+          "XD-1620",
+          "XD-3235"
+        ]
+      },
+      "keyword": {
+        "recall@5": 1.0,
+        "top5": [
+          "XD-1620",
+          "XD-1879",
+          "XD-1191",
+          "XD-2309",
+          "XD-830"
+        ]
+      },
+      "hybrid": {
+        "recall@5": 1.0,
+        "top5": [
+          "XD-1879",
+          "XD-1191",
+          "XD-1620",
+          "XD-2211",
+          "XD-2720"
+        ]
+      }
+    },
+    {
+      "id": "R04",
+      "family": "paraphrase",
+      "query": "include web frontend files in release zip so admin server serves dashboard after extracting",
+      "relevant": [
+        "XD-729"
+      ],
+      "semantic": {
+        "recall@5": 1.0,
+        "top5": [
+          "XD-1506",
+          "XD-729",
+          "XD-3397",
+          "XD-3659",
+          "XD-1426"
+        ]
+      },
+      "keyword": {
+        "recall@5": 0.0,
+        "top5": [
+          "XD-3397",
+          "XD-3761",
+          "XD-3732",
+          "XD-76",
+          "XD-1314"
+        ]
+      },
+      "hybrid": {
+        "recall@5": 1.0,
+        "top5": [
+          "XD-1506",
+          "XD-729",
+          "XD-3397",
+          "XD-111",
+          "XD-76"
+        ]
+      }
+    },
+    {
+      "id": "R05",
+      "family": "paraphrase",
+      "query": "composed module ignores content type between source and processor, handler fails on emitted object",
+      "relevant": [
+        "XD-3474"
+      ],
+      "semantic": {
+        "recall@5": 1.0,
+        "top5": [
+          "XD-3474",
+          "XD-2487",
+          "XD-692",
+          "XD-3168",
+          "XD-204"
+        ]
+      },
+      "keyword": {
+        "recall@5": 1.0,
+        "top5": [
+          "XD-3474",
+          "XD-3475",
+          "XD-1035",
+          "XD-916",
+          "XD-692"
+        ]
+      },
+      "hybrid": {
+        "recall@5": 1.0,
+        "top5": [
+          "XD-3474",
+          "XD-2487",
+          "XD-692",
+          "XD-1035",
+          "XD-3475"
+        ]
+      }
+    },
+    {
+      "id": "R06",
+      "family": "paraphrase",
+      "query": "module settings passed to CloudFoundry app as environment variables need correct naming check",
+      "relevant": [
+        "XD-3326"
+      ],
+      "semantic": {
+        "recall@5": 1.0,
+        "top5": [
+          "XD-3326",
+          "XD-3570",
+          "XD-3333",
+          "XD-3332",
+          "XD-1113"
+        ]
+      },
+      "keyword": {
+        "recall@5": 1.0,
+        "top5": [
+          "XD-3326",
+          "XD-3332",
+          "XD-3324",
+          "XD-843",
+          "XD-3333"
+        ]
+      },
+      "hybrid": {
+        "recall@5": 1.0,
+        "top5": [
+          "XD-3326",
+          "XD-3332",
+          "XD-3333",
+          "XD-3570",
+          "XD-1113"
+        ]
+      }
+    },
+    {
+      "id": "R07",
+      "family": "paraphrase",
+      "query": "hundreds of unit tests fail on Windows but pass on Linux",
+      "relevant": [
+        "APIKIT-676"
+      ],
+      "semantic": {
+        "recall@5": 1.0,
+        "top5": [
+          "APIKIT-676",
+          "XD-3058",
+          "XD-1502",
+          "XD-2662",
+          "XD-2607"
+        ]
+      },
+      "keyword": {
+        "recall@5": 1.0,
+        "top5": [
+          "APIKIT-676",
+          "XD-2104",
+          "XD-3058",
+          "XD-2607",
+          "APIKIT-2146"
+        ]
+      },
+      "hybrid": {
+        "recall@5": 1.0,
+        "top5": [
+          "APIKIT-676",
+          "XD-3058",
+          "XD-2607",
+          "XD-2662",
+          "XD-2791"
+        ]
+      }
+    },
+    {
+      "id": "R08",
+      "family": "paraphrase",
+      "query": "automatic detection of module kind still wrong in edge cases, needs whole stream context",
+      "relevant": [
+        "XD-1297"
+      ],
+      "semantic": {
+        "recall@5": 1.0,
+        "top5": [
+          "XD-1297",
+          "XD-1772",
+          "XD-777",
+          "XD-164",
+          "XD-1788"
+        ]
+      },
+      "keyword": {
+        "recall@5": 1.0,
+        "top5": [
+          "XD-1297",
+          "XD-2753",
+          "XD-1844",
+          "XD-651",
+          "XD-920"
+        ]
+      },
+      "hybrid": {
+        "recall@5": 1.0,
+        "top5": [
+          "XD-1297",
+          "XD-1844",
+          "XD-2222",
+          "XD-1914",
+          "XD-478"
+        ]
+      }
+    },
+    {
+      "id": "R09",
+      "family": "paraphrase",
+      "query": "annotation-based approach so modules get input and output channels created automatically instead of manual beans",
+      "relevant": [
+        "XD-3233"
+      ],
+      "semantic": {
+        "recall@5": 1.0,
+        "top5": [
+          "XD-3233",
+          "XD-96",
+          "XD-132",
+          "XD-173",
+          "XD-2082"
+        ]
+      },
+      "keyword": {
+        "recall@5": 1.0,
+        "top5": [
+          "XD-3233",
+          "XD-3465",
+          "XD-825",
+          "APIKIT-384",
+          "XD-2738"
+        ]
+      },
+      "hybrid": {
+        "recall@5": 1.0,
+        "top5": [
+          "XD-3233",
+          "XD-173",
+          "XD-96",
+          "XD-132",
+          "XD-98"
+        ]
+      }
+    },
+    {
+      "id": "R10",
+      "family": "paraphrase",
+      "query": "fetch extra driver jar from web URL onto cloud instances during deployment so CI can start",
+      "relevant": [
+        "XD-2003"
+      ],
+      "semantic": {
+        "recall@5": 1.0,
+        "top5": [
+          "XD-2003",
+          "XD-972",
+          "XD-2051",
+          "XD-3615",
+          "XD-969"
+        ]
+      },
+      "keyword": {
+        "recall@5": 1.0,
+        "top5": [
+          "XD-2003",
+          "XD-1238",
+          "XD-3461",
+          "XD-3029",
+          "XD-2711"
+        ]
+      },
+      "hybrid": {
+        "recall@5": 1.0,
+        "top5": [
+          "XD-2003",
+          "XD-972",
+          "XD-2158",
+          "XD-1244",
+          "XD-3196"
+        ]
+      }
+    },
+    {
+      "id": "R11",
+      "family": "paraphrase",
+      "query": "module configuration parameters handling incomplete: plugin-supplied values, readable default descriptions, bean validation missing",
+      "relevant": [
+        "XD-1050"
+      ],
+      "semantic": {
+        "recall@5": 1.0,
+        "top5": [
+          "XD-1261",
+          "XD-1050",
+          "XD-3470",
+          "XD-353",
+          "XD-953"
+        ]
+      },
+      "keyword": {
+        "recall@5": 1.0,
+        "top5": [
+          "APIKIT-194",
+          "XD-3470",
+          "XD-1050",
+          "XD-2874",
+          "APIKIT-9"
+        ]
+      },
+      "hybrid": {
+        "recall@5": 1.0,
+        "top5": [
+          "XD-1261",
+          "XD-1050",
+          "XD-3470",
+          "XD-2874",
+          "XD-1351"
+        ]
+      }
+    },
+    {
+      "id": "R12",
+      "family": "paraphrase",
+      "query": "duplicate Redis connection factory beans in cloud deployment, centralize cloud connector dependencies in one module",
+      "relevant": [
+        "XD-3424"
+      ],
+      "semantic": {
+        "recall@5": 1.0,
+        "top5": [
+          "XD-3424",
+          "XD-3615",
+          "XD-1185",
+          "XD-3396",
+          "XD-182"
+        ]
+      },
+      "keyword": {
+        "recall@5": 1.0,
+        "top5": [
+          "XD-3424",
+          "XD-3396",
+          "XD-200",
+          "XD-3504",
+          "XD-3360"
+        ]
+      },
+      "hybrid": {
+        "recall@5": 1.0,
+        "top5": [
+          "XD-3424",
+          "XD-3396",
+          "XD-3615",
+          "XD-1185",
+          "XD-1291"
+        ]
+      }
+    },
+    {
+      "id": "R13",
+      "family": "duplicate",
+      "query": "Refactor the tests so that contexts are destroyed properly",
+      "relevant": [
+        "XD-1226"
+      ],
+      "semantic": {
+        "recall@5": 0.0,
+        "top5": [
+          "XD-902",
+          "XD-1223",
+          "XD-2496",
+          "XD-589",
+          "XD-1368"
+        ]
+      },
+      "keyword": {
+        "recall@5": 0.0,
+        "top5": [
+          "XD-882",
+          "XD-1368",
+          "XD-685",
+          "XD-902",
+          "XD-1593"
+        ]
+      },
+      "hybrid": {
+        "recall@5": 0.0,
+        "top5": [
+          "XD-882",
+          "XD-902",
+          "XD-1368",
+          "XD-2496",
+          "XD-589"
+        ]
+      }
+    },
+    {
+      "id": "R14",
+      "family": "duplicate",
+      "query": "Allow easy integration with other types of message transports - remove enums for transport layers",
+      "relevant": [
+        "XD-1350"
+      ],
+      "semantic": {
+        "recall@5": 1.0,
+        "top5": [
+          "XD-1350",
+          "XD-707",
+          "XD-1592",
+          "XD-1268",
+          "XD-1593"
+        ]
+      },
+      "keyword": {
+        "recall@5": 1.0,
+        "top5": [
+          "XD-1350",
+          "XD-707",
+          "XD-636",
+          "XD-1568",
+          "XD-1552"
+        ]
+      },
+      "hybrid": {
+        "recall@5": 1.0,
+        "top5": [
+          "XD-1350",
+          "XD-707",
+          "XD-1592",
+          "XD-636",
+          "XD-1552"
+        ]
+      }
+    },
+    {
+      "id": "R15",
+      "family": "duplicate",
+      "query": "3.- Metadata Keys in Windows do not work, the Service and Port combo boxes are never populated with the values - In OSX works",
+      "relevant": [
+        "APIKIT-2178"
+      ],
+      "semantic": {
+        "recall@5": 1.0,
+        "top5": [
+          "APIKIT-2178",
+          "APIKIT-2066",
+          "APIKIT-2337",
+          "APIKIT-2063",
+          "APIKIT-2325"
+        ]
+      },
+      "keyword": {
+        "recall@5": 1.0,
+        "top5": [
+          "APIKIT-2178",
+          "APIKIT-2337",
+          "APIKIT-2197",
+          "APIKIT-2278",
+          "XD-3026"
+        ]
+      },
+      "hybrid": {
+        "recall@5": 1.0,
+        "top5": [
+          "APIKIT-2178",
+          "APIKIT-2337",
+          "APIKIT-2066",
+          "APIKIT-2278",
+          "APIKIT-2063"
+        ]
+      }
+    },
+    {
+      "id": "R16",
+      "family": "duplicate",
+      "query": "Move the CXF runtime to the SOAP Engine",
+      "relevant": [
+        "APIKIT-2339"
+      ],
+      "semantic": {
+        "recall@5": 1.0,
+        "top5": [
+          "APIKIT-2327",
+          "APIKIT-2339",
+          "APIKIT-2368",
+          "APIKIT-2379",
+          "APIKIT-2371"
+        ]
+      },
+      "keyword": {
+        "recall@5": 1.0,
+        "top5": [
+          "APIKIT-2339",
+          "APIKIT-2327",
+          "APIKIT-2368",
+          "APIKIT-2371",
+          "APIKIT-2379"
+        ]
+      },
+      "hybrid": {
+        "recall@5": 1.0,
+        "top5": [
+          "APIKIT-2327",
+          "APIKIT-2339",
+          "APIKIT-2368",
+          "APIKIT-2379",
+          "APIKIT-2371"
+        ]
+      }
+    },
+    {
+      "id": "R17",
+      "family": "duplicate",
+      "query": "Do not initialize spring batch schema on each test run",
+      "relevant": [
+        "XD-1223"
+      ],
+      "semantic": {
+        "recall@5": 0.0,
+        "top5": [
+          "XD-1879",
+          "XD-2211",
+          "XD-1012",
+          "XD-2618",
+          "XD-1200"
+        ]
+      },
+      "keyword": {
+        "recall@5": 0.0,
+        "top5": [
+          "XD-3764",
+          "XD-1879",
+          "XD-879",
+          "XD-788",
+          "XD-3300"
+        ]
+      },
+      "hybrid": {
+        "recall@5": 0.0,
+        "top5": [
+          "XD-1879",
+          "XD-2211",
+          "XD-1012",
+          "XD-1200",
+          "XD-3764"
+        ]
+      }
+    },
+    {
+      "id": "R18",
+      "family": "duplicate",
+      "query": "Duplicate messages on tap",
+      "relevant": [
+        "XD-1168"
+      ],
+      "semantic": {
+        "recall@5": 1.0,
+        "top5": [
+          "XD-2115",
+          "XD-3100",
+          "XD-3613",
+          "XD-1168",
+          "XD-522"
+        ]
+      },
+      "keyword": {
+        "recall@5": 0.0,
+        "top5": [
+          "XD-2115",
+          "XD-3613",
+          "XD-3673",
+          "XD-493",
+          "XD-2423"
+        ]
+      },
+      "hybrid": {
+        "recall@5": 1.0,
+        "top5": [
+          "XD-2115",
+          "XD-3613",
+          "XD-3100",
+          "XD-1168",
+          "XD-522"
+        ]
+      }
+    },
+    {
+      "id": "R19",
+      "family": "duplicate",
+      "query": "Tests Fail because HSQL not started",
+      "relevant": [
+        "XD-1246"
+      ],
+      "semantic": {
+        "recall@5": 0.0,
+        "top5": [
+          "XD-1379",
+          "XD-1735",
+          "XD-2573",
+          "XD-1373",
+          "XD-3090"
+        ]
+      },
+      "keyword": {
+        "recall@5": 0.0,
+        "top5": [
+          "XD-1373",
+          "XD-2187",
+          "XD-2470",
+          "XD-995",
+          "XD-2066"
+        ]
+      },
+      "hybrid": {
+        "recall@5": 0.0,
+        "top5": [
+          "XD-1373",
+          "XD-1379",
+          "XD-1735",
+          "XD-2573",
+          "XD-2187"
+        ]
+      }
+    },
+    {
+      "id": "R20",
+      "family": "duplicate",
+      "query": "When having chained uriParameters with validations, only the last one is analysed",
+      "relevant": [
+        "APIKIT-449"
+      ],
+      "semantic": {
+        "recall@5": 0.0,
+        "top5": [
+          "APIKIT-620",
+          "APIKIT-693",
+          "APIKIT-555",
+          "APIKIT-836",
+          "APIKIT-666"
+        ]
+      },
+      "keyword": {
+        "recall@5": 0.0,
+        "top5": [
+          "APIKIT-666",
+          "APIKIT-55",
+          "APIKIT-620",
+          "APIKIT-213",
+          "APIKIT-397"
+        ]
+      },
+      "hybrid": {
+        "recall@5": 0.0,
+        "top5": [
+          "APIKIT-666",
+          "APIKIT-620",
+          "APIKIT-555",
+          "APIKIT-273",
+          "APIKIT-836"
+        ]
+      }
+    },
+    {
+      "id": "R21",
+      "family": "duplicate",
+      "query": "SOAP Kit modifies soap:address location and it's not possible to use URI + \"\"?wsdl\"\" to download it",
+      "relevant": [
+        "APIKIT-2238"
+      ],
+      "semantic": {
+        "recall@5": 1.0,
+        "top5": [
+          "APIKIT-2238",
+          "APIKIT-2232",
+          "APIKIT-2213",
+          "APIKIT-2344",
+          "APIKIT-2259"
+        ]
+      },
+      "keyword": {
+        "recall@5": 1.0,
+        "top5": [
+          "APIKIT-2238",
+          "APIKIT-2323",
+          "APIKIT-2220",
+          "APIKIT-2339",
+          "APIKIT-2232"
+        ]
+      },
+      "hybrid": {
+        "recall@5": 1.0,
+        "top5": [
+          "APIKIT-2238",
+          "APIKIT-2232",
+          "APIKIT-2323",
+          "APIKIT-2344",
+          "APIKIT-2347"
+        ]
+      }
+    },
+    {
+      "id": "R22",
+      "family": "identifier",
+      "query": "org.springframework.messaging.converter message conversion exception not retried RabbitMQ binder",
+      "relevant": [
+        "XD-3144"
+      ],
+      "semantic": {
+        "recall@5": 0.0,
+        "top5": [
+          "XD-3382",
+          "XD-1597",
+          "XD-3121",
+          "XD-2509",
+          "XD-1019"
+        ]
+      },
+      "keyword": {
+        "recall@5": 1.0,
+        "top5": [
+          "XD-3144",
+          "XD-2509",
+          "XD-1291",
+          "XD-1370",
+          "XD-1597"
+        ]
+      },
+      "hybrid": {
+        "recall@5": 1.0,
+        "top5": [
+          "XD-3144",
+          "XD-2509",
+          "XD-1597",
+          "XD-3382",
+          "XD-3121"
+        ]
+      }
+    },
+    {
+      "id": "R23",
+      "family": "identifier",
+      "query": "how to configure ConnectionPoolSettings in server yaml file",
+      "relevant": [
+        "XD-2033"
+      ],
+      "semantic": {
+        "recall@5": 1.0,
+        "top5": [
+          "XD-2033",
+          "XD-3733",
+          "XD-1751",
+          "XD-1827",
+          "XD-2625"
+        ]
+      },
+      "keyword": {
+        "recall@5": 1.0,
+        "top5": [
+          "XD-2033",
+          "XD-1751",
+          "XD-2379",
+          "XD-3438",
+          "XD-1827"
+        ]
+      },
+      "hybrid": {
+        "recall@5": 1.0,
+        "top5": [
+          "XD-2033",
+          "XD-1751",
+          "XD-3733",
+          "XD-1827",
+          "XD-2379"
+        ]
+      }
+    },
+    {
+      "id": "R24",
+      "family": "identifier",
+      "query": "TaskSetManager logging dependency conflict logback slf4j binding streaming",
+      "relevant": [
+        "XD-3135"
+      ],
+      "semantic": {
+        "recall@5": 1.0,
+        "top5": [
+          "XD-3135",
+          "XD-3686",
+          "XD-1074",
+          "XD-1437",
+          "XD-3601"
+        ]
+      },
+      "keyword": {
+        "recall@5": 1.0,
+        "top5": [
+          "XD-2970",
+          "XD-3135",
+          "XD-3207",
+          "XD-1074",
+          "XD-1367"
+        ]
+      },
+      "hybrid": {
+        "recall@5": 1.0,
+        "top5": [
+          "XD-3135",
+          "XD-2970",
+          "XD-1074",
+          "XD-3686",
+          "XD-3207"
+        ]
+      }
+    },
+    {
+      "id": "R25",
+      "family": "identifier",
+      "query": "GetChildrenBuil exception when container joins after deployment request",
+      "relevant": [
+        "XD-1944"
+      ],
+      "semantic": {
+        "recall@5": 1.0,
+        "top5": [
+          "XD-1641",
+          "XD-1983",
+          "XD-2004",
+          "XD-1944",
+          "XD-1708"
+        ]
+      },
+      "keyword": {
+        "recall@5": 1.0,
+        "top5": [
+          "XD-1944",
+          "XD-1783",
+          "XD-2004",
+          "XD-1503",
+          "XD-2238"
+        ]
+      },
+      "hybrid": {
+        "recall@5": 1.0,
+        "top5": [
+          "XD-1944",
+          "XD-1641",
+          "XD-2004",
+          "XD-1983",
+          "XD-1783"
+        ]
+      }
+    },
+    {
+      "id": "R26",
+      "family": "identifier",
+      "query": "NoSuchBatchJobException thrown when listing job configurations over REST API",
+      "relevant": [
+        "XD-2316",
+        "XD-2331"
+      ],
+      "semantic": {
+        "recall@5": 0.5,
+        "top5": [
+          "XD-2316",
+          "XD-1303",
+          "XD-2812",
+          "XD-2224",
+          "XD-2272"
+        ]
+      },
+      "keyword": {
+        "recall@5": 1.0,
+        "top5": [
+          "XD-2316",
+          "XD-2331",
+          "XD-3685",
+          "XD-817",
+          "XD-1005"
+        ]
+      },
+      "hybrid": {
+        "recall@5": 1.0,
+        "top5": [
+          "XD-2316",
+          "XD-2331",
+          "XD-1303",
+          "XD-3685",
+          "XD-817"
+        ]
+      }
+    },
+    {
+      "id": "R27",
+      "family": "identifier",
+      "query": "how to register JsonPropertyAccessor in SpEL evaluation context for integration modules",
+      "relevant": [
+        "XD-900"
+      ],
+      "semantic": {
+        "recall@5": 1.0,
+        "top5": [
+          "XD-732",
+          "XD-900",
+          "XD-676",
+          "XD-2105",
+          "XD-3649"
+        ]
+      },
+      "keyword": {
+        "recall@5": 1.0,
+        "top5": [
+          "XD-900",
+          "XD-2105",
+          "XD-3581",
+          "XD-732",
+          "XD-3210"
+        ]
+      },
+      "hybrid": {
+        "recall@5": 1.0,
+        "top5": [
+          "XD-900",
+          "XD-732",
+          "XD-2105",
+          "XD-676",
+          "XD-3581"
+        ]
+      }
+    },
+    {
+      "id": "R28",
+      "family": "identifier",
+      "query": "RandomAccessDataFile failure when running Spring Boot jar on YARN cluster",
+      "relevant": [
+        "XD-3171"
+      ],
+      "semantic": {
+        "recall@5": 1.0,
+        "top5": [
+          "XD-2932",
+          "XD-3710",
+          "XD-3171",
+          "XD-3568",
+          "XD-3713"
+        ]
+      },
+      "keyword": {
+        "recall@5": 1.0,
+        "top5": [
+          "XD-3171",
+          "XD-3136",
+          "XD-3461",
+          "XD-1941",
+          "XD-844"
+        ]
+      },
+      "hybrid": {
+        "recall@5": 1.0,
+        "top5": [
+          "XD-3171",
+          "XD-1941",
+          "XD-3568",
+          "XD-3710",
+          "XD-2932"
+        ]
+      }
+    },
+    {
+      "id": "R29",
+      "family": "identifier",
+      "query": "AbstractChannelRegistry message conversion design approach for payload type handling",
+      "relevant": [
+        "XD-162"
+      ],
+      "semantic": {
+        "recall@5": 1.0,
+        "top5": [
+          "XD-701",
+          "XD-162",
+          "XD-479",
+          "XD-824",
+          "XD-32"
+        ]
+      },
+      "keyword": {
+        "recall@5": 1.0,
+        "top5": [
+          "XD-162",
+          "XD-479",
+          "XD-779",
+          "XD-1295",
+          "XD-1361"
+        ]
+      },
+      "hybrid": {
+        "recall@5": 1.0,
+        "top5": [
+          "XD-162",
+          "XD-479",
+          "XD-701",
+          "XD-824",
+          "XD-637"
+        ]
+      }
+    },
+    {
+      "id": "R30",
+      "family": "identifier",
+      "query": "DefaultContentTypeAwareConverterRegistry JSON deserialization into custom objects converter not registered",
+      "relevant": [
+        "XD-934"
+      ],
+      "semantic": {
+        "recall@5": 1.0,
+        "top5": [
+          "XD-934",
+          "XD-912",
+          "XD-162",
+          "XD-3749",
+          "XD-479"
+        ]
+      },
+      "keyword": {
+        "recall@5": 1.0,
+        "top5": [
+          "XD-934",
+          "XD-162",
+          "XD-912",
+          "XD-3749",
+          "XD-3651"
+        ]
+      },
+      "hybrid": {
+        "recall@5": 1.0,
+        "top5": [
+          "XD-934",
+          "XD-912",
+          "XD-162",
+          "XD-3749",
+          "XD-1741"
+        ]
+      }
+    },
+    {
+      "id": "R31",
+      "family": "key",
+      "query": "what is the status of XD-1838",
+      "relevant": [
+        "XD-1838"
+      ],
+      "semantic": {
+        "recall@5": 0.0,
+        "top5": [
+          "XD-1819",
+          "XD-1889",
+          "XD-1835",
+          "XD-2801",
+          "XD-2978"
+        ]
+      },
+      "keyword": {
+        "recall@5": 1.0,
+        "top5": [
+          "XD-1838",
+          "XD-3656",
+          "XD-3678",
+          "XD-3679",
+          "XD-3681"
+        ]
+      },
+      "hybrid": {
+        "recall@5": 0.0,
+        "top5": [
+          "XD-1835",
+          "XD-3328",
+          "XD-3679",
+          "XD-3329",
+          "XD-3678"
+        ]
+      }
+    },
+    {
+      "id": "R32",
+      "family": "key",
+      "query": "what is the status of XD-2785",
+      "relevant": [
+        "XD-2785"
+      ],
+      "semantic": {
+        "recall@5": 0.0,
+        "top5": [
+          "XD-2801",
+          "XD-2459",
+          "XD-2978",
+          "XD-1288",
+          "XD-1819"
+        ]
+      },
+      "keyword": {
+        "recall@5": 1.0,
+        "top5": [
+          "XD-2785",
+          "XD-3682",
+          "XD-3681",
+          "XD-3679",
+          "XD-3678"
+        ]
+      },
+      "hybrid": {
+        "recall@5": 0.0,
+        "top5": [
+          "XD-3328",
+          "XD-3678",
+          "XD-3679",
+          "XD-1835",
+          "XD-1360"
+        ]
+      }
+    },
+    {
+      "id": "R33",
+      "family": "key",
+      "query": "what is the status of XD-3354",
+      "relevant": [
+        "XD-3354"
+      ],
+      "semantic": {
+        "recall@5": 0.0,
+        "top5": [
+          "XD-2978",
+          "XD-3328",
+          "XD-625",
+          "XD-335",
+          "XD-2801"
+        ]
+      },
+      "keyword": {
+        "recall@5": 1.0,
+        "top5": [
+          "XD-3354",
+          "XD-3682",
+          "XD-3681",
+          "XD-3679",
+          "XD-3678"
+        ]
+      },
+      "hybrid": {
+        "recall@5": 0.0,
+        "top5": [
+          "XD-3328",
+          "XD-3329",
+          "XD-3678",
+          "XD-3679",
+          "XD-1835"
+        ]
+      }
+    }
+  ],
+  "hybrid_vs_semantic_recall_gain": 0.0613,
+  "cosines": {
+    "relevant": [
+      0.6228,
+      0.5222,
+      0.5682,
+      0.5221,
+      0.6197,
+      0.5397,
+      0.5101,
+      0.5118,
+      0.5047,
+      0.5925,
+      0.5181,
+      0.5587,
+      0.5968,
+      0.5816,
+      0.5304,
+      0.5177,
+      0.4941,
+      0.4925,
+      0.643,
+      0.5088,
+      0.5352,
+      0.4562,
+      0.5202,
+      0.4865,
+      0.677,
+      0.5392,
+      0.5661,
+      0.4699,
+      0.6666,
+      0.6354,
+      0.5776,
+      0.576,
+      0.545,
+      0.529,
+      0.4967,
+      0.5175,
+      0.4952,
+      0.5783,
+      0.8114,
+      0.6119,
+      0.5413,
+      0.5208,
+      0.5392,
+      0.5743,
+      0.6016,
+      0.6518,
+      0.4366,
+      0.5165,
+      0.4038,
+      0.5515,
+      0.4451,
+      0.5223,
+      0.536,
+      0.4857,
+      0.6655,
+      0.5119,
+      0.5132,
+      0.6376,
+      0.686,
+      0.5264,
+      0.5279,
+      0.4664,
+      0.5355,
+      0.5352,
+      0.6425,
+      0.6091,
+      0.6484,
+      0.5817,
+      0.4797,
+      0.4566
+    ],
+    "non_relevant": [
+      0.5402,
+      0.5183,
+      0.541,
+      0.5402,
+      0.4537,
+      0.497,
+      0.4834,
+      0.4735,
+      0.4481,
+      0.4356,
+      0.4009,
+      0.4917,
+      0.4887,
+      0.477,
+      0.4731,
+      0.4148,
+      0.4361,
+      0.4481,
+      0.4116,
+      0.489,
+      0.4429,
+      0.4479,
+      0.4262,
+      0.4514,
+      0.4612,
+      0.4492,
+      0.4425,
+      0.5175,
+      0.5345,
+      0.5178,
+      0.5127,
+      0.5144,
+      0.4425,
+      0.4259,
+      0.4353,
+      0.4774,
+      0.4715,
+      0.5284,
+      0.5007,
+      0.4802,
+      0.4966,
+      0.5397,
+      0.4776,
+      0.4714,
+      0.527,
+      0.4069,
+      0.4385,
+      0.6027,
+      0.5596,
+      0.5318,
+      0.5028,
+      0.4488,
+      0.4844,
+      0.5454,
+      0.5757,
+      0.5549,
+      0.4489,
+      0.419,
+      0.4434,
+      0.4257,
+      0.4138,
+      0.4248,
+      0.5175,
+      0.5485,
+      0.5642,
+      0.3665,
+      0.4586,
+      0.532,
+      0.4902,
+      0.5059,
+      0.4487,
+      0.5469,
+      0.51,
+      0.5154,
+      0.54,
+      0.5408,
+      0.5506,
+      0.5092,
+      0.4661,
+      0.4387,
+      0.4928,
+      0.4813,
+      0.4323,
+      0.4458,
+      0.4245,
+      0.5009,
+      0.4641,
+      0.4606,
+      0.4617,
+      0.4745,
+      0.5347,
+      0.5078,
+      0.4748,
+      0.4723,
+      0.484
+    ]
+  }
+}

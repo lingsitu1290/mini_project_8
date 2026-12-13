@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.coverage
+.pytest_cache/
+data/raw/
+data/*.db
+data/chroma/
+data/cache/
+data/pending_ops.db
+data/analytics.db
+.DS_Store
+*.egg-info/

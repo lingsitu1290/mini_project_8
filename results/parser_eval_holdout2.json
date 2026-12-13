@@ -1,0 +1,287 @@
+{
+  "n": 10,
+  "intent_accuracy": 1.0,
+  "entity_exact_match": 0.9,
+  "entity_precision": 1.0,
+  "entity_recall": 0.9333,
+  "entity_f1": 0.9655,
+  "avg_latency_ms": 933.7,
+  "by_intent": {
+    "search": {
+      "count": 3,
+      "intent_accuracy": 1.0,
+      "entity_f1": 1.0,
+      "entity_exact": 1.0
+    },
+    "suggest": {
+      "count": 2,
+      "intent_accuracy": 1.0,
+      "entity_f1": 1.0,
+      "entity_exact": 1.0
+    },
+    "plan": {
+      "count": 1,
+      "intent_accuracy": 1.0,
+      "entity_f1": 1.0,
+      "entity_exact": 1.0
+    },
+    "write": {
+      "count": 2,
+      "intent_accuracy": 1.0,
+      "entity_f1": 1.0,
+      "entity_exact": 1.0
+    },
+    "analyze": {
+      "count": 2,
+      "intent_accuracy": 1.0,
+      "entity_f1": 0.5,
+      "entity_exact": 0.5
+    }
+  },
+  "rows": [
+    {
+      "query": "are there duplicate reports of the admin UI login timeout?",
+      "gold_intent": "search",
+      "pred_intent": "search",
+      "intent_ok": true,
+      "entities_ok": true,
+      "f1": 1.0,
+      "gold": {},
+      "pred": {},
+      "filters": {},
+      "method": "llm"
+    },
+    {
+      "query": "show resolved bugs for the DSL in XD",
+      "gold_intent": "search",
+      "pred_intent": "search",
+      "intent_ok": true,
+      "entities_ok": true,
+      "f1": 1.0,
+      "gold": {
+        "projects": [
+          "XD"
+        ],
+        "statuses": [
+          "Resolved"
+        ],
+        "issue_types": [
+          "Bug"
+        ],
+        "components": [
+          "DSL"
+        ]
+      },
+      "pred": {
+        "projects": [
+          "XD"
+        ],
+        "statuses": [
+          "Resolved"
+        ],
+        "issue_types": [
+          "Bug"
+        ],
+        "components": [
+          "DSL"
+        ]
+      },
+      "filters": {
+        "project": "XD",
+        "issue_type": "Bug",
+        "components": [
+          "DSL"
+        ],
+        "status": "Resolved"
+      },
+      "method": "llm"
+    },
+    {
+      "query": "list trivial issues assigned to user 42",
+      "gold_intent": "search",
+      "pred_intent": "search",
+      "intent_ok": true,
+      "entities_ok": true,
+      "f1": 1.0,
+      "gold": {
+        "priorities": [
+          "Trivial"
+        ]
+      },
+      "pred": {
+        "priorities": [
+          "Trivial"
+        ]
+      },
+      "filters": {
+        "priority": "Trivial",
+        "assignee": 42
+      },
+      "method": "llm"
+    },
+    {
+      "query": "what story points would similar issues suggest for APIKIT-210?",
+      "gold_intent": "suggest",
+      "pred_intent": "suggest",
+      "intent_ok": true,
+      "entities_ok": true,
+      "f1": 1.0,
+      "gold": {
+        "issue_keys": [
+          "APIKIT-210"
+        ],
+        "projects": [
+          "APIKIT"
+        ]
+      },
+      "pred": {
+        "issue_keys": [
+          "APIKIT-210"
+        ],
+        "projects": [
+          "APIKIT"
+        ]
+      },
+      "filters": {
+        "project": "APIKIT"
+      },
+      "method": "llm"
+    },
+    {
+      "query": "rewrite the summary for XD-2500 so it is clearer",
+      "gold_intent": "suggest",
+      "pred_intent": "suggest",
+      "intent_ok": true,
+      "entities_ok": true,
+      "f1": 1.0,
+      "gold": {
+        "issue_keys": [
+          "XD-2500"
+        ],
+        "projects": [
+          "XD"
+        ]
+      },
+      "pred": {
+        "issue_keys": [
+          "XD-2500"
+        ],
+        "projects": [
+          "XD"
+        ]
+      },
+      "filters": {
+        "project": "XD"
+      },
+      "method": "llm"
+    },
+    {
+      "query": "plan a sprint for XD where user 7 is only available 50%",
+      "gold_intent": "plan",
+      "pred_intent": "plan",
+      "intent_ok": true,
+      "entities_ok": true,
+      "f1": 1.0,
+      "gold": {
+        "projects": [
+          "XD"
+        ]
+      },
+      "pred": {
+        "projects": [
+          "XD"
+        ]
+      },
+      "filters": {
+        "project": "XD",
+        "assignee": 7
+      },
+      "method": "llm"
+    },
+    {
+      "query": "mark XD-1111 as done",
+      "gold_intent": "write",
+      "pred_intent": "write",
+      "intent_ok": true,
+      "entities_ok": true,
+      "f1": 1.0,
+      "gold": {
+        "issue_keys": [
+          "XD-1111"
+        ],
+        "projects": [
+          "XD"
+        ],
+        "statuses": [
+          "Done"
+        ]
+      },
+      "pred": {
+        "issue_keys": [
+          "XD-1111"
+        ],
+        "projects": [
+          "XD"
+        ],
+        "statuses": [
+          "Done"
+        ]
+      },
+      "filters": {
+        "project": "XD",
+        "status": "Done"
+      },
+      "method": "llm"
+    },
+    {
+      "query": "discard all pending changes",
+      "gold_intent": "write",
+      "pred_intent": "write",
+      "intent_ok": true,
+      "entities_ok": true,
+      "f1": 1.0,
+      "gold": {},
+      "pred": {},
+      "filters": {},
+      "method": "llm"
+    },
+    {
+      "query": "release notes for M5 please",
+      "gold_intent": "analyze",
+      "pred_intent": "analyze",
+      "intent_ok": true,
+      "entities_ok": false,
+      "f1": 0.0,
+      "gold": {
+        "versions": [
+          "M5"
+        ]
+      },
+      "pred": {},
+      "filters": {},
+      "method": "llm"
+    },
+    {
+      "query": "what's the trend in completed points for Mule APIkit?",
+      "gold_intent": "analyze",
+      "pred_intent": "analyze",
+      "intent_ok": true,
+      "entities_ok": true,
+      "f1": 1.0,
+      "gold": {
+        "projects": [
+          "APIKIT"
+        ]
+      },
+      "pred": {
+        "projects": [
+          "APIKIT"
+        ]
+      },
+      "filters": {
+        "project": "APIKIT"
+      },
+      "method": "llm"
+    }
+  ]
+}

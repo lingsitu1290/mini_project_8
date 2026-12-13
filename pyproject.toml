@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "jira-copilot"
+version = "1.0.0"
+description = "Multi-agent AI Jira copilot over the TAWOS dataset (mini-project 8)"
+requires-python = ">=3.11"
+
+[project.scripts]
+jira-copilot = "jira_copilot.cli:app"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+markers = ["live: needs the TAWOS database, the built index and API keys"]
+filterwarnings = ["ignore::DeprecationWarning"]

@@ -1,0 +1,2492 @@
+{
+  "n": 60,
+  "types": {
+    "story_points": {
+      "metric": "MAE (points)",
+      "score": 1.75,
+      "target": "< 2.0",
+      "passed": true,
+      "acceptance_rate": 0.7833,
+      "target_rate": 0.65,
+      "within_2": 0.7833,
+      "n": 60,
+      "rows": [
+        {
+          "key": "APIKIT-2476",
+          "actual": 2.0,
+          "suggested": 1.0,
+          "confidence": 0.343
+        },
+        {
+          "key": "APIKIT-2339",
+          "actual": 8.0,
+          "suggested": 8.0,
+          "confidence": 0.696
+        },
+        {
+          "key": "APIKIT-2444",
+          "actual": 2.0,
+          "suggested": 1.0,
+          "confidence": 0.518
+        },
+        {
+          "key": "APIKIT-2297",
+          "actual": 8.0,
+          "suggested": 5.0,
+          "confidence": 0.402
+        },
+        {
+          "key": "XD-3239",
+          "actual": 2.0,
+          "suggested": 5.0,
+          "confidence": 0.662
+        },
+        {
+          "key": "XD-3228",
+          "actual": 8.0,
+          "suggested": 8.0,
+          "confidence": 0.728
+        },
+        {
+          "key": "APIKIT-2063",
+          "actual": 2.0,
+          "suggested": 3.0,
+          "confidence": 0.714
+        },
+        {
+          "key": "APIKIT-2244",
+          "actual": 3.0,
+          "suggested": 3.0,
+          "confidence": 0.592
+        },
+        {
+          "key": "XD-3231",
+          "actual": 5.0,
+          "suggested": 5.0,
+          "confidence": 0.614
+        },
+        {
+          "key": "XD-3035",
+          "actual": 5.0,
+          "suggested": 8.0,
+          "confidence": 0.735
+        },
+        {
+          "key": "APIKIT-2165",
+          "actual": 5.0,
+          "suggested": 3.0,
+          "confidence": 0.672
+        },
+        {
+          "key": "XD-3493",
+          "actual": 3.0,
+          "suggested": 1.0,
+          "confidence": 0.426
+        },
+        {
+          "key": "XD-3138",
+          "actual": 8.0,
+          "suggested": 5.0,
+          "confidence": 0.681
+        },
+        {
+          "key": "XD-3028",
+          "actual": 1.0,
+          "suggested": 1.0,
+          "confidence": 0.341
+        },
+        {
+          "key": "XD-2922",
+          "actual": 3.0,
+          "suggested": 5.0,
+          "confidence": 0.618
+        },
+        {
+          "key": "XD-3692",
+          "actual": 5.0,
+          "suggested": 3.0,
+          "confidence": 0.549
+        },
+        {
+          "key": "APIKIT-2417",
+          "actual": 1.0,
+          "suggested": 2.0,
+          "confidence": 0.616
+        },
+        {
+          "key": "XD-3171",
+          "actual": 5.0,
+          "suggested": 3.0,
+          "confidence": 0.591
+        },
+        {
+          "key": "XD-2866",
+          "actual": 5.0,
+          "suggested": 3.0,
+          "confidence": 0.519
+        },
+        {
+          "key": "XD-2970",
+          "actual": 8.0,
+          "suggested": 1.0,
+          "confidence": 0.338
+        },
+        {
+          "key": "XD-2961",
+          "actual": 8.0,
+          "suggested": 3.0,
+          "confidence": 0.505
+        },
+        {
+          "key": "XD-2909",
+          "actual": 5.0,
+          "suggested": 5.0,
+          "confidence": 0.658
+        },
+        {
+          "key": "XD-3240",
+          "actual": 2.0,
+          "suggested": 8.0,
+          "confidence": 0.654
+        },
+        {
+          "key": "XD-3360",
+          "actual": 2.0,
+          "suggested": 5.0,
+          "confidence": 0.687
+        },
+        {
+          "key": "XD-2897",
+          "actual": 8.0,
+          "suggested": 5.0,
+          "confidence": 0.708
+        },
+        {
+          "key": "APIKIT-2391",
+          "actual": 1.0,
+          "suggested": 2.0,
+          "confidence": 0.693
+        },
+        {
+          "key": "XD-3543",
+          "actual": 2.0,
+          "suggested": 2.0,
+          "confidence": 0.894
+        },
+        {
+          "key": "APIKIT-2470",
+          "actual": 3.0,
+          "suggested": 3.0,
+          "confidence": 0.684
+        },
+        {
+          "key": "XD-3251",
+          "actual": 2.0,
+          "suggested": 4.0,
+          "confidence": 0.611
+        },
+        {
+          "key": "APIKIT-2497",
+          "actual": 2.0,
+          "suggested": 1.0,
+          "confidence": 0.715
+        },
+        {
+          "key": "XD-3339",
+          "actual": 2.0,
+          "suggested": 5.0,
+          "confidence": 0.669
+        },
+        {
+          "key": "XD-3473",
+          "actual": 1.0,
+          "suggested": 2.0,
+          "confidence": 0.509
+        },
+        {
+          "key": "APIKIT-2065",
+          "actual": 1.0,
+          "suggested": 2.0,
+          "confidence": 0.607
+        },
+        {
+          "key": "XD-2845",
+          "actual": 5.0,
+          "suggested": 5.0,
+          "confidence": 0.553
+        },
+        {
+          "key": "XD-3017",
+          "actual": 5.0,
+          "suggested": 2.0,
+          "confidence": 0.672
+        },
+        {
+          "key": "APIKIT-2143",
+          "actual": 2.0,
+          "suggested": 2.0,
+          "confidence": 0.404
+        },
+        {
+          "key": "XD-3439",
+          "actual": 5.0,
+          "suggested": 3.0,
+          "confidence": 0.511
+        },
+        {
+          "key": "XD-3714",
+          "actual": 3.0,
+          "suggested": 3.0,
+          "confidence": 0.639
+        },
+        {
+          "key": "XD-3013",
+          "actual": 2.0,
+          "suggested": 3.0,
+          "confidence": 0.445
+        },
+        {
+          "key": "XD-3388",
+          "actual": 2.0,
+          "suggested": 2.0,
+          "confidence": 0.542
+        },
+        {
+          "key": "XD-3520",
+          "actual": 3.0,
+          "suggested": 5.0,
+          "confidence": 0.667
+        },
+        {
+          "key": "XD-3330",
+          "actual": 2.0,
+          "suggested": 3.0,
+          "confidence": 0.418
+        },
+        {
+          "key": "APIKIT-2449",
+          "actual": 8.0,
+          "suggested": 1.0,
+          "confidence": 0.499
+        },
+        {
+          "key": "XD-3462",
+          "actual": 1.0,
+          "suggested": 3.0,
+          "confidence": 0.59
+        },
+        {
+          "key": "XD-2896",
+          "actual": 3.0,
+          "suggested": 4.0,
+          "confidence": 0.667
+        },
+        {
+          "key": "XD-2985",
+          "actual": 2.0,
+          "suggested": 1.0,
+          "confidence": 0.299
+        },
+        {
+          "key": "XD-3066",
+          "actual": 3.0,
+          "suggested": 3.0,
+          "confidence": 0.472
+        },
+        {
+          "key": "XD-3701",
+          "actual": 1.0,
+          "suggested": 3.0,
+          "confidence": 0.652
+        },
+        {
+          "key": "XD-3065",
+          "actual": 3.0,
+          "suggested": 2.0,
+          "confidence": 0.472
+        },
+        {
+          "key": "XD-3466",
+          "actual": 1.0,
+          "suggested": 3.0,
+          "confidence": 0.577
+        },
+        {
+          "key": "XD-3672",
+          "actual": 2.0,
+          "suggested": 2.0,
+          "confidence": 0.38
+        },
+        {
+          "key": "XD-2977",
+          "actual": 1.0,
+          "suggested": 3.0,
+          "confidence": 0.434
+        },
+        {
+          "key": "XD-2870",
+          "actual": 3.0,
+          "suggested": 2.0,
+          "confidence": 0.575
+        },
+        {
+          "key": "XD-2837",
+          "actual": 3.0,
+          "suggested": 5.0,
+          "confidence": 0.643
+        },
+        {
+          "key": "XD-3294",
+          "actual": 5.0,
+          "suggested": 3.0,
+          "confidence": 0.678
+        },
+        {
+          "key": "XD-3282",
+          "actual": 3.0,
+          "suggested": 3.0,
+          "confidence": 0.536
+        },
+        {
+          "key": "XD-2946",
+          "actual": 2.0,
+          "suggested": 3.0,
+          "confidence": 0.498
+        },
+        {
+          "key": "APIKIT-2100",
+          "actual": 1.0,
+          "suggested": 8.0,
+          "confidence": 0.608
+        },
+        {
+          "key": "XD-3648",
+          "actual": 1.0,
+          "suggested": 3.0,
+          "confidence": 0.683
+        },
+        {
+          "key": "XD-3694",
+          "actual": 1.0,
+          "suggested": 3.0,
+          "confidence": 0.532
+        }
+      ],
+      "baseline_median_mae": 1.717
+    },
+    "components": {
+      "metric": "Precision",
+      "score": 0.7833,
+      "target": "> 0.70",
+      "passed": true,
+      "acceptance_rate": 0.7833,
+      "target_rate": 0.7,
+      "n": 60,
+      "rows": [
+        {
+          "key": "APIKIT-2493",
+          "actual": [
+            "SOAP Module"
+          ],
+          "suggested": [
+            "SOAP Module"
+          ],
+          "precision": 1.0,
+          "confidence": 0.477
+        },
+        {
+          "key": "APIKIT-2339",
+          "actual": [
+            "SOAP Module"
+          ],
+          "suggested": [
+            "SOAP Module"
+          ],
+          "precision": 1.0,
+          "confidence": 0.399
+        },
+        {
+          "key": "APIKIT-2453",
+          "actual": [
+            "SOAP Module"
+          ],
+          "suggested": [
+            "SOAP Module"
+          ],
+          "precision": 1.0,
+          "confidence": 0.394
+        },
+        {
+          "key": "XD-3208",
+          "actual": [
+            "Stream Module"
+          ],
+          "suggested": [
+            "Stream Module"
+          ],
+          "precision": 1.0,
+          "confidence": 0.622
+        },
+        {
+          "key": "XD-3189",
+          "actual": [
+            "Acceptance Testing"
+          ],
+          "suggested": [
+            "Acceptance Testing"
+          ],
+          "precision": 1.0,
+          "confidence": 0.897
+        },
+        {
+          "key": "APIKIT-2301",
+          "actual": [
+            "SOAP Proxy"
+          ],
+          "suggested": [
+            "SOAP Proxy"
+          ],
+          "precision": 1.0,
+          "confidence": 0.05
+        },
+        {
+          "key": "APIKIT-2104",
+          "actual": [
+            "Infrastructure"
+          ],
+          "suggested": [
+            "OData Scaffolder"
+          ],
+          "precision": 0.0,
+          "confidence": 0.141
+        },
+        {
+          "key": "XD-3201",
+          "actual": [
+            "Documentation"
+          ],
+          "suggested": [
+            "Documentation"
+          ],
+          "precision": 1.0,
+          "confidence": 0.322
+        },
+        {
+          "key": "XD-3038",
+          "actual": [
+            "Analytics"
+          ],
+          "suggested": [
+            "Analytics"
+          ],
+          "precision": 1.0,
+          "confidence": 0.31
+        },
+        {
+          "key": "XD-3766",
+          "actual": [
+            "Stream Module"
+          ],
+          "suggested": [
+            "Runtime"
+          ],
+          "precision": 0.0,
+          "confidence": 0.365
+        },
+        {
+          "key": "XD-3473",
+          "actual": [
+            "UI"
+          ],
+          "suggested": [
+            "UI"
+          ],
+          "precision": 1.0,
+          "confidence": 0.736
+        },
+        {
+          "key": "XD-3119",
+          "actual": [
+            "Performance Testing"
+          ],
+          "suggested": [
+            "Stream Module"
+          ],
+          "precision": 0.0,
+          "confidence": 0.222
+        },
+        {
+          "key": "XD-3029",
+          "actual": [
+            "Packaging"
+          ],
+          "suggested": [
+            "Packaging"
+          ],
+          "precision": 1.0,
+          "confidence": 0.312
+        },
+        {
+          "key": "APIKIT-2212",
+          "actual": [
+            "SOAP Module"
+          ],
+          "suggested": [
+            "SOAP Module"
+          ],
+          "precision": 1.0,
+          "confidence": 0.688
+        },
+        {
+          "key": "XD-2909",
+          "actual": [
+            "Performance Testing"
+          ],
+          "suggested": [
+            "Performance Testing"
+          ],
+          "precision": 1.0,
+          "confidence": 0.431
+        },
+        {
+          "key": "XD-3721",
+          "actual": [
+            "UI"
+          ],
+          "suggested": [
+            "UI"
+          ],
+          "precision": 1.0,
+          "confidence": 0.276
+        },
+        {
+          "key": "XD-3146",
+          "actual": [
+            "Batch"
+          ],
+          "suggested": [
+            "Batch"
+          ],
+          "precision": 1.0,
+          "confidence": 0.608
+        },
+        {
+          "key": "XD-2864",
+          "actual": [
+            "Stream Module"
+          ],
+          "suggested": [
+            "Stream Module"
+          ],
+          "precision": 1.0,
+          "confidence": 0.554
+        },
+        {
+          "key": "APIKIT-2264",
+          "actual": [
+            "SOAP Metadata"
+          ],
+          "suggested": [
+            "SOAP Module"
+          ],
+          "precision": 0.0,
+          "confidence": 0.688
+        },
+        {
+          "key": "XD-2974",
+          "actual": [
+            "Hadoop"
+          ],
+          "suggested": [
+            "Hadoop"
+          ],
+          "precision": 1.0,
+          "confidence": 0.333
+        },
+        {
+          "key": "XD-2948",
+          "actual": [
+            "Documentation"
+          ],
+          "suggested": [
+            "Runtime"
+          ],
+          "precision": 0.0,
+          "confidence": 0.444
+        },
+        {
+          "key": "XD-2886",
+          "actual": [
+            "Ingest",
+            "Stream Module"
+          ],
+          "suggested": [
+            "Stream Module"
+          ],
+          "precision": 1.0,
+          "confidence": 0.336
+        },
+        {
+          "key": "XD-3308",
+          "actual": [
+            "CLI",
+            "REST"
+          ],
+          "suggested": [
+            "CLI"
+          ],
+          "precision": 1.0,
+          "confidence": 0.196
+        },
+        {
+          "key": "XD-2878",
+          "actual": [
+            "Configuration",
+            "Runtime"
+          ],
+          "suggested": [
+            "Packaging"
+          ],
+          "precision": 0.0,
+          "confidence": 0.537
+        },
+        {
+          "key": "APIKIT-2076",
+          "actual": [
+            "OData Scaffolder"
+          ],
+          "suggested": [
+            "OData Scaffolder"
+          ],
+          "precision": 1.0,
+          "confidence": 0.05
+        },
+        {
+          "key": "XD-3584",
+          "actual": [
+            "Hadoop"
+          ],
+          "suggested": [
+            "Hadoop"
+          ],
+          "precision": 1.0,
+          "confidence": 0.378
+        },
+        {
+          "key": "XD-3761",
+          "actual": [
+            "Configuration"
+          ],
+          "suggested": [
+            "Runtime"
+          ],
+          "precision": 0.0,
+          "confidence": 0.521
+        },
+        {
+          "key": "XD-3215",
+          "actual": [
+            "Batch"
+          ],
+          "suggested": [
+            "Batch"
+          ],
+          "precision": 1.0,
+          "confidence": 0.637
+        },
+        {
+          "key": "APIKIT-2205",
+          "actual": [
+            "SOAP Module"
+          ],
+          "suggested": [
+            "SOAP Module"
+          ],
+          "precision": 1.0,
+          "confidence": 0.89
+        },
+        {
+          "key": "XD-3302",
+          "actual": [
+            "Hadoop"
+          ],
+          "suggested": [
+            "Hadoop"
+          ],
+          "precision": 1.0,
+          "confidence": 0.285
+        },
+        {
+          "key": "XD-3449",
+          "actual": [
+            "Batch"
+          ],
+          "suggested": [
+            "Batch"
+          ],
+          "precision": 1.0,
+          "confidence": 0.849
+        },
+        {
+          "key": "APIKIT-2300",
+          "actual": [
+            "WSS Module"
+          ],
+          "suggested": [
+            "WSS Module"
+          ],
+          "precision": 1.0,
+          "confidence": 0.693
+        },
+        {
+          "key": "XD-2848",
+          "actual": [
+            "Performance Testing"
+          ],
+          "suggested": [
+            "Performance Testing"
+          ],
+          "precision": 1.0,
+          "confidence": 0.36
+        },
+        {
+          "key": "XD-3020",
+          "actual": [
+            "Configuration"
+          ],
+          "suggested": [
+            "Runtime"
+          ],
+          "precision": 0.0,
+          "confidence": 0.666
+        },
+        {
+          "key": "APIKIT-2415",
+          "actual": [
+            "SOAP Scaffolder"
+          ],
+          "suggested": [
+            "SOAP Scaffolder"
+          ],
+          "precision": 1.0,
+          "confidence": 0.653
+        },
+        {
+          "key": "XD-3435",
+          "actual": [
+            "UI"
+          ],
+          "suggested": [
+            "UI"
+          ],
+          "precision": 1.0,
+          "confidence": 0.684
+        },
+        {
+          "key": "XD-3729",
+          "actual": [
+            "Stream Module"
+          ],
+          "suggested": [
+            "Runtime"
+          ],
+          "precision": 0.0,
+          "confidence": 0.461
+        },
+        {
+          "key": "APIKIT-2499",
+          "actual": [
+            "SOAP Tooling"
+          ],
+          "suggested": [
+            "SOAP Releases"
+          ],
+          "precision": 0.0,
+          "confidence": 0.409
+        },
+        {
+          "key": "XD-3018",
+          "actual": [
+            "Hadoop",
+            "Packaging"
+          ],
+          "suggested": [
+            "Hadoop"
+          ],
+          "precision": 1.0,
+          "confidence": 0.546
+        },
+        {
+          "key": "XD-3371",
+          "actual": [
+            "Stream Module"
+          ],
+          "suggested": [
+            "Stream Module"
+          ],
+          "precision": 1.0,
+          "confidence": 0.544
+        },
+        {
+          "key": "XD-3561",
+          "actual": [
+            "Stream Module"
+          ],
+          "suggested": [
+            "Stream Module"
+          ],
+          "precision": 1.0,
+          "confidence": 0.941
+        },
+        {
+          "key": "XD-3299",
+          "actual": [
+            "Batch"
+          ],
+          "suggested": [
+            "Batch"
+          ],
+          "precision": 1.0,
+          "confidence": 0.771
+        },
+        {
+          "key": "XD-3441",
+          "actual": [
+            "Batch"
+          ],
+          "suggested": [
+            "Batch"
+          ],
+          "precision": 1.0,
+          "confidence": 0.821
+        },
+        {
+          "key": "XD-2984",
+          "actual": [
+            "Configuration",
+            "Runtime"
+          ],
+          "suggested": [
+            "Runtime"
+          ],
+          "precision": 1.0,
+          "confidence": 0.249
+        },
+        {
+          "key": "XD-3064",
+          "actual": [
+            "Batch"
+          ],
+          "suggested": [
+            "Batch"
+          ],
+          "precision": 1.0,
+          "confidence": 0.35
+        },
+        {
+          "key": "XD-3725",
+          "actual": [
+            "Runtime"
+          ],
+          "suggested": [
+            "Runtime"
+          ],
+          "precision": 1.0,
+          "confidence": 0.499
+        },
+        {
+          "key": "XD-3442",
+          "actual": [
+            "Batch"
+          ],
+          "suggested": [
+            "Batch"
+          ],
+          "precision": 1.0,
+          "confidence": 0.772
+        },
+        {
+          "key": "XD-3713",
+          "actual": [
+            "Batch",
+            "Hadoop",
+            "YARN Runtime"
+          ],
+          "suggested": [
+            "Hadoop"
+          ],
+          "precision": 1.0,
+          "confidence": 0.2
+        },
+        {
+          "key": "XD-2983",
+          "actual": [
+            "REST",
+            "Stream Module"
+          ],
+          "suggested": [
+            "UI"
+          ],
+          "precision": 0.0,
+          "confidence": 0.314
+        },
+        {
+          "key": "XD-2865",
+          "actual": [
+            "Runtime"
+          ],
+          "suggested": [
+            "Runtime"
+          ],
+          "precision": 1.0,
+          "confidence": 0.475
+        },
+        {
+          "key": "XD-2837",
+          "actual": [
+            "Runtime"
+          ],
+          "suggested": [
+            "Runtime"
+          ],
+          "precision": 1.0,
+          "confidence": 0.589
+        },
+        {
+          "key": "XD-3262",
+          "actual": [
+            "UI"
+          ],
+          "suggested": [
+            "UI"
+          ],
+          "precision": 1.0,
+          "confidence": 0.716
+        },
+        {
+          "key": "XD-3253",
+          "actual": [
+            "Documentation"
+          ],
+          "suggested": [
+            "Documentation"
+          ],
+          "precision": 1.0,
+          "confidence": 0.443
+        },
+        {
+          "key": "XD-2939",
+          "actual": [
+            "Runtime"
+          ],
+          "suggested": [
+            "Runtime"
+          ],
+          "precision": 1.0,
+          "confidence": 0.655
+        },
+        {
+          "key": "APIKIT-2501",
+          "actual": [
+            "SOAP Module"
+          ],
+          "suggested": [
+            "SOAP Module"
+          ],
+          "precision": 1.0,
+          "confidence": 0.549
+        },
+        {
+          "key": "XD-3703",
+          "actual": [
+            "Stream Module"
+          ],
+          "suggested": [
+            "Stream Module"
+          ],
+          "precision": 1.0,
+          "confidence": 0.775
+        },
+        {
+          "key": "XD-3722",
+          "actual": [
+            "UI"
+          ],
+          "suggested": [
+            "UI"
+          ],
+          "precision": 1.0,
+          "confidence": 0.692
+        },
+        {
+          "key": "XD-3738",
+          "actual": [
+            "Configuration"
+          ],
+          "suggested": [
+            "Runtime"
+          ],
+          "precision": 0.0,
+          "confidence": 0.266
+        },
+        {
+          "key": "XD-2988",
+          "actual": [
+            "Runtime"
+          ],
+          "suggested": [
+            "Runtime"
+          ],
+          "precision": 1.0,
+          "confidence": 0.552
+        },
+        {
+          "key": "XD-3216",
+          "actual": [
+            "Runtime"
+          ],
+          "suggested": [
+            "Stream Module"
+          ],
+          "precision": 0.0,
+          "confidence": 0.338
+        }
+      ]
+    },
+    "priority": {
+      "metric": "Agreement",
+      "score": 0.8,
+      "target": "> 0.70",
+      "passed": true,
+      "acceptance_rate": 0.8,
+      "target_rate": 0.7,
+      "n": 60,
+      "rows": [
+        {
+          "key": "XD-3769",
+          "actual": "Blocker",
+          "suggested": "Major",
+          "confidence": 0.947
+        },
+        {
+          "key": "APIKIT-2068",
+          "actual": "To be reviewed",
+          "suggested": "To be reviewed",
+          "confidence": 0.81
+        },
+        {
+          "key": "APIKIT-2148",
+          "actual": "Major",
+          "suggested": "Major",
+          "confidence": 0.893
+        },
+        {
+          "key": "XD-3768",
+          "actual": "Major",
+          "suggested": "Major",
+          "confidence": 0.95
+        },
+        {
+          "key": "APIKIT-2083",
+          "actual": "To be reviewed",
+          "suggested": "To be reviewed",
+          "confidence": 0.95
+        },
+        {
+          "key": "XD-3227",
+          "actual": "Minor",
+          "suggested": "Minor",
+          "confidence": 0.95
+        },
+        {
+          "key": "XD-3217",
+          "actual": "Critical",
+          "suggested": "Minor",
+          "confidence": 0.792
+        },
+        {
+          "key": "APIKIT-2163",
+          "actual": "To be reviewed",
+          "suggested": "Major",
+          "confidence": 0.648
+        },
+        {
+          "key": "APIKIT-2415",
+          "actual": "Critical",
+          "suggested": "Major",
+          "confidence": 0.403
+        },
+        {
+          "key": "XD-3220",
+          "actual": "Blocker",
+          "suggested": "Major",
+          "confidence": 0.57
+        },
+        {
+          "key": "XD-3029",
+          "actual": "Minor",
+          "suggested": "Major",
+          "confidence": 0.684
+        },
+        {
+          "key": "XD-3757",
+          "actual": "Major",
+          "suggested": "Major",
+          "confidence": 0.573
+        },
+        {
+          "key": "XD-3463",
+          "actual": "Minor",
+          "suggested": "Minor",
+          "confidence": 0.95
+        },
+        {
+          "key": "XD-3129",
+          "actual": "Minor",
+          "suggested": "Minor",
+          "confidence": 0.95
+        },
+        {
+          "key": "XD-3022",
+          "actual": "Major",
+          "suggested": "Minor",
+          "confidence": 0.782
+        },
+        {
+          "key": "APIKIT-2219",
+          "actual": "To be reviewed",
+          "suggested": "To be reviewed",
+          "confidence": 0.95
+        },
+        {
+          "key": "XD-2921",
+          "actual": "Minor",
+          "suggested": "Minor",
+          "confidence": 0.94
+        },
+        {
+          "key": "XD-3654",
+          "actual": "Minor",
+          "suggested": "Minor",
+          "confidence": 0.95
+        },
+        {
+          "key": "APIKIT-2194",
+          "actual": "Major",
+          "suggested": "Major",
+          "confidence": 0.627
+        },
+        {
+          "key": "XD-3161",
+          "actual": "Minor",
+          "suggested": "Minor",
+          "confidence": 0.926
+        },
+        {
+          "key": "XD-2866",
+          "actual": "Minor",
+          "suggested": "Minor",
+          "confidence": 0.772
+        },
+        {
+          "key": "APIKIT-2390",
+          "actual": "To be reviewed",
+          "suggested": "To be reviewed",
+          "confidence": 0.95
+        },
+        {
+          "key": "XD-2965",
+          "actual": "Minor",
+          "suggested": "Minor",
+          "confidence": 0.95
+        },
+        {
+          "key": "XD-2957",
+          "actual": "Minor",
+          "suggested": "Minor",
+          "confidence": 0.95
+        },
+        {
+          "key": "XD-2909",
+          "actual": "Minor",
+          "suggested": "Minor",
+          "confidence": 0.94
+        },
+        {
+          "key": "XD-3228",
+          "actual": "Minor",
+          "suggested": "Minor",
+          "confidence": 0.95
+        },
+        {
+          "key": "XD-3336",
+          "actual": "Minor",
+          "suggested": "Minor",
+          "confidence": 0.95
+        },
+        {
+          "key": "XD-2897",
+          "actual": "Minor",
+          "suggested": "Minor",
+          "confidence": 0.95
+        },
+        {
+          "key": "APIKIT-2202",
+          "actual": "Major",
+          "suggested": "Major",
+          "confidence": 0.302
+        },
+        {
+          "key": "XD-3510",
+          "actual": "Minor",
+          "suggested": "Minor",
+          "confidence": 0.89
+        },
+        {
+          "key": "XD-3745",
+          "actual": "Minor",
+          "suggested": "Minor",
+          "confidence": 0.915
+        },
+        {
+          "key": "XD-3239",
+          "actual": "Minor",
+          "suggested": "Minor",
+          "confidence": 0.95
+        },
+        {
+          "key": "APIKIT-2230",
+          "actual": "To be reviewed",
+          "suggested": "To be reviewed",
+          "confidence": 0.643
+        },
+        {
+          "key": "XD-3319",
+          "actual": "Minor",
+          "suggested": "Minor",
+          "confidence": 0.95
+        },
+        {
+          "key": "XD-3444",
+          "actual": "Minor",
+          "suggested": "Minor",
+          "confidence": 0.95
+        },
+        {
+          "key": "APIKIT-2498",
+          "actual": "To be reviewed",
+          "suggested": "To be reviewed",
+          "confidence": 0.945
+        },
+        {
+          "key": "XD-2845",
+          "actual": "Minor",
+          "suggested": "Minor",
+          "confidence": 0.95
+        },
+        {
+          "key": "XD-3011",
+          "actual": "Major",
+          "suggested": "Minor",
+          "confidence": 0.557
+        },
+        {
+          "key": "APIKIT-2102",
+          "actual": "Major",
+          "suggested": "Major",
+          "confidence": 0.723
+        },
+        {
+          "key": "XD-3411",
+          "actual": "Minor",
+          "suggested": "Minor",
+          "confidence": 0.95
+        },
+        {
+          "key": "XD-3676",
+          "actual": "Minor",
+          "suggested": "Minor",
+          "confidence": 0.95
+        },
+        {
+          "key": "APIKIT-2212",
+          "actual": "To be reviewed",
+          "suggested": "To be reviewed",
+          "confidence": 0.643
+        },
+        {
+          "key": "XD-3007",
+          "actual": "Minor",
+          "suggested": "Minor",
+          "confidence": 0.693
+        },
+        {
+          "key": "XD-3361",
+          "actual": "Minor",
+          "suggested": "Minor",
+          "confidence": 0.854
+        },
+        {
+          "key": "XD-3487",
+          "actual": "Minor",
+          "suggested": "Minor",
+          "confidence": 0.95
+        },
+        {
+          "key": "XD-3311",
+          "actual": "Minor",
+          "suggested": "Minor",
+          "confidence": 0.95
+        },
+        {
+          "key": "APIKIT-2153",
+          "actual": "Major",
+          "suggested": "Major",
+          "confidence": 0.848
+        },
+        {
+          "key": "XD-3433",
+          "actual": "Minor",
+          "suggested": "Major",
+          "confidence": 0.51
+        },
+        {
+          "key": "XD-2896",
+          "actual": "Minor",
+          "suggested": "Minor",
+          "confidence": 0.95
+        },
+        {
+          "key": "XD-2979",
+          "actual": "Minor",
+          "suggested": "Minor",
+          "confidence": 0.95
+        },
+        {
+          "key": "XD-3059",
+          "actual": "Minor",
+          "suggested": "Minor",
+          "confidence": 0.933
+        },
+        {
+          "key": "XD-3663",
+          "actual": "Minor",
+          "suggested": "Minor",
+          "confidence": 0.776
+        },
+        {
+          "key": "XD-3058",
+          "actual": "Minor",
+          "suggested": "Minor",
+          "confidence": 0.605
+        },
+        {
+          "key": "XD-3437",
+          "actual": "Major",
+          "suggested": "Minor",
+          "confidence": 0.922
+        },
+        {
+          "key": "XD-3634",
+          "actual": "Minor",
+          "suggested": "Minor",
+          "confidence": 0.95
+        },
+        {
+          "key": "XD-2972",
+          "actual": "Major",
+          "suggested": "Minor",
+          "confidence": 0.723
+        },
+        {
+          "key": "XD-2870",
+          "actual": "Minor",
+          "suggested": "Minor",
+          "confidence": 0.737
+        },
+        {
+          "key": "XD-2837",
+          "actual": "Blocker",
+          "suggested": "Minor",
+          "confidence": 0.639
+        },
+        {
+          "key": "XD-3277",
+          "actual": "Minor",
+          "suggested": "Minor",
+          "confidence": 0.95
+        },
+        {
+          "key": "XD-3268",
+          "actual": "Minor",
+          "suggested": "Minor",
+          "confidence": 0.95
+        }
+      ],
+      "baseline_majority": 0.6
+    },
+    "assignee": {
+      "metric": "Match rate (top-1)",
+      "score": 0.5833,
+      "target": "> 0.60",
+      "passed": false,
+      "acceptance_rate": 0.5833,
+      "target_rate": 0.6,
+      "top3_match": 0.8333,
+      "n": 60,
+      "rows": [
+        {
+          "key": "XD-3624",
+          "actual": 110,
+          "suggested": 78,
+          "top3": [
+            "78",
+            "110",
+            "112"
+          ],
+          "confidence": 0.231
+        },
+        {
+          "key": "APIKIT-2128",
+          "actual": 163534,
+          "suggested": 163534,
+          "top3": [
+            "163534",
+            "163535",
+            "163544"
+          ],
+          "confidence": 0.95
+        },
+        {
+          "key": "XD-3645",
+          "actual": 72,
+          "suggested": 104,
+          "top3": [
+            "104",
+            "89",
+            "84"
+          ],
+          "confidence": 0.296
+        },
+        {
+          "key": "XD-3622",
+          "actual": 82,
+          "suggested": 94,
+          "top3": [
+            "94",
+            "78",
+            "82"
+          ],
+          "confidence": 0.233
+        },
+        {
+          "key": "XD-3733",
+          "actual": 82,
+          "suggested": 89,
+          "top3": [
+            "89",
+            "84",
+            "93"
+          ],
+          "confidence": 0.675
+        },
+        {
+          "key": "APIKIT-2321",
+          "actual": 163543,
+          "suggested": 163543,
+          "top3": [
+            "163543",
+            "163535"
+          ],
+          "confidence": 0.723
+        },
+        {
+          "key": "XD-3134",
+          "actual": 108,
+          "suggested": 91,
+          "top3": [
+            "91",
+            "108",
+            "110"
+          ],
+          "confidence": 0.768
+        },
+        {
+          "key": "XD-3127",
+          "actual": 89,
+          "suggested": 93,
+          "top3": [
+            "93",
+            "78",
+            "107"
+          ],
+          "confidence": 0.248
+        },
+        {
+          "key": "XD-3738",
+          "actual": 89,
+          "suggested": 89,
+          "top3": [
+            "89",
+            "93",
+            "91"
+          ],
+          "confidence": 0.671
+        },
+        {
+          "key": "XD-3673",
+          "actual": 104,
+          "suggested": 104,
+          "top3": [
+            "104",
+            "78",
+            "82"
+          ],
+          "confidence": 0.644
+        },
+        {
+          "key": "APIKIT-2096",
+          "actual": 163534,
+          "suggested": 163534,
+          "top3": [
+            "163534",
+            "163543",
+            "163535"
+          ],
+          "confidence": 0.537
+        },
+        {
+          "key": "APIKIT-2141",
+          "actual": 163534,
+          "suggested": 163534,
+          "top3": [
+            "163534",
+            "163535",
+            "163543"
+          ],
+          "confidence": 0.92
+        },
+        {
+          "key": "XD-3130",
+          "actual": 91,
+          "suggested": 91,
+          "top3": [
+            "91",
+            "104",
+            "94"
+          ],
+          "confidence": 0.766
+        },
+        {
+          "key": "XD-2995",
+          "actual": 91,
+          "suggested": 108,
+          "top3": [
+            "108",
+            "91",
+            "112"
+          ],
+          "confidence": 0.814
+        },
+        {
+          "key": "XD-3616",
+          "actual": 91,
+          "suggested": 94,
+          "top3": [
+            "94",
+            "110",
+            "91"
+          ],
+          "confidence": 0.794
+        },
+        {
+          "key": "XD-3335",
+          "actual": 104,
+          "suggested": 104,
+          "top3": [
+            "104",
+            "91",
+            "82"
+          ],
+          "confidence": 0.892
+        },
+        {
+          "key": "XD-3071",
+          "actual": 108,
+          "suggested": 108,
+          "top3": [
+            "108",
+            "78",
+            "72"
+          ],
+          "confidence": 0.414
+        },
+        {
+          "key": "XD-2987",
+          "actual": 108,
+          "suggested": 108,
+          "top3": [
+            "108",
+            "91",
+            "72"
+          ],
+          "confidence": 0.812
+        },
+        {
+          "key": "APIKIT-2150",
+          "actual": 163534,
+          "suggested": 163535,
+          "top3": [
+            "163535",
+            "163544",
+            "163534"
+          ],
+          "confidence": 0.371
+        },
+        {
+          "key": "APIKIT-2126",
+          "actual": 163551,
+          "suggested": 163534,
+          "top3": [
+            "163534",
+            "163539",
+            "163551"
+          ],
+          "confidence": 0.602
+        },
+        {
+          "key": "APIKIT-2131",
+          "actual": 163534,
+          "suggested": 163534,
+          "top3": [
+            "163534",
+            "163543",
+            "163535"
+          ],
+          "confidence": 0.947
+        },
+        {
+          "key": "XD-2893",
+          "actual": 94,
+          "suggested": 94,
+          "top3": [
+            "94",
+            "91",
+            "78"
+          ],
+          "confidence": 0.777
+        },
+        {
+          "key": "APIKIT-2167",
+          "actual": 163535,
+          "suggested": 163534,
+          "top3": [
+            "163534",
+            "163535",
+            "163543"
+          ],
+          "confidence": 0.95
+        },
+        {
+          "key": "XD-3489",
+          "actual": 84,
+          "suggested": 84,
+          "top3": [
+            "84",
+            "78",
+            "71"
+          ],
+          "confidence": 0.279
+        },
+        {
+          "key": "APIKIT-2274",
+          "actual": 163551,
+          "suggested": 163534,
+          "top3": [
+            "163534",
+            "163551",
+            "163535"
+          ],
+          "confidence": 0.499
+        },
+        {
+          "key": "APIKIT-2171",
+          "actual": 163534,
+          "suggested": 163534,
+          "top3": [
+            "163534",
+            "163547"
+          ],
+          "confidence": 0.923
+        },
+        {
+          "key": "APIKIT-2297",
+          "actual": 163551,
+          "suggested": 163536,
+          "top3": [
+            "163536",
+            "163551",
+            "163539"
+          ],
+          "confidence": 0.525
+        },
+        {
+          "key": "XD-3093",
+          "actual": 84,
+          "suggested": 84,
+          "top3": [
+            "84",
+            "71",
+            "108"
+          ],
+          "confidence": 0.56
+        },
+        {
+          "key": "APIKIT-2081",
+          "actual": 163534,
+          "suggested": 163534,
+          "top3": [
+            "163534",
+            "163547",
+            "163535"
+          ],
+          "confidence": 0.931
+        },
+        {
+          "key": "XD-2855",
+          "actual": 91,
+          "suggested": 104,
+          "top3": [
+            "104",
+            "91",
+            "94"
+          ],
+          "confidence": 0.418
+        },
+        {
+          "key": "APIKIT-2102",
+          "actual": 163534,
+          "suggested": 163535,
+          "top3": [
+            "163535",
+            "163534",
+            "163547"
+          ],
+          "confidence": 0.882
+        },
+        {
+          "key": "XD-2929",
+          "actual": 107,
+          "suggested": 78,
+          "top3": [
+            "78",
+            "91",
+            "84"
+          ],
+          "confidence": 0.231
+        },
+        {
+          "key": "XD-2922",
+          "actual": 91,
+          "suggested": 91,
+          "top3": [
+            "91",
+            "104",
+            "110"
+          ],
+          "confidence": 0.76
+        },
+        {
+          "key": "XD-2882",
+          "actual": 84,
+          "suggested": 84,
+          "top3": [
+            "84",
+            "71",
+            "82"
+          ],
+          "confidence": 0.585
+        },
+        {
+          "key": "XD-3226",
+          "actual": 89,
+          "suggested": 89,
+          "top3": [
+            "89",
+            "78",
+            "91"
+          ],
+          "confidence": 0.253
+        },
+        {
+          "key": "APIKIT-2094",
+          "actual": 163539,
+          "suggested": 163534,
+          "top3": [
+            "163534",
+            "163535",
+            "163539"
+          ],
+          "confidence": 0.515
+        },
+        {
+          "key": "XD-2872",
+          "actual": 93,
+          "suggested": 93,
+          "top3": [
+            "93",
+            "91",
+            "78"
+          ],
+          "confidence": 0.6
+        },
+        {
+          "key": "XD-3644",
+          "actual": 103,
+          "suggested": 78,
+          "top3": [
+            "78",
+            "110",
+            "108"
+          ],
+          "confidence": 0.26
+        },
+        {
+          "key": "XD-3373",
+          "actual": 84,
+          "suggested": 84,
+          "top3": [
+            "84",
+            "107",
+            "91"
+          ],
+          "confidence": 0.61
+        },
+        {
+          "key": "XD-3601",
+          "actual": 91,
+          "suggested": 94,
+          "top3": [
+            "94",
+            "110",
+            "108"
+          ],
+          "confidence": 0.798
+        },
+        {
+          "key": "APIKIT-2138",
+          "actual": 163534,
+          "suggested": 163534,
+          "top3": [
+            "163534",
+            "163535"
+          ],
+          "confidence": 0.89
+        },
+        {
+          "key": "XD-3142",
+          "actual": 91,
+          "suggested": 91,
+          "top3": [
+            "91",
+            "108",
+            "89"
+          ],
+          "confidence": 0.767
+        },
+        {
+          "key": "XD-3746",
+          "actual": 82,
+          "suggested": 82,
+          "top3": [
+            "82",
+            "72",
+            "88"
+          ],
+          "confidence": 0.462
+        },
+        {
+          "key": "XD-3216",
+          "actual": 104,
+          "suggested": 104,
+          "top3": [
+            "104",
+            "82",
+            "112"
+          ],
+          "confidence": 0.889
+        },
+        {
+          "key": "APIKIT-2481",
+          "actual": 163551,
+          "suggested": 163534,
+          "top3": [
+            "163534",
+            "163535",
+            "163543"
+          ],
+          "confidence": 0.357
+        },
+        {
+          "key": "XD-3322",
+          "actual": 72,
+          "suggested": 78,
+          "top3": [
+            "78",
+            "108",
+            "72"
+          ],
+          "confidence": 0.231
+        },
+        {
+          "key": "XD-3710",
+          "actual": 84,
+          "suggested": 84,
+          "top3": [
+            "84",
+            "108",
+            "107"
+          ],
+          "confidence": 0.644
+        },
+        {
+          "key": "XD-2843",
+          "actual": 104,
+          "suggested": 104,
+          "top3": [
+            "104",
+            "82",
+            "91"
+          ],
+          "confidence": 0.852
+        },
+        {
+          "key": "APIKIT-2467",
+          "actual": 163551,
+          "suggested": 163539,
+          "top3": [
+            "163539",
+            "163547"
+          ],
+          "confidence": 0.883
+        },
+        {
+          "key": "XD-2979",
+          "actual": 110,
+          "suggested": 110,
+          "top3": [
+            "110",
+            "78",
+            "82"
+          ],
+          "confidence": 0.297
+        },
+        {
+          "key": "XD-3629",
+          "actual": 71,
+          "suggested": 71,
+          "top3": [
+            "71",
+            "78",
+            "84"
+          ],
+          "confidence": 0.499
+        },
+        {
+          "key": "APIKIT-2208",
+          "actual": 163551,
+          "suggested": 163551,
+          "top3": [
+            "163551",
+            "163534",
+            "163535"
+          ],
+          "confidence": 0.95
+        },
+        {
+          "key": "XD-3303",
+          "actual": 84,
+          "suggested": 72,
+          "top3": [
+            "72",
+            "89",
+            "91"
+          ],
+          "confidence": 0.361
+        },
+        {
+          "key": "XD-3506",
+          "actual": 93,
+          "suggested": 93,
+          "top3": [
+            "93",
+            "91",
+            "94"
+          ],
+          "confidence": 0.61
+        },
+        {
+          "key": "APIKIT-2417",
+          "actual": 163543,
+          "suggested": 163543,
+          "top3": [
+            "163543",
+            "163547",
+            "163535"
+          ],
+          "confidence": 0.497
+        },
+        {
+          "key": "XD-2971",
+          "actual": 94,
+          "suggested": 94,
+          "top3": [
+            "94",
+            "78",
+            "91"
+          ],
+          "confidence": 0.397
+        },
+        {
+          "key": "XD-3242",
+          "actual": 89,
+          "suggested": 89,
+          "top3": [
+            "89",
+            "91",
+            "104"
+          ],
+          "confidence": 0.665
+        },
+        {
+          "key": "XD-3354",
+          "actual": 91,
+          "suggested": 91,
+          "top3": [
+            "91",
+            "110",
+            "93"
+          ],
+          "confidence": 0.772
+        },
+        {
+          "key": "XD-3204",
+          "actual": 110,
+          "suggested": 82,
+          "top3": [
+            "82",
+            "78",
+            "108"
+          ],
+          "confidence": 0.25
+        },
+        {
+          "key": "XD-3739",
+          "actual": 82,
+          "suggested": 91,
+          "top3": [
+            "91",
+            "82",
+            "71"
+          ],
+          "confidence": 0.18
+        }
+      ]
+    },
+    "summary": {
+      "metric": "Acceptance rate (LLM judge)",
+      "score": 0.9333,
+      "target": "> 0.60",
+      "passed": true,
+      "acceptance_rate": 0.9333,
+      "target_rate": 0.6,
+      "n": 30,
+      "rows": [
+        {
+          "key": "XD-3417",
+          "original": "Add SmartLifecycle to ChannelBindingAdapter",
+          "suggested": "Implement SmartLifecycle in ChannelBindingAdapter to start before message-producing beans",
+          "accepted": true,
+          "faithful": true,
+          "preferred": "new",
+          "reason": "Title B keeps the component and action from A and adds the purpose from the description (starting before message-producing beans). That detail is supported by the issue, and the title stays concise and more informative for triage.",
+          "confidence": 0.3
+        },
+        {
+          "key": "XD-3552",
+          "original": "Improve automated documentation generation process for modules to handle array arguments",
+          "suggested": "Doc generation renders array default values as Java object hashes, changing each build",
+          "accepted": true,
+          "faithful": true,
+          "preferred": "new",
+          "reason": "Title B names the concrete symptom (array defaults rendered as Java object hashes like [Ljava.lang.String;@2638011 that change every build), all of which the description supports, while Title A is vague about the actual problem.",
+          "confidence": 0.75
+        },
+        {
+          "key": "APIKIT-2449",
+          "original": "Create Tooling Jenkins jobs",
+          "suggested": "Create Jenkins jobs to build and deploy OData and SOAPKit tooling to Amazon S3 bucket",
+          "accepted": true,
+          "faithful": true,
+          "preferred": "new",
+          "reason": "Title B names the actual goal (build and deploy the OData and SOAPKit tooling to an Amazon bucket), which the description supports, while Title A is vague and omits the targets and the deployment action; 'S3' is a reasonable inference from 'Amazon bucket'.",
+          "confidence": 0.7
+        },
+        {
+          "key": "XD-3432",
+          "original": "Update documentation for module launcher",
+          "suggested": "Update s-c-s-module-launcher docs for standalone, Docker, Lattice; fix docker-compose bindings",
+          "accepted": true,
+          "faithful": true,
+          "preferred": "new",
+          "reason": "Title B names the component, the three target environments (standalone, Docker, Lattice) and the docker-compose fix, all of which the description supports, while Title A is vague and omits the docker-compose work.",
+          "confidence": 0.7
+        },
+        {
+          "key": "XD-3416",
+          "original": "Create foundation to support s-c-s 'processor' modules",
+          "suggested": "Add OOTB 'processor' module foundation in s-c-s for streaming pipelines",
+          "accepted": false,
+          "faithful": false,
+          "preferred": "original",
+          "reason": "The description says the foundation is in s-c-d (the developer's role) to support processor modules from the s-c-s-m repo, but Title B says 'in s-c-s', which is inaccurate and adds a location the issue never states; Title A is shorter and avoids this wording, although it is also somewhat vague about the location.",
+          "confidence": 0.6
+        },
+        {
+          "key": "XD-3488",
+          "original": "Refactor CF SPI with CF java-client library",
+          "suggested": "Refactor CF SPI deployer to use CF java-client library for better design and performance",
+          "accepted": true,
+          "faithful": true,
+          "preferred": "new",
+          "reason": "Title B names the deployer as the component being refactored and states the goal (better design and performance), both of which the description supports, while Title A is vaguer and omits the deployer and the motivation; B is a bit longer but still concise enough.",
+          "confidence": 0.6
+        },
+        {
+          "key": "XD-3587",
+          "original": "Move Rabbit @Rule to a separate repo",
+          "suggested": "Move Rabbit @Rule test fixture out of s-c-d into a separate repo",
+          "accepted": true,
+          "faithful": true,
+          "preferred": "new",
+          "reason": "Title A is faithful: the description says the Rabbit @Rule is to be moved out of s-c-d (spring-cloud-dataflow) into a separate repo, and calls it a test fixture. It adds useful context (the source project and that it is a test fixture) while staying concise, so a triager gets more from it than from B.",
+          "confidence": 0.3
+        },
+        {
+          "key": "XD-3075",
+          "original": "Backport Kafka Sink input fix",
+          "suggested": "Backport Kafka Sink input type change from String to byte[] to 1.1 branch",
+          "accepted": true,
+          "faithful": true,
+          "preferred": "new",
+          "reason": "Title A accurately reflects the description (Kafka sink input type changed from String to byte[], applied to the 1.1 branch) and is specific, whereas Title B is vague and wrongly calls it a 'fix'.",
+          "confidence": 0.6
+        },
+        {
+          "key": "XD-3069",
+          "original": "Investigate classloading leakage",
+          "suggested": "Investigate classloader leaks in gemfire module (JMX monitoring retains module classes)",
+          "accepted": true,
+          "faithful": true,
+          "preferred": "new",
+          "reason": "Title B names the gemfire module and the known JMX monitoring cause, both stated in the description, so a triager can see the scope at a glance, while Title A is vague.",
+          "confidence": 0.6
+        },
+        {
+          "key": "XD-3496",
+          "original": "[Int Tests] Enhance test coverage for Lattice SPI",
+          "suggested": "[Int Tests] Expand integration test coverage for Lattice SPI in CI pipeline",
+          "accepted": true,
+          "faithful": true,
+          "preferred": "new",
+          "reason": "Title B stays within the description (integration tests, Lattice SPI, CI pipeline) and is more specific than A without adding unsupported claims, while remaining under ~90 characters.",
+          "confidence": 0.3
+        },
+        {
+          "key": "XD-3448",
+          "original": "Spike: Evaluate Concourse for CI pipelines",
+          "suggested": "Spike: Evaluate Concourse CI for s-c-d pipelines",
+          "accepted": true,
+          "faithful": true,
+          "preferred": "new",
+          "reason": "Title B names Concourse CI and ties the spike to s-c-d, which the description states. Title A omits the s-c-d context and is vaguer, since it says only 'CI pipelines'. Neither title adds unsupported facts, though 'pipelines' is a mild inference.",
+          "confidence": 0.2
+        },
+        {
+          "key": "XD-3640",
+          "original": "Library support changes at shell level",
+          "suggested": "Add library list/register/info shell commands and remove library handling from module commands",
+          "accepted": true,
+          "faithful": true,
+          "preferred": "new",
+          "reason": "Title A lists the concrete changes in the description (add library list/register/info, remove library handling from module commands), while Title B is vague and does not say what changes are needed. The REST-level scope is omitted from A, but that does not make it unfaithful.",
+          "confidence": 0.7
+        },
+        {
+          "key": "XD-3620",
+          "original": "JDBC connection pool errors",
+          "suggested": "JDBC connection pool errors when running jdbchdfs jobs and jdbc streams",
+          "accepted": true,
+          "faithful": true,
+          "preferred": "new",
+          "reason": "Title A names the affected components (jdbchdfs jobs and jdbc streams) exactly as the description does, so it is more specific and still concise, while Title B is too vague to triage.",
+          "confidence": 0.6
+        },
+        {
+          "key": "APIKIT-2441",
+          "original": "Expose WSS via Built-in Policy",
+          "suggested": "Expose ws-security module as a built-in policy in Anypoint Platform",
+          "accepted": true,
+          "faithful": true,
+          "preferred": "new",
+          "reason": "Both titles are supported by the description, but A spells out 'ws-security module' and 'Anypoint Platform' as the description does, while B's 'WSS' abbreviation drops the platform context and is less clear when scanning the backlog.",
+          "confidence": 0.4
+        },
+        {
+          "key": "XD-3070",
+          "original": "Spike: introduce xolpoc-admin to XD Admin",
+          "suggested": "Spike: POC ModuleDeployer SPI with Lattice implementation in XD admin for stream deployment",
+          "accepted": true,
+          "faithful": true,
+          "preferred": "new",
+          "reason": "Title B names the ModuleDeployer SPI, the Lattice implementation and stream deployment, all of which the description states, while Title A is vague and wrongly implies the whole xolpoc-admin project is being introduced rather than just the interface and implementation.",
+          "confidence": 0.6
+        },
+        {
+          "key": "XD-2953",
+          "original": "Get rid of SparkStreamingDriverModule",
+          "suggested": "Move SparkStreamingDriverModule code into SparkStreamingModule",
+          "accepted": true,
+          "faithful": true,
+          "preferred": "new",
+          "reason": "The description says the code in SparkStreamingDriverModule could be moved to SparkStreamingModule, so B states that concrete action, while A only says 'get rid of' and leaves out where the code goes (though B drops the later plugin refactoring, which is a follow-up and not the main task).",
+          "confidence": 0.6
+        },
+        {
+          "key": "XD-3411",
+          "original": "Move external library resolver to its own project",
+          "suggested": "Split external library resolver out of s-c-d repo into its own project",
+          "accepted": true,
+          "faithful": true,
+          "preferred": "new",
+          "reason": "Title A stays true to the description (moving the external library out of the s-c-d repo into its own project) and names the source repo, which makes it more informative for a triager, though 'resolver' is not in the description and both titles use it.",
+          "confidence": 0.25
+        },
+        {
+          "key": "XD-3225",
+          "original": "Move input/output type-conversion from XD to spring-cloud-stream",
+          "suggested": "Move input/output type conversion from Spring XD to spring-cloud-dataflow",
+          "accepted": false,
+          "faithful": false,
+          "preferred": "new",
+          "reason": "The description says the conversion moves to spring-cloud-dataflow, so Title B's 'spring-cloud-stream' target is unsupported, while Title A matches the issue and is equally concise.",
+          "confidence": 0.4
+        },
+        {
+          "key": "XD-3011",
+          "original": "Job failed to deploy (Sporadic)",
+          "suggested": "Sporadic job deploy failure in testJobCreateDuplicateWithDeployFalse (Rabbit transport)",
+          "accepted": true,
+          "faithful": true,
+          "preferred": "new",
+          "reason": "Title A adds the failing test name and the Rabbit transport, both stated in the description, and keeps 'sporadic' from the original title, so it is more specific without inventing facts.",
+          "confidence": 0.6
+        },
+        {
+          "key": "XD-2949",
+          "original": "Error Message for \"\"Missing Job Description\"\" needs to be updated",
+          "suggested": "REST job create with empty definition: XD112E instead of 'definition cannot be blank or null'",
+          "accepted": true,
+          "faithful": true,
+          "preferred": "new",
+          "reason": "Title B names the REST job create trigger, the empty definition, the actual error (XD112E) and the expected message, all of which the description supports, whereas Title A is vague and does not say what the current error is or where it occurs.",
+          "confidence": 0.8
+        },
+        {
+          "key": "XD-3529",
+          "original": "Port syslog as s-c-s source",
+          "suggested": "Port syslog module from Spring XD to Spring Cloud Stream (s-c-s) repo as source",
+          "accepted": true,
+          "faithful": true,
+          "preferred": "new",
+          "reason": "Title B is accurate to the description (moving the syslog module from Spring XD to the s-c-s repo as a source) and adds useful context about the origin and destination, while still being concise enough (<90 chars) for a backlog scan.",
+          "confidence": 0.6
+        },
+        {
+          "key": "XD-3726",
+          "original": "Processor module does not load classes from custom module package",
+          "suggested": "Processor module fails to load Castor classes from module path lib folder at runtime",
+          "accepted": true,
+          "faithful": true,
+          "preferred": "new",
+          "reason": "Title A names the specific symptom (Castor classes failing to load), the component (processor module) and the location (module lib folder at runtime), all supported by the description, while Title B is vaguer and less accurate.",
+          "confidence": 0.6
+        },
+        {
+          "key": "XD-3647",
+          "original": "Update support for Hortonworks to HDP 2.3.2",
+          "suggested": "Upgrade HDP support from 2.3.0 to 2.3.2 (Spark 1.4.1)",
+          "accepted": true,
+          "faithful": true,
+          "preferred": "new",
+          "reason": "Title B states only facts from the description (current HDP 2.3.0, target 2.3.2, Spark 1.4.1 in the new release) and gives a triager the version delta and the Spark change, while Title A is accurate but less informative.",
+          "confidence": 0.4
+        },
+        {
+          "key": "XD-2886",
+          "original": "Stream data from fitbit API which uses Oauth to HDFS",
+          "suggested": "Add OAuth-authenticated Fitbit API source to stream data into HDFS",
+          "accepted": true,
+          "faithful": true,
+          "preferred": "new",
+          "reason": "Title A is a clearer, actionable feature title that keeps the Fitbit/OAuth/HDFS facts from the original title, though it assumes a new source as the solution, which the description lists only as one option.",
+          "confidence": 0.6
+        },
+        {
+          "key": "XD-3597",
+          "original": "Separate Lifecycle of Input and Output adapter endpoints",
+          "suggested": "Start input adapter endpoints after all context beans are initialized",
+          "accepted": true,
+          "faithful": true,
+          "preferred": "new",
+          "reason": "Title B states the concrete goal from the description (start input endpoints after all context beans are ready), while Title A is vaguer and mentions output adapters, which the description never covers.",
+          "confidence": 0.6
+        },
+        {
+          "key": "XD-3353",
+          "original": "Add shell as a rest client to the spring-cloud-data REST API",
+          "suggested": "Add shell REST client for stream commands in spring-cloud-data REST API",
+          "accepted": true,
+          "faithful": true,
+          "preferred": "new",
+          "reason": "Title A adds the stream-commands scope that the description states, which makes it more specific for backlog scanning. It stays faithful to the description and is concise, although 'shell REST client' is slightly ambiguous wording.",
+          "confidence": 0.3
+        },
+        {
+          "key": "XD-3675",
+          "original": "Create admin artifact and CI build for Lattice",
+          "suggested": "Move Lattice SPI to a separate repo instead of bundling it with other SPI variants",
+          "accepted": true,
+          "faithful": true,
+          "preferred": "new",
+          "reason": "Title A matches the description's goal of giving Lattice SPI its own repo instead of bundling it with other SPI variants, while Title B's 'admin artifact and CI build' is not supported by the description and is arguably the opposite of the request.",
+          "confidence": 0.6
+        },
+        {
+          "key": "APIKIT-2124",
+          "original": "Investigate issue loading xerces class",
+          "suggested": "Investigate NoClassDefFoundError org/w3c/dom/ElementTraversal in Xerces XML parsing",
+          "accepted": true,
+          "faithful": true,
+          "preferred": "new",
+          "reason": "Title B names the exact error (NoClassDefFoundError for org/w3c/dom/ElementTraversal) and the Xerces parsing context, both shown in the stack trace, so it is more specific and searchable than the vague Title A.",
+          "confidence": 0.7
+        },
+        {
+          "key": "XD-3622",
+          "original": "Port File as s-c-s source",
+          "suggested": "Port XD file module to s-c-s repo as streaming source module",
+          "accepted": true,
+          "faithful": true,
+          "preferred": "new",
+          "reason": "Title A is more specific and accurate to the description (porting the XD file module to the s-c-s repo for use as a streaming source), while Title B is terse and drops the XD origin context, though A's wording stays within what the issue states.",
+          "confidence": 0.5
+        },
+        {
+          "key": "XD-3669",
+          "original": "Add Flo screenshots to Batch DSL section",
+          "suggested": "Add Flo Graph screenshots to Batch DSL section to illustrate its concepts",
+          "accepted": true,
+          "faithful": true,
+          "preferred": "new",
+          "reason": "Title A is supported by the description (Flo Graph screenshots in the batch DSL docs to help relate to concepts), and it keeps the 'Graph' term and states the purpose, while Title B is shorter but less specific and drops the 'illustrate concepts' goal.",
+          "confidence": 0.3
+        }
+      ]
+    }
+  },
+  "latency_ms": {
+    "story_points": {
+      "avg": 1.1,
+      "p95": 1.2
+    },
+    "components": {
+      "avg": 1173.1,
+      "p95": 2525.9
+    },
+    "priority": {
+      "avg": 1.5,
+      "p95": 2.8
+    },
+    "assignee": {
+      "avg": 0.9,
+      "p95": 1.1
+    },
+    "summary": {
+      "avg": 1931.7,
+      "p95": 3015.4
+    }
+  },
+  "window": "test",
+  "analytics": {
+    "acceptance": {
+      "summary": {
+        "total": 30,
+        "reviewed": 30,
+        "accepted": 28,
+        "acceptance_rate": 0.9333333333333333,
+        "avg_confidence": 0.5266666666666666
+      },
+      "components": {
+        "total": 60,
+        "reviewed": 60,
+        "accepted": 47,
+        "acceptance_rate": 0.7833333333333333,
+        "avg_confidence": 0.49885
+      },
+      "priority": {
+        "total": 60,
+        "reviewed": 60,
+        "accepted": 48,
+        "acceptance_rate": 0.8,
+        "avg_confidence": 0.8310833333333334
+      },
+      "story_points": {
+        "total": 60,
+        "reviewed": 60,
+        "accepted": 47,
+        "acceptance_rate": 0.7833333333333333,
+        "avg_confidence": 0.5765833333333333
+      },
+      "assignee": {
+        "total": 60,
+        "reviewed": 60,
+        "accepted": 35,
+        "acceptance_rate": 0.5833333333333334,
+        "avg_confidence": 0.60195
+      }
+    },
+    "calibration": [
+      {
+        "bucket": "0.00-0.25",
+        "n": 14,
+        "acceptance_rate": 0.42857142857142855
+      },
+      {
+        "bucket": "0.25-0.50",
+        "n": 66,
+        "acceptance_rate": 0.696969696969697
+      },
+      {
+        "bucket": "0.50-0.75",
+        "n": 113,
+        "acceptance_rate": 0.7699115044247787
+      },
+      {
+        "bucket": "0.75-1.00",
+        "n": 77,
+        "acceptance_rate": 0.8571428571428571
+      }
+    ]
+  }
+}

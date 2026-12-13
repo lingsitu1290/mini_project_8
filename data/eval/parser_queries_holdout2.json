@@ -1,0 +1,12 @@
+[
+  {"query": "are there duplicate reports of the admin UI login timeout?", "intent": "search", "entities": {}},
+  {"query": "show resolved bugs for the DSL in XD", "intent": "search", "entities": {"statuses": ["Resolved"], "issue_types": ["Bug"], "components": ["DSL"], "projects": ["XD"]}},
+  {"query": "list trivial issues assigned to user 42", "intent": "search", "entities": {"priorities": ["Trivial"]}},
+  {"query": "what story points would similar issues suggest for APIKIT-210?", "intent": "suggest", "entities": {"issue_keys": ["APIKIT-210"], "projects": ["APIKIT"]}},
+  {"query": "rewrite the summary for XD-2500 so it is clearer", "intent": "suggest", "entities": {"issue_keys": ["XD-2500"], "projects": ["XD"]}},
+  {"query": "plan a sprint for XD where user 7 is only available 50%", "intent": "plan", "entities": {"projects": ["XD"]}},
+  {"query": "mark XD-1111 as done", "intent": "write", "entities": {"issue_keys": ["XD-1111"], "projects": ["XD"], "statuses": ["Done"]}},
+  {"query": "discard all pending changes", "intent": "write", "entities": {}},
+  {"query": "release notes for M5 please", "intent": "analyze", "entities": {"versions": ["M5"]}},
+  {"query": "what's the trend in completed points for Mule APIkit?", "intent": "analyze", "entities": {"projects": ["APIKIT"]}}
+]

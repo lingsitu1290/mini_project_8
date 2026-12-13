@@ -1,0 +1,131 @@
+{
+  "endpoints": 46,
+  "categories": [
+    "analytics",
+    "context",
+    "core",
+    "documentation",
+    "issues",
+    "sprints",
+    "suggestions",
+    "system",
+    "write"
+  ],
+  "operations": [
+    "GET /api/v1/analytics/acceptance",
+    "GET /api/v1/analytics/calibration",
+    "GET /api/v1/analytics/quality",
+    "GET /api/v1/health",
+    "GET /api/v1/issues",
+    "GET /api/v1/issues/{key}",
+    "GET /api/v1/issues/{key}/comments",
+    "GET /api/v1/issues/{key}/context",
+    "GET /api/v1/issues/{key}/history",
+    "GET /api/v1/issues/{key}/links",
+    "GET /api/v1/issues/{key}/similar",
+    "GET /api/v1/projects",
+    "GET /api/v1/projects/{project}/components",
+    "GET /api/v1/projects/{project}/versions",
+    "GET /api/v1/releases/{project}/{version}/blocking",
+    "GET /api/v1/search",
+    "GET /api/v1/sprints",
+    "GET /api/v1/sprints/{sprint_id}",
+    "GET /api/v1/sprints/{sprint_id}/health",
+    "GET /api/v1/sprints/{sprint_id}/issues",
+    "GET /api/v1/stats",
+    "GET /api/v1/suggestions",
+    "GET /api/v1/suggestions/{suggestion_id}",
+    "GET /api/v1/users/{user_id}/workload",
+    "GET /api/v1/velocity/{project}",
+    "GET /api/v1/write/history",
+    "GET /api/v1/write/pending",
+    "POST /api/v1/chat",
+    "POST /api/v1/crew",
+    "POST /api/v1/docs/release-notes",
+    "POST /api/v1/feedback",
+    "POST /api/v1/parse",
+    "POST /api/v1/query",
+    "POST /api/v1/search",
+    "POST /api/v1/sprint/capacity",
+    "POST /api/v1/sprint/plan",
+    "POST /api/v1/suggest",
+    "POST /api/v1/suggest/{suggestion_type}/{key}",
+    "POST /api/v1/sync",
+    "POST /api/v1/write/bulk",
+    "POST /api/v1/write/components",
+    "POST /api/v1/write/discard",
+    "POST /api/v1/write/execute",
+    "POST /api/v1/write/move-sprint",
+    "POST /api/v1/write/transition",
+    "POST /api/v1/write/update"
+  ],
+  "chat_examples": [
+    {
+      "message": "find issues about jdbc connection leaks",
+      "intent": "search",
+      "answer": "Found 10 issues:\nXD-3620 [To Do] JDBC connection pool errors\nXD-1827 [Done] Modules utilizing Jdbc Data Source need to offer connection pool configurations externally.\nXD-1991 [Done] Error message about memory leak when ctrl-c xd-container and xd-admin\nXD-753 [Done] JDBC property settings need to be"
+    },
+    {
+      "message": "suggest components for it",
+      "intent": "suggest",
+      "answer": "components: ['Runtime'] -> ['Batch'] (confidence 0.55)"
+    },
+    {
+      "message": "what's blocking release 2.0 M1?",
+      "intent": "analyze",
+      "answer": "11 of 90 issues targeted at 2.0 M1 are unresolved; highest priority: XD-2644 (Major), XD-3122 (Major), XD-2746 (Minor), XD-2753 (Minor), XD-3203 (Minor); 1 of them are blocked by other unresolved issues."
+    },
+    {
+      "message": "set the priority of XD-3620 to Critical",
+      "intent": "write",
+      "answer": "Simulated: XD-3620.priority: 'Major' -> 'Critical'. Review it at /api/v1/write/pending and execute to apply."
+    },
+    {
+      "message": "what is our velocity over the last 5 sprints?",
+      "intent": "analyze",
+      "answer": "XD velocity: average 51.8 pts over the last 5 sprints, predicted next 46.3, trend declining."
+    }
+  ],
+  "chat_write_simulated": true,
+  "latency_ms": {
+    "search": {
+      "n": 10,
+      "avg": 315.6,
+      "max": 693.3
+    },
+    "query": {
+      "n": 10,
+      "avg": 885.0,
+      "max": 1151.0
+    },
+    "suggest_all5": {
+      "n": 5,
+      "avg": 1343.0,
+      "max": 2471.5
+    },
+    "chat": {
+      "n": 5,
+      "avg": 754.7,
+      "max": 1227.8
+    },
+    "context": {
+      "n": 5,
+      "avg": 3.6,
+      "max": 4.2
+    },
+    "plan": {
+      "n": 1,
+      "avg": 23.8,
+      "max": 23.8
+    },
+    "velocity": {
+      "n": 1,
+      "avg": 22.1,
+      "max": 22.1
+    }
+  },
+  "targets": {
+    "search_lt_2s": true,
+    "suggest_lt_5s": true
+  }
+}

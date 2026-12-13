@@ -1,0 +1,1970 @@
+{
+  "real": {
+    "n_sprints": 162,
+    "accuracy": 1.0,
+    "n_truth_at_risk": 0,
+    "blocked_ratio_exact_agreement": 1.0,
+    "max_truth_blocked_ratio": 0.125
+  },
+  "controlled": {
+    "n": 20,
+    "positives": 10,
+    "accuracy": 1.0,
+    "recall": 1.0,
+    "rows": [
+      {
+        "sprint": "Sprint 31",
+        "project": "XD",
+        "injected": true,
+        "blocked_ratio": 0.643,
+        "at_risk": true
+      },
+      {
+        "sprint": "Sprint 39",
+        "project": "XD",
+        "injected": true,
+        "blocked_ratio": 0.63,
+        "at_risk": true
+      },
+      {
+        "sprint": "Sprint 14",
+        "project": "XD",
+        "injected": true,
+        "blocked_ratio": 0.645,
+        "at_risk": true
+      },
+      {
+        "sprint": "APIKit Qin 24 - ends Dec 16",
+        "project": "APIKIT",
+        "injected": true,
+        "blocked_ratio": 0.667,
+        "at_risk": true
+      },
+      {
+        "sprint": "Sprint 51",
+        "project": "XD",
+        "injected": true,
+        "blocked_ratio": 0.64,
+        "at_risk": true
+      },
+      {
+        "sprint": "Sprint 62",
+        "project": "XD",
+        "injected": true,
+        "blocked_ratio": 0.667,
+        "at_risk": true
+      },
+      {
+        "sprint": "Sprint 20",
+        "project": "XD",
+        "injected": true,
+        "blocked_ratio": 0.639,
+        "at_risk": true
+      },
+      {
+        "sprint": "Sprint 12",
+        "project": "XD",
+        "injected": true,
+        "blocked_ratio": 0.613,
+        "at_risk": true
+      },
+      {
+        "sprint": "Sprint 9",
+        "project": "XD",
+        "injected": true,
+        "blocked_ratio": 0.636,
+        "at_risk": true
+      },
+      {
+        "sprint": "Sprint 3",
+        "project": "XD",
+        "injected": true,
+        "blocked_ratio": 0.667,
+        "at_risk": true
+      },
+      {
+        "sprint": "Sprint 52",
+        "project": "XD",
+        "injected": false,
+        "blocked_ratio": 0.0,
+        "at_risk": false
+      },
+      {
+        "sprint": "API - Cascade Sprint 4",
+        "project": "APIKIT",
+        "injected": false,
+        "blocked_ratio": 0.0,
+        "at_risk": false
+      },
+      {
+        "sprint": "APIKit - Fernando Gago",
+        "project": "APIKIT",
+        "injected": false,
+        "blocked_ratio": 0.0,
+        "at_risk": false
+      },
+      {
+        "sprint": "Sprint 38",
+        "project": "XD",
+        "injected": false,
+        "blocked_ratio": 0.05,
+        "at_risk": false
+      },
+      {
+        "sprint": "2018-06-20 APIkit",
+        "project": "APIKIT",
+        "injected": false,
+        "blocked_ratio": 0.0,
+        "at_risk": false
+      },
+      {
+        "sprint": "2018-02-14 APIkit",
+        "project": "APIKIT",
+        "injected": false,
+        "blocked_ratio": 0.0,
+        "at_risk": false
+      },
+      {
+        "sprint": "Sprint 8",
+        "project": "XD",
+        "injected": false,
+        "blocked_ratio": 0.042,
+        "at_risk": false
+      },
+      {
+        "sprint": "Sprint 29",
+        "project": "XD",
+        "injected": false,
+        "blocked_ratio": 0.0,
+        "at_risk": false
+      },
+      {
+        "sprint": "Bighorn Sprint 2",
+        "project": "APIKIT",
+        "injected": false,
+        "blocked_ratio": 0.0,
+        "at_risk": false
+      },
+      {
+        "sprint": "API - Cascade Sprint 1",
+        "project": "APIKIT",
+        "injected": false,
+        "blocked_ratio": 0.0,
+        "at_risk": false
+      }
+    ]
+  },
+  "rows": [
+    {
+      "project": "XD",
+      "sprint": "Sprint 1",
+      "issues": 17,
+      "blocked_ratio": 0.0,
+      "truth_blocked_ratio": 0.0,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": [
+        "35% of issues unestimated"
+      ]
+    },
+    {
+      "project": "XD",
+      "sprint": "Sprint 2",
+      "issues": 10,
+      "blocked_ratio": 0.0,
+      "truth_blocked_ratio": 0.0,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": []
+    },
+    {
+      "project": "XD",
+      "sprint": "Sprint 3",
+      "issues": 15,
+      "blocked_ratio": 0.0,
+      "truth_blocked_ratio": 0.0,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": []
+    },
+    {
+      "project": "XD",
+      "sprint": "Sprint 4",
+      "issues": 30,
+      "blocked_ratio": 0.0,
+      "truth_blocked_ratio": 0.0,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": []
+    },
+    {
+      "project": "XD",
+      "sprint": "Sprint 5",
+      "issues": 33,
+      "blocked_ratio": 0.0,
+      "truth_blocked_ratio": 0.0,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": []
+    },
+    {
+      "project": "XD",
+      "sprint": "Sprint 6",
+      "issues": 49,
+      "blocked_ratio": 0.02,
+      "truth_blocked_ratio": 0.02,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": [
+        "1 unresolved Blocker/Critical bugs"
+      ]
+    },
+    {
+      "project": "XD",
+      "sprint": "Sprint 7",
+      "issues": 13,
+      "blocked_ratio": 0.077,
+      "truth_blocked_ratio": 0.077,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": []
+    },
+    {
+      "project": "XD",
+      "sprint": "Sprint 8",
+      "issues": 24,
+      "blocked_ratio": 0.042,
+      "truth_blocked_ratio": 0.042,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": []
+    },
+    {
+      "project": "XD",
+      "sprint": "Sprint 9",
+      "issues": 33,
+      "blocked_ratio": 0.03,
+      "truth_blocked_ratio": 0.03,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": []
+    },
+    {
+      "project": "XD",
+      "sprint": "Sprint 10",
+      "issues": 29,
+      "blocked_ratio": 0.069,
+      "truth_blocked_ratio": 0.069,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": []
+    },
+    {
+      "project": "XD",
+      "sprint": "Sprint 11",
+      "issues": 22,
+      "blocked_ratio": 0.0,
+      "truth_blocked_ratio": 0.0,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": []
+    },
+    {
+      "project": "XD",
+      "sprint": "Sprint 12",
+      "issues": 111,
+      "blocked_ratio": 0.009,
+      "truth_blocked_ratio": 0.009,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": [
+        "1 unresolved Blocker/Critical bugs"
+      ]
+    },
+    {
+      "project": "XD",
+      "sprint": "Sprint 13",
+      "issues": 18,
+      "blocked_ratio": 0.0,
+      "truth_blocked_ratio": 0.0,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": []
+    },
+    {
+      "project": "XD",
+      "sprint": "Sprint 14",
+      "issues": 31,
+      "blocked_ratio": 0.032,
+      "truth_blocked_ratio": 0.032,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": []
+    },
+    {
+      "project": "XD",
+      "sprint": "Sprint 15",
+      "issues": 30,
+      "blocked_ratio": 0.0,
+      "truth_blocked_ratio": 0.0,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": []
+    },
+    {
+      "project": "XD",
+      "sprint": "Sprint 16",
+      "issues": 40,
+      "blocked_ratio": 0.05,
+      "truth_blocked_ratio": 0.05,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": []
+    },
+    {
+      "project": "XD",
+      "sprint": "Sprint 17",
+      "issues": 20,
+      "blocked_ratio": 0.05,
+      "truth_blocked_ratio": 0.05,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": []
+    },
+    {
+      "project": "XD",
+      "sprint": "Sprint 18",
+      "issues": 42,
+      "blocked_ratio": 0.0,
+      "truth_blocked_ratio": 0.0,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": []
+    },
+    {
+      "project": "XD",
+      "sprint": "Sprint 19",
+      "issues": 69,
+      "blocked_ratio": 0.014,
+      "truth_blocked_ratio": 0.014,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": []
+    },
+    {
+      "project": "XD",
+      "sprint": "Sprint 20",
+      "issues": 36,
+      "blocked_ratio": 0.028,
+      "truth_blocked_ratio": 0.028,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": [
+        "1 unresolved Blocker/Critical bugs"
+      ]
+    },
+    {
+      "project": "XD",
+      "sprint": "Sprint 21",
+      "issues": 59,
+      "blocked_ratio": 0.0,
+      "truth_blocked_ratio": 0.0,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": []
+    },
+    {
+      "project": "XD",
+      "sprint": "Sprint 22",
+      "issues": 39,
+      "blocked_ratio": 0.0,
+      "truth_blocked_ratio": 0.0,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": []
+    },
+    {
+      "project": "XD",
+      "sprint": "Sprint 23",
+      "issues": 24,
+      "blocked_ratio": 0.0,
+      "truth_blocked_ratio": 0.0,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": []
+    },
+    {
+      "project": "XD",
+      "sprint": "Sprint 24",
+      "issues": 61,
+      "blocked_ratio": 0.016,
+      "truth_blocked_ratio": 0.016,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": []
+    },
+    {
+      "project": "XD",
+      "sprint": "Sprint 25",
+      "issues": 64,
+      "blocked_ratio": 0.0,
+      "truth_blocked_ratio": 0.0,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": [
+        "4 unresolved Blocker/Critical bugs"
+      ]
+    },
+    {
+      "project": "XD",
+      "sprint": "Sprint 26",
+      "issues": 50,
+      "blocked_ratio": 0.0,
+      "truth_blocked_ratio": 0.0,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": []
+    },
+    {
+      "project": "XD",
+      "sprint": "Sprint 27",
+      "issues": 78,
+      "blocked_ratio": 0.013,
+      "truth_blocked_ratio": 0.013,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": [
+        "2 unresolved Blocker/Critical bugs"
+      ]
+    },
+    {
+      "project": "XD",
+      "sprint": "Sprint 28",
+      "issues": 22,
+      "blocked_ratio": 0.0,
+      "truth_blocked_ratio": 0.0,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": []
+    },
+    {
+      "project": "XD",
+      "sprint": "Sprint 29",
+      "issues": 21,
+      "blocked_ratio": 0.0,
+      "truth_blocked_ratio": 0.0,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": []
+    },
+    {
+      "project": "XD",
+      "sprint": "Sprint 30",
+      "issues": 65,
+      "blocked_ratio": 0.062,
+      "truth_blocked_ratio": 0.062,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": []
+    },
+    {
+      "project": "XD",
+      "sprint": "Sprint 31",
+      "issues": 56,
+      "blocked_ratio": 0.036,
+      "truth_blocked_ratio": 0.036,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": [
+        "5 unresolved Blocker/Critical bugs"
+      ]
+    },
+    {
+      "project": "XD",
+      "sprint": "Sprint 32",
+      "issues": 66,
+      "blocked_ratio": 0.015,
+      "truth_blocked_ratio": 0.015,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": [
+        "1 unresolved Blocker/Critical bugs"
+      ]
+    },
+    {
+      "project": "XD",
+      "sprint": "Sprint 33",
+      "issues": 9,
+      "blocked_ratio": 0.0,
+      "truth_blocked_ratio": 0.0,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": []
+    },
+    {
+      "project": "XD",
+      "sprint": "Sprint 34",
+      "issues": 10,
+      "blocked_ratio": 0.0,
+      "truth_blocked_ratio": 0.0,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": [
+        "overloaded assignees: user 91 (25 pts)"
+      ]
+    },
+    {
+      "project": "XD",
+      "sprint": "Sprint 35",
+      "issues": 13,
+      "blocked_ratio": 0.0,
+      "truth_blocked_ratio": 0.0,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": [
+        "overloaded assignees: user 104 (14 pts)"
+      ]
+    },
+    {
+      "project": "XD",
+      "sprint": "Sprint 36",
+      "issues": 28,
+      "blocked_ratio": 0.0,
+      "truth_blocked_ratio": 0.0,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": []
+    },
+    {
+      "project": "XD",
+      "sprint": "Sprint 37",
+      "issues": 38,
+      "blocked_ratio": 0.026,
+      "truth_blocked_ratio": 0.026,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": []
+    },
+    {
+      "project": "XD",
+      "sprint": "Sprint 38",
+      "issues": 60,
+      "blocked_ratio": 0.05,
+      "truth_blocked_ratio": 0.05,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": [
+        "4 unresolved Blocker/Critical bugs"
+      ]
+    },
+    {
+      "project": "XD",
+      "sprint": "Sprint 39",
+      "issues": 27,
+      "blocked_ratio": 0.0,
+      "truth_blocked_ratio": 0.0,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": []
+    },
+    {
+      "project": "XD",
+      "sprint": "Sprint 40",
+      "issues": 48,
+      "blocked_ratio": 0.042,
+      "truth_blocked_ratio": 0.042,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": [
+        "3 unresolved Blocker/Critical bugs"
+      ]
+    },
+    {
+      "project": "XD",
+      "sprint": "Sprint 41",
+      "issues": 61,
+      "blocked_ratio": 0.016,
+      "truth_blocked_ratio": 0.016,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": [
+        "1 unresolved Blocker/Critical bugs"
+      ]
+    },
+    {
+      "project": "XD",
+      "sprint": "Sprint 42",
+      "issues": 38,
+      "blocked_ratio": 0.026,
+      "truth_blocked_ratio": 0.026,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": [
+        "1 unresolved Blocker/Critical bugs"
+      ]
+    },
+    {
+      "project": "XD",
+      "sprint": "Sprint 43",
+      "issues": 6,
+      "blocked_ratio": 0.0,
+      "truth_blocked_ratio": 0.0,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": []
+    },
+    {
+      "project": "XD",
+      "sprint": "Sprint 44",
+      "issues": 35,
+      "blocked_ratio": 0.0,
+      "truth_blocked_ratio": 0.0,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": [
+        "1 unresolved Blocker/Critical bugs"
+      ]
+    },
+    {
+      "project": "XD",
+      "sprint": "Sprint 45",
+      "issues": 25,
+      "blocked_ratio": 0.04,
+      "truth_blocked_ratio": 0.04,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": [
+        "2 unresolved Blocker/Critical bugs"
+      ]
+    },
+    {
+      "project": "XD",
+      "sprint": "Sprint 46",
+      "issues": 27,
+      "blocked_ratio": 0.0,
+      "truth_blocked_ratio": 0.0,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": []
+    },
+    {
+      "project": "XD",
+      "sprint": "Sprint 47",
+      "issues": 34,
+      "blocked_ratio": 0.029,
+      "truth_blocked_ratio": 0.029,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": [
+        "2 unresolved Blocker/Critical bugs"
+      ]
+    },
+    {
+      "project": "XD",
+      "sprint": "Sprint 48",
+      "issues": 28,
+      "blocked_ratio": 0.036,
+      "truth_blocked_ratio": 0.036,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": [
+        "3 unresolved Blocker/Critical bugs"
+      ]
+    },
+    {
+      "project": "XD",
+      "sprint": "Sprint 49",
+      "issues": 61,
+      "blocked_ratio": 0.016,
+      "truth_blocked_ratio": 0.016,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": [
+        "4 unresolved Blocker/Critical bugs"
+      ]
+    },
+    {
+      "project": "XD",
+      "sprint": "Sprint 50",
+      "issues": 44,
+      "blocked_ratio": 0.023,
+      "truth_blocked_ratio": 0.023,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": [
+        "2 unresolved Blocker/Critical bugs"
+      ]
+    },
+    {
+      "project": "XD",
+      "sprint": "Sprint 51",
+      "issues": 25,
+      "blocked_ratio": 0.0,
+      "truth_blocked_ratio": 0.0,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": [
+        "2 unresolved Blocker/Critical bugs"
+      ]
+    },
+    {
+      "project": "XD",
+      "sprint": "Sprint 52",
+      "issues": 14,
+      "blocked_ratio": 0.0,
+      "truth_blocked_ratio": 0.0,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": [
+        "3 unresolved Blocker/Critical bugs"
+      ]
+    },
+    {
+      "project": "XD",
+      "sprint": "Sprint 53",
+      "issues": 28,
+      "blocked_ratio": 0.0,
+      "truth_blocked_ratio": 0.0,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": []
+    },
+    {
+      "project": "XD",
+      "sprint": "Sprint 54",
+      "issues": 18,
+      "blocked_ratio": 0.0,
+      "truth_blocked_ratio": 0.0,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": []
+    },
+    {
+      "project": "XD",
+      "sprint": "Sprint 55",
+      "issues": 28,
+      "blocked_ratio": 0.036,
+      "truth_blocked_ratio": 0.036,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": [
+        "1 unresolved Blocker/Critical bugs"
+      ]
+    },
+    {
+      "project": "XD",
+      "sprint": "Sprint 56",
+      "issues": 28,
+      "blocked_ratio": 0.036,
+      "truth_blocked_ratio": 0.036,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": []
+    },
+    {
+      "project": "XD",
+      "sprint": "Sprint 57",
+      "issues": 29,
+      "blocked_ratio": 0.0,
+      "truth_blocked_ratio": 0.0,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": []
+    },
+    {
+      "project": "XD",
+      "sprint": "Sprint 58",
+      "issues": 21,
+      "blocked_ratio": 0.0,
+      "truth_blocked_ratio": 0.0,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": [
+        "1 unresolved Blocker/Critical bugs"
+      ]
+    },
+    {
+      "project": "XD",
+      "sprint": "Sprint 59",
+      "issues": 17,
+      "blocked_ratio": 0.0,
+      "truth_blocked_ratio": 0.0,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": []
+    },
+    {
+      "project": "XD",
+      "sprint": "Sprint 60",
+      "issues": 29,
+      "blocked_ratio": 0.103,
+      "truth_blocked_ratio": 0.103,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": []
+    },
+    {
+      "project": "XD",
+      "sprint": "Sprint 61",
+      "issues": 16,
+      "blocked_ratio": 0.0,
+      "truth_blocked_ratio": 0.0,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": []
+    },
+    {
+      "project": "XD",
+      "sprint": "Sprint 62",
+      "issues": 12,
+      "blocked_ratio": 0.0,
+      "truth_blocked_ratio": 0.0,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": []
+    },
+    {
+      "project": "XD",
+      "sprint": "Sprint 63",
+      "issues": 5,
+      "blocked_ratio": 0.0,
+      "truth_blocked_ratio": 0.0,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": []
+    },
+    {
+      "project": "XD",
+      "sprint": "Sprint 64",
+      "issues": 1,
+      "blocked_ratio": 0.0,
+      "truth_blocked_ratio": 0.0,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": [
+        "1 unresolved Blocker/Critical bugs"
+      ]
+    },
+    {
+      "project": "XD",
+      "sprint": "Sprint 67",
+      "issues": 9,
+      "blocked_ratio": 0.0,
+      "truth_blocked_ratio": 0.0,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": []
+    },
+    {
+      "project": "XD",
+      "sprint": "Sprint 68",
+      "issues": 7,
+      "blocked_ratio": 0.0,
+      "truth_blocked_ratio": 0.0,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": []
+    },
+    {
+      "project": "APIKIT",
+      "sprint": "Sprint 4",
+      "issues": 15,
+      "blocked_ratio": 0.0,
+      "truth_blocked_ratio": 0.0,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": [
+        "9 unresolved Blocker/Critical bugs"
+      ]
+    },
+    {
+      "project": "APIKIT",
+      "sprint": "Bighorn Sprint 2",
+      "issues": 4,
+      "blocked_ratio": 0.0,
+      "truth_blocked_ratio": 0.0,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": [
+        "1 unresolved Blocker/Critical bugs"
+      ]
+    },
+    {
+      "project": "APIKIT",
+      "sprint": "API - Bighorn Sprint 4",
+      "issues": 8,
+      "blocked_ratio": 0.0,
+      "truth_blocked_ratio": 0.0,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": [
+        "6 unresolved Blocker/Critical bugs"
+      ]
+    },
+    {
+      "project": "APIKIT",
+      "sprint": "API - Cascade Sprint 1",
+      "issues": 13,
+      "blocked_ratio": 0.0,
+      "truth_blocked_ratio": 0.0,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": [
+        "46% of issues unestimated",
+        "4 unresolved Blocker/Critical bugs"
+      ]
+    },
+    {
+      "project": "APIKIT",
+      "sprint": "API - Cascade Sprint 2",
+      "issues": 15,
+      "blocked_ratio": 0.0,
+      "truth_blocked_ratio": 0.0,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": [
+        "40% of issues unestimated",
+        "5 unresolved Blocker/Critical bugs"
+      ]
+    },
+    {
+      "project": "APIKIT",
+      "sprint": "API - Cascade Sprint 3",
+      "issues": 2,
+      "blocked_ratio": 0.0,
+      "truth_blocked_ratio": 0.0,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": [
+        "50% of issues unestimated",
+        "1 unresolved Blocker/Critical bugs"
+      ]
+    },
+    {
+      "project": "APIKIT",
+      "sprint": "API - Cascade Sprint 4",
+      "issues": 7,
+      "blocked_ratio": 0.0,
+      "truth_blocked_ratio": 0.0,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": [
+        "57% of issues unestimated",
+        "2 unresolved Blocker/Critical bugs"
+      ]
+    },
+    {
+      "project": "APIKIT",
+      "sprint": "API - Cascade Release Week",
+      "issues": 4,
+      "blocked_ratio": 0.0,
+      "truth_blocked_ratio": 0.0,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": [
+        "100% of issues unestimated",
+        "4 unresolved Blocker/Critical bugs"
+      ]
+    },
+    {
+      "project": "APIKIT",
+      "sprint": "Sprint 1 - October",
+      "issues": 5,
+      "blocked_ratio": 0.0,
+      "truth_blocked_ratio": 0.0,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": [
+        "40% of issues unestimated"
+      ]
+    },
+    {
+      "project": "APIKIT",
+      "sprint": "January Release - Sprint 1",
+      "issues": 5,
+      "blocked_ratio": 0.0,
+      "truth_blocked_ratio": 0.0,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": [
+        "60% of issues unestimated",
+        "overloaded assignees: user 163599 (13 pts)",
+        "3 unresolved Blocker/Critical bugs"
+      ]
+    },
+    {
+      "project": "APIKIT",
+      "sprint": "Sprint 1",
+      "issues": 1,
+      "blocked_ratio": 0.0,
+      "truth_blocked_ratio": 0.0,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": []
+    },
+    {
+      "project": "APIKIT",
+      "sprint": "GW K2 4",
+      "issues": 15,
+      "blocked_ratio": 0.0,
+      "truth_blocked_ratio": 0.0,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": [
+        "100% of issues unestimated",
+        "6 unresolved Blocker/Critical bugs"
+      ]
+    },
+    {
+      "project": "APIKIT",
+      "sprint": "GW Lhotse 1",
+      "issues": 1,
+      "blocked_ratio": 0.0,
+      "truth_blocked_ratio": 0.0,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": [
+        "100% of issues unestimated"
+      ]
+    },
+    {
+      "project": "APIKIT",
+      "sprint": "GW Lhotse 2",
+      "issues": 3,
+      "blocked_ratio": 0.0,
+      "truth_blocked_ratio": 0.0,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": [
+        "67% of issues unestimated"
+      ]
+    },
+    {
+      "project": "APIKIT",
+      "sprint": "GW Lhotse 3",
+      "issues": 6,
+      "blocked_ratio": 0.0,
+      "truth_blocked_ratio": 0.0,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": [
+        "67% of issues unestimated",
+        "1 unresolved Blocker/Critical bugs"
+      ]
+    },
+    {
+      "project": "APIKIT",
+      "sprint": "GW Lhotse 4",
+      "issues": 5,
+      "blocked_ratio": 0.0,
+      "truth_blocked_ratio": 0.0,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": [
+        "100% of issues unestimated"
+      ]
+    },
+    {
+      "project": "APIKIT",
+      "sprint": "GW Lhotse 5",
+      "issues": 4,
+      "blocked_ratio": 0.0,
+      "truth_blocked_ratio": 0.0,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": [
+        "75% of issues unestimated",
+        "1 unresolved Blocker/Critical bugs"
+      ]
+    },
+    {
+      "project": "APIKIT",
+      "sprint": "GW Lhotse 6",
+      "issues": 1,
+      "blocked_ratio": 0.0,
+      "truth_blocked_ratio": 0.0,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": []
+    },
+    {
+      "project": "APIKIT",
+      "sprint": "3.8.0 - S3 - Nov 2 to Nov 13",
+      "issues": 8,
+      "blocked_ratio": 0.0,
+      "truth_blocked_ratio": 0.0,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": [
+        "38% of issues unestimated",
+        "1 unresolved Blocker/Critical bugs"
+      ]
+    },
+    {
+      "project": "APIKIT",
+      "sprint": "3.8.0 - S5 - Nov 16 to Nov 27",
+      "issues": 5,
+      "blocked_ratio": 0.0,
+      "truth_blocked_ratio": 0.0,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": [
+        "40% of issues unestimated",
+        "3 unresolved Blocker/Critical bugs"
+      ]
+    },
+    {
+      "project": "APIKIT",
+      "sprint": "GW McKinley 2",
+      "issues": 3,
+      "blocked_ratio": 0.0,
+      "truth_blocked_ratio": 0.0,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": [
+        "67% of issues unestimated"
+      ]
+    },
+    {
+      "project": "APIKIT",
+      "sprint": "GW McKinley 5",
+      "issues": 8,
+      "blocked_ratio": 0.0,
+      "truth_blocked_ratio": 0.0,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": [
+        "overloaded assignees: user 163599 (20 pts)",
+        "2 unresolved Blocker/Critical bugs"
+      ]
+    },
+    {
+      "project": "APIKIT",
+      "sprint": "GW McKinley 8",
+      "issues": 1,
+      "blocked_ratio": 0.0,
+      "truth_blocked_ratio": 0.0,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": []
+    },
+    {
+      "project": "APIKIT",
+      "sprint": "GW McKinley 13",
+      "issues": 1,
+      "blocked_ratio": 0.0,
+      "truth_blocked_ratio": 0.0,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": []
+    },
+    {
+      "project": "APIKIT",
+      "sprint": "GW Olympus 1",
+      "issues": 2,
+      "blocked_ratio": 0.0,
+      "truth_blocked_ratio": 0.0,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": [
+        "50% of issues unestimated",
+        "1 unresolved Blocker/Critical bugs"
+      ]
+    },
+    {
+      "project": "APIKIT",
+      "sprint": "APIKit Olympus 3",
+      "issues": 2,
+      "blocked_ratio": 0.0,
+      "truth_blocked_ratio": 0.0,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": [
+        "100% of issues unestimated",
+        "1 unresolved Blocker/Critical bugs"
+      ]
+    },
+    {
+      "project": "APIKIT",
+      "sprint": "APIKit Olympus 4",
+      "issues": 2,
+      "blocked_ratio": 0.0,
+      "truth_blocked_ratio": 0.0,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": [
+        "100% of issues unestimated",
+        "1 unresolved Blocker/Critical bugs"
+      ]
+    },
+    {
+      "project": "APIKIT",
+      "sprint": "APIKit Olympus 6",
+      "issues": 2,
+      "blocked_ratio": 0.0,
+      "truth_blocked_ratio": 0.0,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": [
+        "100% of issues unestimated",
+        "1 unresolved Blocker/Critical bugs"
+      ]
+    },
+    {
+      "project": "APIKIT",
+      "sprint": "APIKit Pyrenees 1",
+      "issues": 1,
+      "blocked_ratio": 0.0,
+      "truth_blocked_ratio": 0.0,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": [
+        "100% of issues unestimated"
+      ]
+    },
+    {
+      "project": "APIKIT",
+      "sprint": "APIKit Pyrenees 2",
+      "issues": 1,
+      "blocked_ratio": 0.0,
+      "truth_blocked_ratio": 0.0,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": [
+        "100% of issues unestimated"
+      ]
+    },
+    {
+      "project": "APIKIT",
+      "sprint": "APIKit Pyrenees 3",
+      "issues": 4,
+      "blocked_ratio": 0.0,
+      "truth_blocked_ratio": 0.0,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": [
+        "75% of issues unestimated",
+        "1 unresolved Blocker/Critical bugs"
+      ]
+    },
+    {
+      "project": "APIKIT",
+      "sprint": "APIKit Pyrenees 4",
+      "issues": 1,
+      "blocked_ratio": 0.0,
+      "truth_blocked_ratio": 0.0,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": [
+        "100% of issues unestimated"
+      ]
+    },
+    {
+      "project": "APIKIT",
+      "sprint": "APIKit Pyrenees 5",
+      "issues": 1,
+      "blocked_ratio": 0.0,
+      "truth_blocked_ratio": 0.0,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": [
+        "100% of issues unestimated"
+      ]
+    },
+    {
+      "project": "APIKIT",
+      "sprint": "APIKit Pyrenees 6",
+      "issues": 3,
+      "blocked_ratio": 0.0,
+      "truth_blocked_ratio": 0.0,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": [
+        "67% of issues unestimated"
+      ]
+    },
+    {
+      "project": "APIKIT",
+      "sprint": "APIKit Pyrenees 7",
+      "issues": 3,
+      "blocked_ratio": 0.0,
+      "truth_blocked_ratio": 0.0,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": [
+        "100% of issues unestimated",
+        "1 unresolved Blocker/Critical bugs"
+      ]
+    },
+    {
+      "project": "APIKIT",
+      "sprint": "APIKit Pyrenees 8",
+      "issues": 2,
+      "blocked_ratio": 0.0,
+      "truth_blocked_ratio": 0.0,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": [
+        "100% of issues unestimated"
+      ]
+    },
+    {
+      "project": "APIKIT",
+      "sprint": "APIKit Pyrenees 9",
+      "issues": 3,
+      "blocked_ratio": 0.0,
+      "truth_blocked_ratio": 0.0,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": [
+        "100% of issues unestimated"
+      ]
+    },
+    {
+      "project": "APIKIT",
+      "sprint": "APIKit Qin 4",
+      "issues": 7,
+      "blocked_ratio": 0.0,
+      "truth_blocked_ratio": 0.0,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": [
+        "71% of issues unestimated"
+      ]
+    },
+    {
+      "project": "APIKIT",
+      "sprint": "APIKit Qin 5",
+      "issues": 1,
+      "blocked_ratio": 0.0,
+      "truth_blocked_ratio": 0.0,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": [
+        "100% of issues unestimated"
+      ]
+    },
+    {
+      "project": "APIKIT",
+      "sprint": "APIKit Qin 6",
+      "issues": 1,
+      "blocked_ratio": 0.0,
+      "truth_blocked_ratio": 0.0,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": [
+        "100% of issues unestimated"
+      ]
+    },
+    {
+      "project": "APIKIT",
+      "sprint": "APIKit Qin 10",
+      "issues": 2,
+      "blocked_ratio": 0.0,
+      "truth_blocked_ratio": 0.0,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": [
+        "100% of issues unestimated",
+        "1 unresolved Blocker/Critical bugs"
+      ]
+    },
+    {
+      "project": "APIKIT",
+      "sprint": "APIKit Qin 11",
+      "issues": 6,
+      "blocked_ratio": 0.0,
+      "truth_blocked_ratio": 0.0,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": [
+        "100% of issues unestimated",
+        "3 unresolved Blocker/Critical bugs"
+      ]
+    },
+    {
+      "project": "APIKIT",
+      "sprint": "APIKit Qin 12",
+      "issues": 3,
+      "blocked_ratio": 0.0,
+      "truth_blocked_ratio": 0.0,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": [
+        "100% of issues unestimated",
+        "2 unresolved Blocker/Critical bugs"
+      ]
+    },
+    {
+      "project": "APIKIT",
+      "sprint": "APIKit Qin 13",
+      "issues": 1,
+      "blocked_ratio": 0.0,
+      "truth_blocked_ratio": 0.0,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": [
+        "100% of issues unestimated"
+      ]
+    },
+    {
+      "project": "APIKIT",
+      "sprint": "APIKit Qin 15",
+      "issues": 8,
+      "blocked_ratio": 0.0,
+      "truth_blocked_ratio": 0.0,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": [
+        "50% of issues unestimated",
+        "2 unresolved Blocker/Critical bugs"
+      ]
+    },
+    {
+      "project": "APIKIT",
+      "sprint": "APIKit Qin 16",
+      "issues": 6,
+      "blocked_ratio": 0.0,
+      "truth_blocked_ratio": 0.0,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": [
+        "50% of issues unestimated"
+      ]
+    },
+    {
+      "project": "APIKIT",
+      "sprint": "APIKit Qin 17",
+      "issues": 6,
+      "blocked_ratio": 0.0,
+      "truth_blocked_ratio": 0.0,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": [
+        "1 unresolved Blocker/Critical bugs"
+      ]
+    },
+    {
+      "project": "APIKIT",
+      "sprint": "APIKit Qin 18",
+      "issues": 5,
+      "blocked_ratio": 0.0,
+      "truth_blocked_ratio": 0.0,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": []
+    },
+    {
+      "project": "APIKIT",
+      "sprint": "APIKit Qin 19",
+      "issues": 8,
+      "blocked_ratio": 0.0,
+      "truth_blocked_ratio": 0.0,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": [
+        "4 unresolved Blocker/Critical bugs"
+      ]
+    },
+    {
+      "project": "APIKIT",
+      "sprint": "APIKit Qin 20",
+      "issues": 8,
+      "blocked_ratio": 0.0,
+      "truth_blocked_ratio": 0.0,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": [
+        "3 unresolved Blocker/Critical bugs"
+      ]
+    },
+    {
+      "project": "APIKIT",
+      "sprint": "APIKit Qin 21 - ends Nov 4",
+      "issues": 3,
+      "blocked_ratio": 0.0,
+      "truth_blocked_ratio": 0.0,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": [
+        "33% of issues unestimated"
+      ]
+    },
+    {
+      "project": "APIKIT",
+      "sprint": "APIKit Qin 22 - ends Nov 18",
+      "issues": 12,
+      "blocked_ratio": 0.0,
+      "truth_blocked_ratio": 0.0,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": [
+        "1 unresolved Blocker/Critical bugs"
+      ]
+    },
+    {
+      "project": "APIKIT",
+      "sprint": "APIKit Qin 23 - ends Dec 2",
+      "issues": 15,
+      "blocked_ratio": 0.067,
+      "truth_blocked_ratio": 0.067,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": [
+        "1 unresolved Blocker/Critical bugs"
+      ]
+    },
+    {
+      "project": "APIKIT",
+      "sprint": "APIKit Qin 24 - ends Dec 16",
+      "issues": 12,
+      "blocked_ratio": 0.0,
+      "truth_blocked_ratio": 0.0,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": [
+        "1 unresolved Blocker/Critical bugs"
+      ]
+    },
+    {
+      "project": "APIKIT",
+      "sprint": "APIKit - ends Dec 30",
+      "issues": 12,
+      "blocked_ratio": 0.0,
+      "truth_blocked_ratio": 0.0,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": [
+        "1 unresolved Blocker/Critical bugs"
+      ]
+    },
+    {
+      "project": "APIKIT",
+      "sprint": "APIKit ends Jan 13",
+      "issues": 14,
+      "blocked_ratio": 0.0,
+      "truth_blocked_ratio": 0.0,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": []
+    },
+    {
+      "project": "APIKIT",
+      "sprint": "APIKit ends Jan 27",
+      "issues": 13,
+      "blocked_ratio": 0.0,
+      "truth_blocked_ratio": 0.0,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": [
+        "3 unresolved Blocker/Critical bugs"
+      ]
+    },
+    {
+      "project": "APIKIT",
+      "sprint": "APIKit ends Feb 13",
+      "issues": 7,
+      "blocked_ratio": 0.0,
+      "truth_blocked_ratio": 0.0,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": [
+        "1 unresolved Blocker/Critical bugs"
+      ]
+    },
+    {
+      "project": "APIKIT",
+      "sprint": "2018-02-14 APIkit",
+      "issues": 8,
+      "blocked_ratio": 0.0,
+      "truth_blocked_ratio": 0.0,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": []
+    },
+    {
+      "project": "APIKIT",
+      "sprint": "2018-02-28 APIkit",
+      "issues": 7,
+      "blocked_ratio": 0.0,
+      "truth_blocked_ratio": 0.0,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": []
+    },
+    {
+      "project": "APIKIT",
+      "sprint": "2018-03-14 APIkit",
+      "issues": 4,
+      "blocked_ratio": 0.0,
+      "truth_blocked_ratio": 0.0,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": []
+    },
+    {
+      "project": "APIKIT",
+      "sprint": "2018-03-28",
+      "issues": 6,
+      "blocked_ratio": 0.0,
+      "truth_blocked_ratio": 0.0,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": [
+        "2 unresolved Blocker/Critical bugs"
+      ]
+    },
+    {
+      "project": "APIKIT",
+      "sprint": "2018-04-11",
+      "issues": 3,
+      "blocked_ratio": 0.0,
+      "truth_blocked_ratio": 0.0,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": []
+    },
+    {
+      "project": "APIKIT",
+      "sprint": "2018-04-25 APIkit",
+      "issues": 1,
+      "blocked_ratio": 0.0,
+      "truth_blocked_ratio": 0.0,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": [
+        "100% of issues unestimated"
+      ]
+    },
+    {
+      "project": "APIKIT",
+      "sprint": "2018-05-09 APIkit",
+      "issues": 2,
+      "blocked_ratio": 0.0,
+      "truth_blocked_ratio": 0.0,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": []
+    },
+    {
+      "project": "APIKIT",
+      "sprint": "2018-05-23 APIkit",
+      "issues": 3,
+      "blocked_ratio": 0.0,
+      "truth_blocked_ratio": 0.0,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": []
+    },
+    {
+      "project": "APIKIT",
+      "sprint": "2018-06-06 APIkit",
+      "issues": 4,
+      "blocked_ratio": 0.0,
+      "truth_blocked_ratio": 0.0,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": []
+    },
+    {
+      "project": "APIKIT",
+      "sprint": "2018-06-20 APIkit",
+      "issues": 8,
+      "blocked_ratio": 0.0,
+      "truth_blocked_ratio": 0.0,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": []
+    },
+    {
+      "project": "APIKIT",
+      "sprint": "2018-07-04 APIkit",
+      "issues": 16,
+      "blocked_ratio": 0.062,
+      "truth_blocked_ratio": 0.062,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": [
+        "overloaded assignees: user 163534 (18 pts)"
+      ]
+    },
+    {
+      "project": "APIKIT",
+      "sprint": "2018-07-18 APIkit",
+      "issues": 10,
+      "blocked_ratio": 0.0,
+      "truth_blocked_ratio": 0.0,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": []
+    },
+    {
+      "project": "APIKIT",
+      "sprint": "2018-08-01",
+      "issues": 1,
+      "blocked_ratio": 0.0,
+      "truth_blocked_ratio": 0.0,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": []
+    },
+    {
+      "project": "APIKIT",
+      "sprint": "2018-08-01 APIkit",
+      "issues": 8,
+      "blocked_ratio": 0.0,
+      "truth_blocked_ratio": 0.0,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": []
+    },
+    {
+      "project": "APIKIT",
+      "sprint": "2018-08-15 APIkit",
+      "issues": 6,
+      "blocked_ratio": 0.0,
+      "truth_blocked_ratio": 0.0,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": []
+    },
+    {
+      "project": "APIKIT",
+      "sprint": "2018-08-29 APIkit",
+      "issues": 1,
+      "blocked_ratio": 0.0,
+      "truth_blocked_ratio": 0.0,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": []
+    },
+    {
+      "project": "APIKIT",
+      "sprint": "2018-09-12 APIkit",
+      "issues": 2,
+      "blocked_ratio": 0.0,
+      "truth_blocked_ratio": 0.0,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": []
+    },
+    {
+      "project": "APIKIT",
+      "sprint": "2018-09-26 APIkit",
+      "issues": 8,
+      "blocked_ratio": 0.0,
+      "truth_blocked_ratio": 0.0,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": []
+    },
+    {
+      "project": "APIKIT",
+      "sprint": "2018-10-10 APIkit",
+      "issues": 5,
+      "blocked_ratio": 0.0,
+      "truth_blocked_ratio": 0.0,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": []
+    },
+    {
+      "project": "APIKIT",
+      "sprint": "2018-10-24 APIkit",
+      "issues": 5,
+      "blocked_ratio": 0.0,
+      "truth_blocked_ratio": 0.0,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": []
+    },
+    {
+      "project": "APIKIT",
+      "sprint": "2018-11-07 APIkit",
+      "issues": 1,
+      "blocked_ratio": 0.0,
+      "truth_blocked_ratio": 0.0,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": []
+    },
+    {
+      "project": "APIKIT",
+      "sprint": "2018-11-21 APIkit",
+      "issues": 6,
+      "blocked_ratio": 0.0,
+      "truth_blocked_ratio": 0.0,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": []
+    },
+    {
+      "project": "APIKIT",
+      "sprint": "2018-12-19 APIkit",
+      "issues": 1,
+      "blocked_ratio": 0.0,
+      "truth_blocked_ratio": 0.0,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": []
+    },
+    {
+      "project": "APIKIT",
+      "sprint": "2019-01-02 APIkit",
+      "issues": 7,
+      "blocked_ratio": 0.0,
+      "truth_blocked_ratio": 0.0,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": []
+    },
+    {
+      "project": "APIKIT",
+      "sprint": "2019-01-16 APIkit",
+      "issues": 13,
+      "blocked_ratio": 0.0,
+      "truth_blocked_ratio": 0.0,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": []
+    },
+    {
+      "project": "APIKIT",
+      "sprint": "2019-02-13 APIkit",
+      "issues": 8,
+      "blocked_ratio": 0.125,
+      "truth_blocked_ratio": 0.125,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": []
+    },
+    {
+      "project": "APIKIT",
+      "sprint": "2019-03-13 APIkit",
+      "issues": 4,
+      "blocked_ratio": 0.0,
+      "truth_blocked_ratio": 0.0,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": []
+    },
+    {
+      "project": "APIKIT",
+      "sprint": "APIKit - Chronos",
+      "issues": 4,
+      "blocked_ratio": 0.0,
+      "truth_blocked_ratio": 0.0,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": []
+    },
+    {
+      "project": "APIKIT",
+      "sprint": "APIKit - DaniAlves",
+      "issues": 3,
+      "blocked_ratio": 0.0,
+      "truth_blocked_ratio": 0.0,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": []
+    },
+    {
+      "project": "APIKIT",
+      "sprint": "APIKit - EnzoPerez",
+      "issues": 5,
+      "blocked_ratio": 0.0,
+      "truth_blocked_ratio": 0.0,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": [
+        "overloaded assignees: user 163551 (21 pts)"
+      ]
+    },
+    {
+      "project": "APIKIT",
+      "sprint": "APIKit - Fernando Gago",
+      "issues": 6,
+      "blocked_ratio": 0.0,
+      "truth_blocked_ratio": 0.0,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": [
+        "overloaded assignees: user 163551 (20 pts)"
+      ]
+    },
+    {
+      "project": "APIKIT",
+      "sprint": "APIKit - Gabriel Batistuta",
+      "issues": 1,
+      "blocked_ratio": 0.0,
+      "truth_blocked_ratio": 0.0,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": []
+    },
+    {
+      "project": "APIKIT",
+      "sprint": "APIKit - Higua\u00edn Gonzalo",
+      "issues": 3,
+      "blocked_ratio": 0.0,
+      "truth_blocked_ratio": 0.0,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": []
+    },
+    {
+      "project": "APIKIT",
+      "sprint": "APIKit - Iniesta",
+      "issues": 2,
+      "blocked_ratio": 0.0,
+      "truth_blocked_ratio": 0.0,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": []
+    },
+    {
+      "project": "APIKIT",
+      "sprint": "APIKit - James",
+      "issues": 3,
+      "blocked_ratio": 0.0,
+      "truth_blocked_ratio": 0.0,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": [
+        "33% of issues unestimated"
+      ]
+    },
+    {
+      "project": "APIKIT",
+      "sprint": "APIKit - Kak\u00e1",
+      "issues": 3,
+      "blocked_ratio": 0.0,
+      "truth_blocked_ratio": 0.0,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": [
+        "33% of issues unestimated"
+      ]
+    },
+    {
+      "project": "APIKIT",
+      "sprint": "APIKit - Lio Messi",
+      "issues": 1,
+      "blocked_ratio": 0.0,
+      "truth_blocked_ratio": 0.0,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": []
+    },
+    {
+      "project": "APIKIT",
+      "sprint": "APIKit - Otamendi",
+      "issues": 1,
+      "blocked_ratio": 0.0,
+      "truth_blocked_ratio": 0.0,
+      "predicted_at_risk": false,
+      "truth_at_risk": false,
+      "risks": []
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "story_points": [
+    {
+      "variant": "k=20 same_type recency=365d",
+      "result": [
+        1.44,
+        0.81
+      ]
+    },
+    {
+      "variant": "k=15 same_type recency=365d",
+      "result": [
+        1.36,
+        0.8
+      ]
+    },
+    {
+      "variant": "k=20 same_type recency=180d",
+      "result": [
+        1.51,
+        0.81
+      ]
+    }
+  ],
+  "components": [
+    {
+      "variant": "max=1 k=30 rec=180",
+      "result": [
+        0.64,
+        100
+      ]
+    },
+    {
+      "variant": "+centroid 0.5",
+      "result": [
+        0.64,
+        100
+      ]
+    },
+    {
+      "variant": "+centroid 1.0",
+      "result": [
+        0.65,
+        100
+      ]
+    },
+    {
+      "variant": "+LLM pick",
+      "result": [
+        0.69,
+        100
+      ]
+    }
+  ],
+  "priority": [
+    {
+      "variant": "k=40 rec=90 nocues",
+      "result": [
+        0.69,
+        100
+      ]
+    },
+    {
+      "variant": "k=60 rec=90 nocues",
+      "result": [
+        0.69,
+        100
+      ]
+    },
+    {
+      "variant": "+recent prior 0.5",
+      "result": [
+        0.68,
+        100
+      ]
+    },
+    {
+      "variant": "+recent prior 1.0",
+      "result": [
+        0.68,
+        100
+      ]
+    },
+    {
+      "variant": "+recent prior 2.0",
+      "result": [
+        0.69,
+        100
+      ]
+    }
+  ],
+  "assignee": [
+    {
+      "variant": "reporter 0.5",
+      "result": [
+        0.57,
+        0.79
+      ]
+    },
+    {
+      "variant": "reporter 0.3",
+      "result": [
+        0.57,
+        0.79
+      ]
+    },
+    {
+      "variant": "reporter 0.7",
+      "result": [
+        0.53,
+        0.79
+      ]
+    },
+    {
+      "variant": "reporter 0.5 + recent prior 0.3",
+      "result": [
+        0.54,
+        0.76
+      ]
+    },
+    {
+      "variant": "reporter 0.5 + recent prior 0.6",
+      "result": [
+        0.53,
+        0.72
+      ]
+    },
+    {
+      "variant": "reporter 0.5 + prior 0.3 rec=90",
+      "result": [
+        0.53,
+        0.76
+      ]
+    }
+  ]
+}

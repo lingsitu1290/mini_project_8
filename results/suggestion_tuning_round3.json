@@ -1,0 +1,104 @@
+{
+  "priority": [
+    {
+      "variant": "k=40 rec=90 nocues",
+      "result": [
+        0.69,
+        100
+      ]
+    },
+    {
+      "variant": "+reporter habit 0.5",
+      "result": [
+        0.69,
+        100
+      ]
+    },
+    {
+      "variant": "+reporter habit 1.0",
+      "result": [
+        0.69,
+        100
+      ]
+    },
+    {
+      "variant": "+reporter habit 2.0",
+      "result": [
+        0.7,
+        100
+      ]
+    },
+    {
+      "variant": "+reporter habit 4.0",
+      "result": [
+        0.71,
+        100
+      ]
+    }
+  ],
+  "assignee": [
+    {
+      "variant": "reporter 0.5",
+      "result": [
+        0.57,
+        0.79
+      ]
+    },
+    {
+      "variant": "self-assign >= 0.4",
+      "result": [
+        0.61,
+        0.81
+      ]
+    },
+    {
+      "variant": "self-assign >= 0.4 + reporter 0.3",
+      "result": [
+        0.61,
+        0.79
+      ]
+    },
+    {
+      "variant": "self-assign >= 0.5",
+      "result": [
+        0.6,
+        0.81
+      ]
+    },
+    {
+      "variant": "self-assign >= 0.5 + reporter 0.3",
+      "result": [
+        0.61,
+        0.79
+      ]
+    },
+    {
+      "variant": "self-assign >= 0.6",
+      "result": [
+        0.62,
+        0.81
+      ]
+    },
+    {
+      "variant": "self-assign >= 0.6 + reporter 0.3",
+      "result": [
+        0.63,
+        0.79
+      ]
+    },
+    {
+      "variant": "self-assign >= 0.7",
+      "result": [
+        0.56,
+        0.77
+      ]
+    },
+    {
+      "variant": "self-assign >= 0.7 + reporter 0.3",
+      "result": [
+        0.62,
+        0.79
+      ]
+    }
+  ]
+}
